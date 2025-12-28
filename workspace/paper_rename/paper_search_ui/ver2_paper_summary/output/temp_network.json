@@ -1,0 +1,146 @@
+{
+  "papers": {
+    "8654c84f172e436081a973f1b500e4ac449a0bc0": {
+      "paper_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "title": "BRAVE-NET: Fully Automated Arterial Brain Vessel Segmentation in Patients With Cerebrovascular Disease",
+      "authors": "A. Hilbert, V. Madai, E. M. Akay, et al.",
+      "year": 2020,
+      "journal": "Frontiers in Artificial Intelligence",
+      "citations": 91,
+      "doi": "10.3389/frai.2020.552258",
+      "pmid": "33733207",
+      "abstract": "Introduction: Arterial brain vessel assessment is crucial for the diagnostic process in patients with cerebrovascular disease. Non-invasive neuroimaging techniques, such as time-of-flight (TOF) magnetic resonance angiography (MRA) imaging are applied in the clinical routine to depict arteries. They are, however, only visually assessed. Fully automated vessel segmentation integrated into the clinical routine could facilitate the time-critical diagnosis of vessel abnormalities and might facilitate",
+      "depth": 0,
+      "parent_id": null,
+      "relevance_score": 0.6173571428571429,
+      "url": "https://www.semanticscholar.org/paper/8654c84f172e436081a973f1b500e4ac449a0bc0"
+    },
+    "907d6d24ddf4a74491f611be6fb57fd102c6d9b0": {
+      "paper_id": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "title": "A U-Net Deep Learning Framework for High Performance Vessel Segmentation in Patients With Cerebrovascular Disease",
+      "authors": "Michelle Livne, J. Rieger, O. Aydin, et al.",
+      "year": 2019,
+      "journal": "Frontiers in Neuroscience",
+      "citations": 231,
+      "doi": "10.3389/fnins.2019.00097",
+      "pmid": "30872986",
+      "abstract": "Brain vessel status is a promising biomarker for better prevention and treatment in cerebrovascular disease. However, classic rule-based vessel segmentation algorithms need to be hand-crafted and are insufficiently validated. A specialized deep learning method—the U-net—is a promising alternative. Using labeled data from 66 patients with cerebrovascular disease, the U-net framework was optimized and evaluated with three metrics: Dice coefficient, 95% Hausdorff distance (95HD) and average Hausdor",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.5223571428571429,
+      "url": "https://www.semanticscholar.org/paper/907d6d24ddf4a74491f611be6fb57fd102c6d9b0"
+    },
+    "678d7db924485754f726c1049dd0c49961f26b32": {
+      "paper_id": "678d7db924485754f726c1049dd0c49961f26b32",
+      "title": "DeepVesselNet: Vessel Segmentation, Centerline Prediction, and Bifurcation Detection in 3-D Angiographic Volumes",
+      "authors": "Giles Tetteh, Velizar Efremov, N. Forkert, et al.",
+      "year": 2018,
+      "journal": "Frontiers in Neuroscience",
+      "citations": 241,
+      "doi": "10.3389/fnins.2020.592352",
+      "pmid": "33363452",
+      "abstract": "We present DeepVesselNet, an architecture tailored to the challenges faced when extracting vessel trees and networks and corresponding features in 3-D angiographic volumes using deep learning. We discuss the problems of low execution speed and high memory requirements associated with full 3-D networks, high-class imbalance arising from the low percentage (<3%) of vessel voxels, and unavailability of accurately annotated 3-D training data—and offer solutions as the building blocks of DeepVesselNe",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.5057857142857143,
+      "url": "https://www.semanticscholar.org/paper/678d7db924485754f726c1049dd0c49961f26b32"
+    },
+    "6e5865bb00875421c5cdfdc36f0ff7c5dc35995c": {
+      "paper_id": "6e5865bb00875421c5cdfdc36f0ff7c5dc35995c",
+      "title": "Use of 2D U-Net Convolutional Neural Networks for Automated Cartilage and Meniscus Segmentation of Knee MR Imaging Data to Determine Relaxometry and Morphometry.",
+      "authors": "Berk Norman, V. Pedoia, S. Majumdar",
+      "year": 2018,
+      "journal": "Radiology",
+      "citations": 349,
+      "doi": "10.1148/radiol.2018172322",
+      "pmid": "29584598",
+      "abstract": "Purpose To analyze how automatic segmentation translates in accuracy and precision to morphology and relaxometry compared with manual segmentation and increases the speed and accuracy of the work flow that uses quantitative magnetic resonance (MR) imaging to study knee degenerative diseases such as osteoarthritis (OA). Materials and Methods This retrospective study involved the analysis of 638 MR imaging volumes from two data cohorts acquired at 3.0 T: (a) spoiled gradient-recalled acquisition i",
+      "depth": 2,
+      "parent_id": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "relevance_score": 0.48542857142857143,
+      "url": "https://www.semanticscholar.org/paper/6e5865bb00875421c5cdfdc36f0ff7c5dc35995c"
+    },
+    "cab372bc3824780cce20d9dd1c22d4df39ed081a": {
+      "paper_id": "cab372bc3824780cce20d9dd1c22d4df39ed081a",
+      "title": "DeepLab: Semantic Image Segmentation with Deep Convolutional Nets, Atrous Convolution, and Fully Connected CRFs",
+      "authors": "Liang-Chieh Chen, G. Papandreou, Iasonas Kokkinos, et al.",
+      "year": 2016,
+      "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "citations": 19973,
+      "doi": "10.1109/TPAMI.2017.2699184",
+      "pmid": "28463186",
+      "abstract": "In this work we address the task of semantic image segmentation with Deep Learning and make three main contributions that are experimentally shown to have substantial practical merit. First, we highlight convolution with upsampled filters, or ‘atrous convolution’, as a powerful tool in dense prediction tasks. Atrous convolution allows us to explicitly control the resolution at which feature responses are computed within Deep Convolutional Neural Networks. It also allows us to effectively enlarge",
+      "depth": 2,
+      "parent_id": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "relevance_score": 0.41800000000000004,
+      "url": "https://www.semanticscholar.org/paper/cab372bc3824780cce20d9dd1c22d4df39ed081a"
+    },
+    "8da55e685a7bef9c897788ab519a8710c695c419": {
+      "paper_id": "8da55e685a7bef9c897788ab519a8710c695c419",
+      "title": "Holistically-Nested Edge Detection",
+      "authors": "Saining Xie, Z. Tu",
+      "year": 2015,
+      "journal": "International Journal of Computer Vision",
+      "citations": 3737,
+      "doi": "10.1007/s11263-017-1004-z",
+      "pmid": "",
+      "abstract": "We develop a new edge detection algorithm that addresses two important issues in this long-standing vision problem: (1) holistic image training and prediction; and (2) multi-scale and multi-level feature learning. Our proposed method, holistically-nested edge detection (HED), performs image-to-image prediction by means of a deep learning model that leverages fully convolutional neural networks and deeply-supervised nets. HED automatically learns rich hierarchical representations (guided by deep ",
+      "depth": 2,
+      "parent_id": "678d7db924485754f726c1049dd0c49961f26b32",
+      "relevance_score": 0.4132142857142857,
+      "url": "https://www.semanticscholar.org/paper/8da55e685a7bef9c897788ab519a8710c695c419"
+    },
+    "edcfcddee5e319dce8aa4057a784d5ba1969437c": {
+      "paper_id": "edcfcddee5e319dce8aa4057a784d5ba1969437c",
+      "title": "Deep Retinal Image Understanding",
+      "authors": "Kevis-Kokitsi Maninis, J. Pont-Tuset, Pablo Arbeláez, et al.",
+      "year": 2016,
+      "journal": "N/A",
+      "citations": 525,
+      "doi": "10.1007/978-3-319-46723-8_17",
+      "pmid": "",
+      "abstract": "This paper presents Deep Retinal Image Understanding (DRIU), a unified framework of retinal image analysis that provides both retinal vessel and optic disc segmentation. We make use of deep Convolutional Neural Networks (CNNs), which have proven revolutionary in other fields of computer vision such as object detection and image classification, and we bring their power to the study of eye fundus images. DRIU uses a base network architecture on which two set of specialized layers are trained to so",
+      "depth": 2,
+      "parent_id": "678d7db924485754f726c1049dd0c49961f26b32",
+      "relevance_score": 0.3955,
+      "url": "https://www.semanticscholar.org/paper/edcfcddee5e319dce8aa4057a784d5ba1969437c"
+    }
+  },
+  "edges": [
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "678d7db924485754f726c1049dd0c49961f26b32",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "6e5865bb00875421c5cdfdc36f0ff7c5dc35995c",
+      "depth": 2
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "cab372bc3824780cce20d9dd1c22d4df39ed081a",
+      "depth": 2
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "8da55e685a7bef9c897788ab519a8710c695c419",
+      "depth": 2
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "edcfcddee5e319dce8aa4057a784d5ba1969437c",
+      "depth": 2
+    }
+  ],
+  "metadata": {
+    "created_at": "2025-12-22T23:09:13.129009",
+    "total_papers": 7,
+    "total_edges": 6
+  }
+}

@@ -1,0 +1,671 @@
+{
+  "papers": {
+    "706e4200144eddc965760fd1aa612b88ec0d986d": {
+      "paper_id": "706e4200144eddc965760fd1aa612b88ec0d986d",
+      "title": "Guidelines for the Early Management of Patients With Acute Ischemic Stroke: 2019 Update to the 2018 Guidelines for the Early Management of Acute Ischemic Stroke.",
+      "authors": "John J Warner, Robert A Harrington, R. L. Sacco, et al.",
+      "year": 2019,
+      "journal": "Stroke",
+      "citations": 5487,
+      "doi": "10.1161/strokeaha.119.027708",
+      "pmid": "31662117",
+      "abstract": "背景和目的 \n本指南旨在在单个文件中为治疗急性动脉性缺血性卒中患者的临床医生提供最新的全面系列推荐意见。目标读者为院前急救人员、医生、综合医疗保健人员以及医院管理人员。本指南将取代2013年版急性缺血性卒中(acute ischemic stroke, AIS)指南，同时也是对2018年版AIS指南的更新。 \n \n \n方法 \n写作组成员由美国心脏协会(American Heart Association, AHA)卒中委员会的科学声明监督委员会任命，代表各领域的医学专家。写作组成员不得对存在企业利益关系的相关议题进行讨论或投票。对2013年版AIS指南的更新最初于2018年1月发表，该版指南已经过AHA科学咨询与协调委员会以及AHA执行委员会批准。2018年4月，在删除部分推荐意见后，该指南的修订版在AHA网站上在线发表。要求写作组审查原始文件并在必要时进行修订。2018年6月，写作组提交了一份经过细微更改并纳入新近发表的重要随机对照试验(受试者数量>100名且具有AIS发病后至少90 d的临床转归)的文件。经过14位专家进行同行评议后，写作组根据同行评议专家的意见进行了适当修改。目前",
+      "depth": 0,
+      "parent_id": null,
+      "relevance_score": 0.35200000000000004,
+      "url": "https://www.semanticscholar.org/paper/706e4200144eddc965760fd1aa612b88ec0d986d"
+    },
+    "aec744be627af70905015831fe51585df077904f": {
+      "paper_id": "aec744be627af70905015831fe51585df077904f",
+      "title": "Heart Disease and Stroke Statistics—2020 Update: A Report From the American Heart Association",
+      "authors": "S. Virani, Á. Alonso, E. Benjamin, et al.",
+      "year": 2020,
+      "journal": "N/A",
+      "citations": 5909,
+      "doi": "10.1161/cir.0000000000000757",
+      "pmid": "31992061",
+      "abstract": "Background: The American Heart Association, in conjunction with the National Institutes of Health, annually reports on the most up-to-date statistics related to heart disease, stroke, and cardiovascular risk factors, including core health behaviors (smoking, physical activity, diet, and weight) and health factors (cholesterol, blood pressure, and glucose control) that contribute to cardiovascular health. The Statistical Update presents the latest data on a range of major clinical heart and circu",
+      "depth": 0,
+      "parent_id": null,
+      "relevance_score": 0.36000000000000004,
+      "url": "https://www.semanticscholar.org/paper/aec744be627af70905015831fe51585df077904f"
+    },
+    "fc132493b1454da722ca7c16645cb893ac381369": {
+      "paper_id": "fc132493b1454da722ca7c16645cb893ac381369",
+      "title": "2018 Guidelines for the Early Management of Patients With Acute Ischemic Stroke: A Guideline for Healthcare Professionals From the American Heart Association/American Stroke Association",
+      "authors": "W. Powers, A. Rabinstein, Teri Ackerson, et al.",
+      "year": 2018,
+      "journal": "Stroke",
+      "citations": 4199,
+      "doi": "10.1161/STR.0000000000000158",
+      "pmid": "29367334",
+      "abstract": "Background and Purpose— The purpose of these guidelines is to provide an up-to-date comprehensive set of recommendations for clinicians caring for adult patients with acute arterial ischemic stroke in a single document. The intended audiences are prehospital care providers, physicians, allied health professionals, and hospital administrators. These guidelines supersede the 2013 guidelines and subsequent updates. Methods— Members of the writing group were appointed by the American Heart Associati",
+      "depth": 0,
+      "parent_id": null,
+      "relevance_score": 0.344,
+      "url": "https://www.semanticscholar.org/paper/fc132493b1454da722ca7c16645cb893ac381369"
+    },
+    "13b25afc49e1e8a86e2c12be7af54d96c9521efb": {
+      "paper_id": "13b25afc49e1e8a86e2c12be7af54d96c9521efb",
+      "title": "Heart Disease and Stroke Statistics—2022 Update: A Report From the American Heart Association",
+      "authors": "C. Tsao, A. Aday, Zaid I Almarzooq, et al.",
+      "year": 2022,
+      "journal": "Circulation",
+      "citations": 3626,
+      "doi": "10.1161/CIR.0000000000001052",
+      "pmid": "35078371",
+      "abstract": "Background: The American Heart Association, in conjunction with the National Institutes of Health, annually reports the most up-to-date statistics related to heart disease, stroke, and cardiovascular risk factors, including core health behaviors (smoking, physical activity, diet, and weight) and health factors (cholesterol, blood pressure, and glucose control) that contribute to cardiovascular health. The Statistical Update presents the latest data on a range of major clinical heart and circulat",
+      "depth": 0,
+      "parent_id": null,
+      "relevance_score": 0.376,
+      "url": "https://www.semanticscholar.org/paper/13b25afc49e1e8a86e2c12be7af54d96c9521efb"
+    },
+    "67b00b60d50474328edd585b4e2769226a9eb981": {
+      "paper_id": "67b00b60d50474328edd585b4e2769226a9eb981",
+      "title": "Behavioral Risk Factor Surveillance System (BRFSS)",
+      "authors": "Lenzetta Rolle-Lake, E. Robbins",
+      "year": 2020,
+      "journal": "",
+      "citations": 437,
+      "doi": "",
+      "pmid": "",
+      "abstract": "",
+      "depth": 1,
+      "parent_id": "aec744be627af70905015831fe51585df077904f",
+      "relevance_score": 0.36000000000000004,
+      "url": "https://www.semanticscholar.org/paper/67b00b60d50474328edd585b4e2769226a9eb981"
+    },
+    "266795b0f0821b965f7651efd1e63a243a8ed86c": {
+      "paper_id": "266795b0f0821b965f7651efd1e63a243a8ed86c",
+      "title": "2019 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease: Executive Summary.",
+      "authors": "Donna K. Arnett, R. Blumenthal, Michelle A. Albert, et al.",
+      "year": 2019,
+      "journal": "Circulation",
+      "citations": 684,
+      "doi": "10.1161/CIR.0000000000000677",
+      "pmid": "30879339",
+      "abstract": "Patrick T. O’Gara, MD, MACC, FAHA, Chair \n\nJoshua A. Beckman, MD, MS, FAHA, Chair-Elect \n\nGlenn N. Levine, MD, FACC, FAHA, Immediate Past Chair [‖][1]\n\nSana M. Al-Khatib, MD, MHS, FACC, FAHA\n\nKim K. Birtcher, PharmD, MS, AACC\n\nJoaquin E. Cigarroa, MD, FACC\n\nAnita Deswal, MD, MPH, FACC, FAHA",
+      "depth": 1,
+      "parent_id": "aec744be627af70905015831fe51585df077904f",
+      "relevance_score": 0.35200000000000004,
+      "url": "https://www.semanticscholar.org/paper/266795b0f0821b965f7651efd1e63a243a8ed86c"
+    },
+    "839ac573e4f1dcb547b4d19ea505fed5a4292c3c": {
+      "paper_id": "839ac573e4f1dcb547b4d19ea505fed5a4292c3c",
+      "title": "2019 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease.",
+      "authors": "Donna K. Arnett, R. Blumenthal, Michelle A. Albert, et al.",
+      "year": 2019,
+      "journal": "Circulation",
+      "citations": 822,
+      "doi": "10.1161/CIR.0000000000000678",
+      "pmid": "30879355",
+      "abstract": "The American Heart Association requests that this document be cited as follows: Arnett DK, Blumenthal RS, Albert MA, Buroker AB, Goldberger ZD, Hahn EJ, Himmelfarb CD, Khera A, Lloyd-Jones D, McEvoy JW, Michos ED, Miedema MD, Muñoz D, Smith SC Jr, Virani SS, Williams KA Sr, Yeboah J, Ziaeian B. 2019 ACC/AHA guideline on the primary prevention of cardiovascular disease: a report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines. Circulatio",
+      "depth": 1,
+      "parent_id": "aec744be627af70905015831fe51585df077904f",
+      "relevance_score": 0.35200000000000004,
+      "url": "https://www.semanticscholar.org/paper/839ac573e4f1dcb547b4d19ea505fed5a4292c3c"
+    },
+    "cc3a25f4d537f4a1c5210754113ca39e5a1d846e": {
+      "paper_id": "cc3a25f4d537f4a1c5210754113ca39e5a1d846e",
+      "title": "Estimation of the global prevalence and burden of obstructive sleep apnoea: a literature-based analysis.",
+      "authors": "A. Benjafield, N. Ayas, P. Eastwood, et al.",
+      "year": 2019,
+      "journal": "The Lancet. Respiratory medicine",
+      "citations": 2660,
+      "doi": "10.1016/S2213-2600(19)30198-5",
+      "pmid": "31300334",
+      "abstract": "",
+      "depth": 1,
+      "parent_id": "aec744be627af70905015831fe51585df077904f",
+      "relevance_score": 0.35200000000000004,
+      "url": "https://www.semanticscholar.org/paper/cc3a25f4d537f4a1c5210754113ca39e5a1d846e"
+    },
+    "f1a45c16fc1e3e36884646d1b50239fcedacdb7d": {
+      "paper_id": "f1a45c16fc1e3e36884646d1b50239fcedacdb7d",
+      "title": "Health effects of dietary risks in 195 countries, 1990–2017: a systematic analysis for the Global Burden of Disease Study 2017",
+      "authors": "Ashkan Patrick John Kairsten A. Leslie Giannina Joseph S  Afshin Sur Fay Cornaby Ferrara Salama Mullany Abat, A. Afshin, P. Sur, et al.",
+      "year": 2019,
+      "journal": "Lancet (London, England)",
+      "citations": 3738,
+      "doi": "10.1016/S0140-6736(19)30041-8",
+      "pmid": "30954305",
+      "abstract": "",
+      "depth": 1,
+      "parent_id": "aec744be627af70905015831fe51585df077904f",
+      "relevance_score": 0.35200000000000004,
+      "url": "https://www.semanticscholar.org/paper/f1a45c16fc1e3e36884646d1b50239fcedacdb7d"
+    },
+    "5c9ae5c2e03fc7e5f483703f5fa55c17de14e248": {
+      "paper_id": "5c9ae5c2e03fc7e5f483703f5fa55c17de14e248",
+      "title": "Monogenic causes of chronic kidney disease in adults.",
+      "authors": "Dervla M. Connaughton, C. Kennedy, S. Shril, et al.",
+      "year": 2019,
+      "journal": "Kidney international",
+      "citations": 208,
+      "doi": "10.1016/j.kint.2018.10.031",
+      "pmid": "30773290",
+      "abstract": "",
+      "depth": 1,
+      "parent_id": "aec744be627af70905015831fe51585df077904f",
+      "relevance_score": 0.35200000000000004,
+      "url": "https://www.semanticscholar.org/paper/5c9ae5c2e03fc7e5f483703f5fa55c17de14e248"
+    },
+    "3d89ddc4ae8ee360a3005ab3fb254600be0cbc59": {
+      "paper_id": "3d89ddc4ae8ee360a3005ab3fb254600be0cbc59",
+      "title": "Causal associations of blood lipids with risk of ischemic stroke and intracerebral hemorrhage in Chinese adults",
+      "authors": "L. Sun, R. Clarke, D. Bennett, et al.",
+      "year": 2019,
+      "journal": "Nature Medicine",
+      "citations": 252,
+      "doi": "10.1038/s41591-019-0366-x",
+      "pmid": "30858617",
+      "abstract": "",
+      "depth": 1,
+      "parent_id": "aec744be627af70905015831fe51585df077904f",
+      "relevance_score": 0.35200000000000004,
+      "url": "https://www.semanticscholar.org/paper/3d89ddc4ae8ee360a3005ab3fb254600be0cbc59"
+    },
+    "19c35ad1883f49ed4b611b619c73b53466a9589b": {
+      "paper_id": "19c35ad1883f49ed4b611b619c73b53466a9589b",
+      "title": "Genome-wide association study identifies genetic loci for self-reported habitual sleep duration supported by accelerometer-derived estimates",
+      "authors": "H. Dashti, Samuel E Jones, Andrew R. Wood, et al.",
+      "year": 2019,
+      "journal": "Nature Communications",
+      "citations": 455,
+      "doi": "10.1038/s41467-019-08917-4",
+      "pmid": "30846698",
+      "abstract": "Sleep is an essential state of decreased activity and alertness but molecular factors regulating sleep duration remain unknown. Through genome-wide association analysis in 446,118 adults of European ancestry from the UK Biobank, we identify 78 loci for self-reported habitual sleep duration (p < 5 × 10−8; 43 loci at p < 6 × 10−9). Replication is observed for PAX8, VRK2, and FBXL12/UBL5/PIN1 loci in the CHARGE study (n = 47,180; p < 6.3 × 10−4), and 55 signals show sign-concordant effects. The 78 ",
+      "depth": 1,
+      "parent_id": "aec744be627af70905015831fe51585df077904f",
+      "relevance_score": 0.35200000000000004,
+      "url": "https://www.semanticscholar.org/paper/19c35ad1883f49ed4b611b619c73b53466a9589b"
+    },
+    "caa239832c066595d095d7a4d1fff09d4ca69b5a": {
+      "paper_id": "caa239832c066595d095d7a4d1fff09d4ca69b5a",
+      "title": "Twenty-Year Trends in Outcomes for Older Adults With Acute Myocardial Infarction in the United States",
+      "authors": "H. Krumholz, S. Normand, Yun Wang",
+      "year": 2019,
+      "journal": "JAMA Network Open",
+      "citations": 134,
+      "doi": "10.1001/jamanetworkopen.2019.1938",
+      "pmid": "30874787",
+      "abstract": "Key Points Question What are the patterns of hospitalizations, treatments, and outcomes for older patients with acute myocardial infarction (AMI) over a recent 20-year period in the United States? Findings In this cohort study of data from more than 4.3 million Medicare fee-for-service beneficiaries aged 65 years and older discharged with AMI, declines were found in AMI hospitalizations (914 to 566 per 100 000 beneficiary-years), 30-day mortality (20.0% to 12.4%), and 30-day all-cause readmissio",
+      "depth": 1,
+      "parent_id": "aec744be627af70905015831fe51585df077904f",
+      "relevance_score": 0.35200000000000004,
+      "url": "https://www.semanticscholar.org/paper/caa239832c066595d095d7a4d1fff09d4ca69b5a"
+    },
+    "4bdbbbe44ca42585de5b756c248890268005156c": {
+      "paper_id": "4bdbbbe44ca42585de5b756c248890268005156c",
+      "title": "Artificially Sweetened Beverages and Stroke, Coronary Heart Disease, and All-Cause Mortality in the Women’s Health Initiative",
+      "authors": "Y. Mossavar-Rahmani, Victor Kamensky, J. Manson, et al.",
+      "year": 2019,
+      "journal": "Stroke",
+      "citations": 104,
+      "doi": "10.1161/STROKEAHA.118.023100",
+      "pmid": "30802187",
+      "abstract": "Background and Purpose— We examine the association between self-reported consumption of artificially sweetened beverages (ASB) and stroke and its subtypes, coronary heart disease, and all-cause mortality in a cohort of postmenopausal US women. Methods— The analytic cohort included 81 714 women from the Women’s Health Initiative Observational Study, a multicenter longitudinal study of the health of 93 676 postmenopausal women of ages 50 to 79 years at baseline who enrolled in 1993 to 1998. This p",
+      "depth": 1,
+      "parent_id": "aec744be627af70905015831fe51585df077904f",
+      "relevance_score": 0.35200000000000004,
+      "url": "https://www.semanticscholar.org/paper/4bdbbbe44ca42585de5b756c248890268005156c"
+    },
+    "7096e76971f47720eb77c0bc76881030733e4ce9": {
+      "paper_id": "7096e76971f47720eb77c0bc76881030733e4ce9",
+      "title": "Whole-Genome Sequencing to Characterize Monogenic and Polygenic Contributions in Patients Hospitalized With Early-Onset Myocardial Infarction",
+      "authors": "A. Khera, M. Chaffin, S. Zekavat, et al.",
+      "year": 2019,
+      "journal": "Circulation",
+      "citations": 225,
+      "doi": "10.1161/CIRCULATIONAHA.118.035658",
+      "pmid": "30586733",
+      "abstract": "Background: The relative prevalence and clinical importance of monogenic mutations related to familial hypercholesterolemia and of high polygenic score (cumulative impact of many common variants) pathways for early-onset myocardial infarction remain uncertain. Whole-genome sequencing enables simultaneous ascertainment of both monogenic mutations and polygenic score for each individual. Methods: We performed deep-coverage whole-genome sequencing of 2081 patients from 4 racial subgroups hospitaliz",
+      "depth": 1,
+      "parent_id": "aec744be627af70905015831fe51585df077904f",
+      "relevance_score": 0.35200000000000004,
+      "url": "https://www.semanticscholar.org/paper/7096e76971f47720eb77c0bc76881030733e4ce9"
+    },
+    "4424baaf01be1d0f9482c3c9140cff206d36bc13": {
+      "paper_id": "4424baaf01be1d0f9482c3c9140cff206d36bc13",
+      "title": "Association of Light Physical Activity Measured by Accelerometry and Incidence of Coronary Heart Disease and Cardiovascular Disease in Older Women",
+      "authors": "A. LaCroix, John Bellettiere, Eileen Rillamas‐Sun, et al.",
+      "year": 2019,
+      "journal": "JAMA Network Open",
+      "citations": 126,
+      "doi": "10.1001/jamanetworkopen.2019.0419",
+      "pmid": "30874775",
+      "abstract": "Key Points Question Is light physical activity associated with reduced risk of heart disease in older women? Findings In this cohort study of 5861 women, the highest quartile of light physical activity was associated with a 42% reduced risk of myocardial infarction or coronary death and a 22% reduced risk of incident cardiovascular disease events compared with the lowest quartile of light physical activity. These reduced risks persisted after adjustment for sociodemographic, behavioral, and heal",
+      "depth": 1,
+      "parent_id": "aec744be627af70905015831fe51585df077904f",
+      "relevance_score": 0.35200000000000004,
+      "url": "https://www.semanticscholar.org/paper/4424baaf01be1d0f9482c3c9140cff206d36bc13"
+    },
+    "8826b114812333f7b154b6d8a1886a66ed09da31": {
+      "paper_id": "8826b114812333f7b154b6d8a1886a66ed09da31",
+      "title": "Food in the Anthropocene: the EAT–Lancet Commission on healthy diets from sustainable food systems",
+      "authors": "W. Willett, Johan Rockström, Johan Rockström, et al.",
+      "year": 2019,
+      "journal": "The Lancet",
+      "citations": 7314,
+      "doi": "10.1016/S0140-6736(18)31788-4",
+      "pmid": "30660336",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "f1a45c16fc1e3e36884646d1b50239fcedacdb7d",
+      "relevance_score": 0.35200000000000004,
+      "url": "https://www.semanticscholar.org/paper/8826b114812333f7b154b6d8a1886a66ed09da31"
+    },
+    "89f271cbb2544b34685bd8830e73da485ea6106e": {
+      "paper_id": "89f271cbb2544b34685bd8830e73da485ea6106e",
+      "title": "Global, regional, and national comparative risk assessment of 84 behavioural, environmental and occupational, and metabolic risks or clusters of risks, 1990–2016: a systematic analysis for the Global Burden of Disease Study 2016",
+      "authors": "E. Gakidou, A. Afshin, A. Abajobir, et al.",
+      "year": 2017,
+      "journal": "Lancet (London, England)",
+      "citations": 1819,
+      "doi": "10.1016/S0140-6736(17)32366-8",
+      "pmid": "28919119",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "f1a45c16fc1e3e36884646d1b50239fcedacdb7d",
+      "relevance_score": 0.336,
+      "url": "https://www.semanticscholar.org/paper/89f271cbb2544b34685bd8830e73da485ea6106e"
+    },
+    "669e743f89ba85e21ac5bf425e09e4719a0fc79d": {
+      "paper_id": "669e743f89ba85e21ac5bf425e09e4719a0fc79d",
+      "title": "Global, regional, and national age-sex specific mortality for 264 causes of death, 1980–2016: a systematic analysis for the Global Burden of Disease Study 2016",
+      "authors": "Amanuel Alemu Cristiana Kaja M Foad Semaw Ferede Victor Ol Abajobir Abbafati Abbas Abd-Allah Abera Aboyans Ad, A. Abajobir, C. Abbafati, et al.",
+      "year": 2017,
+      "journal": "Lancet (London, England)",
+      "citations": 4167,
+      "doi": "10.1016/S0140-6736(17)32152-9",
+      "pmid": "28919116",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "f1a45c16fc1e3e36884646d1b50239fcedacdb7d",
+      "relevance_score": 0.336,
+      "url": "https://www.semanticscholar.org/paper/669e743f89ba85e21ac5bf425e09e4719a0fc79d"
+    },
+    "a3a30110f3b16271808682e349661f64703a539a": {
+      "paper_id": "a3a30110f3b16271808682e349661f64703a539a",
+      "title": "Relation between door-to-balloon times and mortality after primary percutaneous coronary intervention over time: a retrospective study",
+      "authors": "B. Nallamothu, S. Normand, Yongfei Wang, et al.",
+      "year": 2015,
+      "journal": "The Lancet",
+      "citations": 308,
+      "doi": "10.1016/S0140-6736(14)61932-2",
+      "pmid": "25467573",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "caa239832c066595d095d7a4d1fff09d4ca69b5a",
+      "relevance_score": 0.32,
+      "url": "https://www.semanticscholar.org/paper/a3a30110f3b16271808682e349661f64703a539a"
+    },
+    "da285a058ffb9f1372ac396edbf1e029457efc4b": {
+      "paper_id": "da285a058ffb9f1372ac396edbf1e029457efc4b",
+      "title": "Trends in Hospitalizations and Outcomes for Acute Cardiovascular Disease and Stroke, 1999–2011",
+      "authors": "H. Krumholz, S. Normand, Yun Wang",
+      "year": 2014,
+      "journal": "Circulation",
+      "citations": 222,
+      "doi": "10.1161/CIRCULATIONAHA.113.007787",
+      "pmid": "25135276",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "caa239832c066595d095d7a4d1fff09d4ca69b5a",
+      "relevance_score": 0.31200000000000006,
+      "url": "https://www.semanticscholar.org/paper/da285a058ffb9f1372ac396edbf1e029457efc4b"
+    },
+    "dcd664903c512af017800185f4cacca1b06a18d1": {
+      "paper_id": "dcd664903c512af017800185f4cacca1b06a18d1",
+      "title": "The epidemic of the 20(th) century: coronary heart disease.",
+      "authors": "J. Dalen, J. Alpert, R. Goldberg, et al.",
+      "year": 2014,
+      "journal": "The American journal of medicine",
+      "citations": 295,
+      "doi": "10.1016/j.amjmed.2014.04.015",
+      "pmid": "24811552",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "caa239832c066595d095d7a4d1fff09d4ca69b5a",
+      "relevance_score": 0.31200000000000006,
+      "url": "https://www.semanticscholar.org/paper/dcd664903c512af017800185f4cacca1b06a18d1"
+    },
+    "64a6f9c328bc554feb01f02c2b3531884325d796": {
+      "paper_id": "64a6f9c328bc554feb01f02c2b3531884325d796",
+      "title": "Accelerometer-Measured Physical Activity and Sedentary Behavior in Relation to All-Cause Mortality: The Women's Health Study.",
+      "authors": "I. Lee, E. Shiroma, K. Evenson, et al.",
+      "year": 2018,
+      "journal": "Circulation",
+      "citations": 125,
+      "doi": "10.1161/CIRCULATIONAHA.117.031300",
+      "pmid": "29109088",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "4424baaf01be1d0f9482c3c9140cff206d36bc13",
+      "relevance_score": 0.344,
+      "url": "https://www.semanticscholar.org/paper/64a6f9c328bc554feb01f02c2b3531884325d796"
+    },
+    "8a8355e757fd94f46af38057ed4e77e83d969aaa": {
+      "paper_id": "8a8355e757fd94f46af38057ed4e77e83d969aaa",
+      "title": "The effect of physical activity on mortality and cardiovascular disease in 130 000 people from 17 high-income, middle-income, and low-income countries: the PURE study",
+      "authors": "S. Lear, Weihong Hu, S. Rangarajan, et al.",
+      "year": 2017,
+      "journal": "The Lancet",
+      "citations": 1006,
+      "doi": "10.1016/S0140-6736(17)31634-3",
+      "pmid": "28943267",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "4424baaf01be1d0f9482c3c9140cff206d36bc13",
+      "relevance_score": 0.336,
+      "url": "https://www.semanticscholar.org/paper/8a8355e757fd94f46af38057ed4e77e83d969aaa"
+    },
+    "dd632d96c8bd1ef0f00621d5e1d78a53d7d697fd": {
+      "paper_id": "dd632d96c8bd1ef0f00621d5e1d78a53d7d697fd",
+      "title": "Heart Disease and Stroke Statistics—2017 Update: A Report From the American Heart Association",
+      "authors": "E. Benjamin, M. Blaha, Stephanie E. Chiuve, et al.",
+      "year": 2017,
+      "journal": "Circulation",
+      "citations": 7715,
+      "doi": "10.1161/CIR.0000000000000485",
+      "pmid": "28122885",
+      "abstract": "WRITING GROUP MEMBERS Emelia J. Benjamin, MD, SCM, FAHA Michael J. Blaha, MD, MPH Stephanie E. Chiuve, ScD Mary Cushman, MD, MSc, FAHA Sandeep R. Das, MD, MPH, FAHA Rajat Deo, MD, MTR Sarah D. de Ferranti, MD, MPH James Floyd, MD, MS Myriam Fornage, PhD, FAHA Cathleen Gillespie, MS Carmen R. Isasi, MD, PhD, FAHA Monik C. Jiménez, ScD, SM Lori Chaffin Jordan, MD, PhD Suzanne E. Judd, PhD Daniel Lackland, DrPH, FAHA Judith H. Lichtman, PhD, MPH, FAHA Lynda Lisabeth, PhD, MPH, FAHA Simin Liu, MD, S",
+      "depth": 2,
+      "parent_id": "4424baaf01be1d0f9482c3c9140cff206d36bc13",
+      "relevance_score": 0.336,
+      "url": "https://www.semanticscholar.org/paper/dd632d96c8bd1ef0f00621d5e1d78a53d7d697fd"
+    }
+  },
+  "edges": [
+    {
+      "source": "706e4200144eddc965760fd1aa612b88ec0d986d",
+      "target": "67b00b60d50474328edd585b4e2769226a9eb981",
+      "depth": 1
+    },
+    {
+      "source": "aec744be627af70905015831fe51585df077904f",
+      "target": "67b00b60d50474328edd585b4e2769226a9eb981",
+      "depth": 1
+    },
+    {
+      "source": "fc132493b1454da722ca7c16645cb893ac381369",
+      "target": "67b00b60d50474328edd585b4e2769226a9eb981",
+      "depth": 1
+    },
+    {
+      "source": "13b25afc49e1e8a86e2c12be7af54d96c9521efb",
+      "target": "67b00b60d50474328edd585b4e2769226a9eb981",
+      "depth": 1
+    },
+    {
+      "source": "706e4200144eddc965760fd1aa612b88ec0d986d",
+      "target": "266795b0f0821b965f7651efd1e63a243a8ed86c",
+      "depth": 1
+    },
+    {
+      "source": "aec744be627af70905015831fe51585df077904f",
+      "target": "266795b0f0821b965f7651efd1e63a243a8ed86c",
+      "depth": 1
+    },
+    {
+      "source": "fc132493b1454da722ca7c16645cb893ac381369",
+      "target": "266795b0f0821b965f7651efd1e63a243a8ed86c",
+      "depth": 1
+    },
+    {
+      "source": "13b25afc49e1e8a86e2c12be7af54d96c9521efb",
+      "target": "266795b0f0821b965f7651efd1e63a243a8ed86c",
+      "depth": 1
+    },
+    {
+      "source": "706e4200144eddc965760fd1aa612b88ec0d986d",
+      "target": "839ac573e4f1dcb547b4d19ea505fed5a4292c3c",
+      "depth": 1
+    },
+    {
+      "source": "aec744be627af70905015831fe51585df077904f",
+      "target": "839ac573e4f1dcb547b4d19ea505fed5a4292c3c",
+      "depth": 1
+    },
+    {
+      "source": "fc132493b1454da722ca7c16645cb893ac381369",
+      "target": "839ac573e4f1dcb547b4d19ea505fed5a4292c3c",
+      "depth": 1
+    },
+    {
+      "source": "13b25afc49e1e8a86e2c12be7af54d96c9521efb",
+      "target": "839ac573e4f1dcb547b4d19ea505fed5a4292c3c",
+      "depth": 1
+    },
+    {
+      "source": "706e4200144eddc965760fd1aa612b88ec0d986d",
+      "target": "cc3a25f4d537f4a1c5210754113ca39e5a1d846e",
+      "depth": 1
+    },
+    {
+      "source": "aec744be627af70905015831fe51585df077904f",
+      "target": "cc3a25f4d537f4a1c5210754113ca39e5a1d846e",
+      "depth": 1
+    },
+    {
+      "source": "fc132493b1454da722ca7c16645cb893ac381369",
+      "target": "cc3a25f4d537f4a1c5210754113ca39e5a1d846e",
+      "depth": 1
+    },
+    {
+      "source": "13b25afc49e1e8a86e2c12be7af54d96c9521efb",
+      "target": "cc3a25f4d537f4a1c5210754113ca39e5a1d846e",
+      "depth": 1
+    },
+    {
+      "source": "706e4200144eddc965760fd1aa612b88ec0d986d",
+      "target": "f1a45c16fc1e3e36884646d1b50239fcedacdb7d",
+      "depth": 1
+    },
+    {
+      "source": "aec744be627af70905015831fe51585df077904f",
+      "target": "f1a45c16fc1e3e36884646d1b50239fcedacdb7d",
+      "depth": 1
+    },
+    {
+      "source": "fc132493b1454da722ca7c16645cb893ac381369",
+      "target": "f1a45c16fc1e3e36884646d1b50239fcedacdb7d",
+      "depth": 1
+    },
+    {
+      "source": "13b25afc49e1e8a86e2c12be7af54d96c9521efb",
+      "target": "f1a45c16fc1e3e36884646d1b50239fcedacdb7d",
+      "depth": 1
+    },
+    {
+      "source": "706e4200144eddc965760fd1aa612b88ec0d986d",
+      "target": "5c9ae5c2e03fc7e5f483703f5fa55c17de14e248",
+      "depth": 1
+    },
+    {
+      "source": "aec744be627af70905015831fe51585df077904f",
+      "target": "5c9ae5c2e03fc7e5f483703f5fa55c17de14e248",
+      "depth": 1
+    },
+    {
+      "source": "fc132493b1454da722ca7c16645cb893ac381369",
+      "target": "5c9ae5c2e03fc7e5f483703f5fa55c17de14e248",
+      "depth": 1
+    },
+    {
+      "source": "13b25afc49e1e8a86e2c12be7af54d96c9521efb",
+      "target": "5c9ae5c2e03fc7e5f483703f5fa55c17de14e248",
+      "depth": 1
+    },
+    {
+      "source": "706e4200144eddc965760fd1aa612b88ec0d986d",
+      "target": "3d89ddc4ae8ee360a3005ab3fb254600be0cbc59",
+      "depth": 1
+    },
+    {
+      "source": "aec744be627af70905015831fe51585df077904f",
+      "target": "3d89ddc4ae8ee360a3005ab3fb254600be0cbc59",
+      "depth": 1
+    },
+    {
+      "source": "fc132493b1454da722ca7c16645cb893ac381369",
+      "target": "3d89ddc4ae8ee360a3005ab3fb254600be0cbc59",
+      "depth": 1
+    },
+    {
+      "source": "13b25afc49e1e8a86e2c12be7af54d96c9521efb",
+      "target": "3d89ddc4ae8ee360a3005ab3fb254600be0cbc59",
+      "depth": 1
+    },
+    {
+      "source": "706e4200144eddc965760fd1aa612b88ec0d986d",
+      "target": "19c35ad1883f49ed4b611b619c73b53466a9589b",
+      "depth": 1
+    },
+    {
+      "source": "aec744be627af70905015831fe51585df077904f",
+      "target": "19c35ad1883f49ed4b611b619c73b53466a9589b",
+      "depth": 1
+    },
+    {
+      "source": "fc132493b1454da722ca7c16645cb893ac381369",
+      "target": "19c35ad1883f49ed4b611b619c73b53466a9589b",
+      "depth": 1
+    },
+    {
+      "source": "13b25afc49e1e8a86e2c12be7af54d96c9521efb",
+      "target": "19c35ad1883f49ed4b611b619c73b53466a9589b",
+      "depth": 1
+    },
+    {
+      "source": "706e4200144eddc965760fd1aa612b88ec0d986d",
+      "target": "caa239832c066595d095d7a4d1fff09d4ca69b5a",
+      "depth": 1
+    },
+    {
+      "source": "aec744be627af70905015831fe51585df077904f",
+      "target": "caa239832c066595d095d7a4d1fff09d4ca69b5a",
+      "depth": 1
+    },
+    {
+      "source": "fc132493b1454da722ca7c16645cb893ac381369",
+      "target": "caa239832c066595d095d7a4d1fff09d4ca69b5a",
+      "depth": 1
+    },
+    {
+      "source": "13b25afc49e1e8a86e2c12be7af54d96c9521efb",
+      "target": "caa239832c066595d095d7a4d1fff09d4ca69b5a",
+      "depth": 1
+    },
+    {
+      "source": "706e4200144eddc965760fd1aa612b88ec0d986d",
+      "target": "4bdbbbe44ca42585de5b756c248890268005156c",
+      "depth": 1
+    },
+    {
+      "source": "aec744be627af70905015831fe51585df077904f",
+      "target": "4bdbbbe44ca42585de5b756c248890268005156c",
+      "depth": 1
+    },
+    {
+      "source": "fc132493b1454da722ca7c16645cb893ac381369",
+      "target": "4bdbbbe44ca42585de5b756c248890268005156c",
+      "depth": 1
+    },
+    {
+      "source": "13b25afc49e1e8a86e2c12be7af54d96c9521efb",
+      "target": "4bdbbbe44ca42585de5b756c248890268005156c",
+      "depth": 1
+    },
+    {
+      "source": "706e4200144eddc965760fd1aa612b88ec0d986d",
+      "target": "7096e76971f47720eb77c0bc76881030733e4ce9",
+      "depth": 1
+    },
+    {
+      "source": "aec744be627af70905015831fe51585df077904f",
+      "target": "7096e76971f47720eb77c0bc76881030733e4ce9",
+      "depth": 1
+    },
+    {
+      "source": "fc132493b1454da722ca7c16645cb893ac381369",
+      "target": "7096e76971f47720eb77c0bc76881030733e4ce9",
+      "depth": 1
+    },
+    {
+      "source": "13b25afc49e1e8a86e2c12be7af54d96c9521efb",
+      "target": "7096e76971f47720eb77c0bc76881030733e4ce9",
+      "depth": 1
+    },
+    {
+      "source": "706e4200144eddc965760fd1aa612b88ec0d986d",
+      "target": "4424baaf01be1d0f9482c3c9140cff206d36bc13",
+      "depth": 1
+    },
+    {
+      "source": "aec744be627af70905015831fe51585df077904f",
+      "target": "4424baaf01be1d0f9482c3c9140cff206d36bc13",
+      "depth": 1
+    },
+    {
+      "source": "fc132493b1454da722ca7c16645cb893ac381369",
+      "target": "4424baaf01be1d0f9482c3c9140cff206d36bc13",
+      "depth": 1
+    },
+    {
+      "source": "13b25afc49e1e8a86e2c12be7af54d96c9521efb",
+      "target": "4424baaf01be1d0f9482c3c9140cff206d36bc13",
+      "depth": 1
+    },
+    {
+      "source": "f1a45c16fc1e3e36884646d1b50239fcedacdb7d",
+      "target": "8826b114812333f7b154b6d8a1886a66ed09da31",
+      "depth": 2
+    },
+    {
+      "source": "f1a45c16fc1e3e36884646d1b50239fcedacdb7d",
+      "target": "89f271cbb2544b34685bd8830e73da485ea6106e",
+      "depth": 2
+    },
+    {
+      "source": "f1a45c16fc1e3e36884646d1b50239fcedacdb7d",
+      "target": "669e743f89ba85e21ac5bf425e09e4719a0fc79d",
+      "depth": 2
+    },
+    {
+      "source": "caa239832c066595d095d7a4d1fff09d4ca69b5a",
+      "target": "a3a30110f3b16271808682e349661f64703a539a",
+      "depth": 2
+    },
+    {
+      "source": "caa239832c066595d095d7a4d1fff09d4ca69b5a",
+      "target": "da285a058ffb9f1372ac396edbf1e029457efc4b",
+      "depth": 2
+    },
+    {
+      "source": "caa239832c066595d095d7a4d1fff09d4ca69b5a",
+      "target": "dcd664903c512af017800185f4cacca1b06a18d1",
+      "depth": 2
+    },
+    {
+      "source": "4424baaf01be1d0f9482c3c9140cff206d36bc13",
+      "target": "64a6f9c328bc554feb01f02c2b3531884325d796",
+      "depth": 2
+    },
+    {
+      "source": "4424baaf01be1d0f9482c3c9140cff206d36bc13",
+      "target": "8a8355e757fd94f46af38057ed4e77e83d969aaa",
+      "depth": 2
+    },
+    {
+      "source": "4424baaf01be1d0f9482c3c9140cff206d36bc13",
+      "target": "dd632d96c8bd1ef0f00621d5e1d78a53d7d697fd",
+      "depth": 2
+    }
+  ],
+  "metadata": {
+    "created_at": "2025-12-22T22:45:20.321048",
+    "total_papers": 25,
+    "total_edges": 57
+  }
+}

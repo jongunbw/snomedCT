@@ -1,0 +1,2956 @@
+{
+  "papers": {
+    "8654c84f172e436081a973f1b500e4ac449a0bc0": {
+      "paper_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "title": "BRAVE-NET: Fully Automated Arterial Brain Vessel Segmentation in Patients With Cerebrovascular Disease",
+      "authors": "A. Hilbert, V. Madai, E. M. Akay, et al.",
+      "year": 2020,
+      "journal": "Frontiers in Artificial Intelligence",
+      "citations": 91,
+      "doi": "10.3389/frai.2020.552258",
+      "pmid": "33733207",
+      "abstract": "Introduction: Arterial brain vessel assessment is crucial for the diagnostic process in patients with cerebrovascular disease. Non-invasive neuroimaging techniques, such as time-of-flight (TOF) magnetic resonance angiography (MRA) imaging are applied in the clinical routine to depict arteries. They are, however, only visually assessed. Fully automated vessel segmentation integrated into the clinical routine could facilitate the time-critical diagnosis of vessel abnormalities and might facilitate",
+      "depth": 0,
+      "parent_id": null,
+      "relevance_score": 0.6173571428571429,
+      "url": "https://www.semanticscholar.org/paper/8654c84f172e436081a973f1b500e4ac449a0bc0"
+    },
+    "678d7db924485754f726c1049dd0c49961f26b32": {
+      "paper_id": "678d7db924485754f726c1049dd0c49961f26b32",
+      "title": "DeepVesselNet: Vessel Segmentation, Centerline Prediction, and Bifurcation Detection in 3-D Angiographic Volumes",
+      "authors": "Giles Tetteh, Velizar Efremov, N. Forkert, et al.",
+      "year": 2018,
+      "journal": "Frontiers in Neuroscience",
+      "citations": 241,
+      "doi": "10.3389/fnins.2020.592352",
+      "pmid": "33363452",
+      "abstract": "We present DeepVesselNet, an architecture tailored to the challenges faced when extracting vessel trees and networks and corresponding features in 3-D angiographic volumes using deep learning. We discuss the problems of low execution speed and high memory requirements associated with full 3-D networks, high-class imbalance arising from the low percentage (<3%) of vessel voxels, and unavailability of accurately annotated 3-D training data—and offer solutions as the building blocks of DeepVesselNe",
+      "depth": 0,
+      "parent_id": null,
+      "relevance_score": 0.5057857142857143,
+      "url": "https://www.semanticscholar.org/paper/678d7db924485754f726c1049dd0c49961f26b32"
+    },
+    "907d6d24ddf4a74491f611be6fb57fd102c6d9b0": {
+      "paper_id": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "title": "A U-Net Deep Learning Framework for High Performance Vessel Segmentation in Patients With Cerebrovascular Disease",
+      "authors": "Michelle Livne, J. Rieger, O. Aydin, et al.",
+      "year": 2019,
+      "journal": "Frontiers in Neuroscience",
+      "citations": 231,
+      "doi": "10.3389/fnins.2019.00097",
+      "pmid": "30872986",
+      "abstract": "Brain vessel status is a promising biomarker for better prevention and treatment in cerebrovascular disease. However, classic rule-based vessel segmentation algorithms need to be hand-crafted and are insufficiently validated. A specialized deep learning method—the U-net—is a promising alternative. Using labeled data from 66 patients with cerebrovascular disease, the U-net framework was optimized and evaluated with three metrics: Dice coefficient, 95% Hausdorff distance (95HD) and average Hausdor",
+      "depth": 0,
+      "parent_id": null,
+      "relevance_score": 0.5223571428571429,
+      "url": "https://www.semanticscholar.org/paper/907d6d24ddf4a74491f611be6fb57fd102c6d9b0"
+    },
+    "636caf10552e22e855ddd1855a55a6036267891c": {
+      "paper_id": "636caf10552e22e855ddd1855a55a6036267891c",
+      "title": "Multi-resolution CNN for brain vessel segmentation from cerebrovascular images of intracranial aneurysm: a comparison of U-Net and DeepMedic",
+      "authors": "T. Patel, N. Paliwal, Prakhar Jaiswal, et al.",
+      "year": 2020,
+      "journal": "N/A",
+      "citations": 28,
+      "doi": "10.1117/12.2549761",
+      "pmid": "",
+      "abstract": "Background: Vascular segmentation of cerebral vascular imaging is tedious and manual, hindering translation of imagebased computational tools for neurovascular disease (such as intracranial aneurysm) management. Current cerebrovascular segmentation techniques use classic model-based algorithms, but such algorithms are incapable of distinguishing vasculature from artifacts. Deep Learning, specifically the widely accepted U-Net architecture, could be an effective alternative to conventional approa",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.4913571428571429,
+      "url": "https://www.semanticscholar.org/paper/636caf10552e22e855ddd1855a55a6036267891c"
+    },
+    "27c761258329eddb90b64d52679ff190cb4527b5": {
+      "paper_id": "27c761258329eddb90b64d52679ff190cb4527b5",
+      "title": "Recurrent Residual Convolutional Neural Network based on U-Net (R2U-Net) for Medical Image Segmentation",
+      "authors": "Md. Zahangir Alom, Mahmudul Hasan, C. Yakopcic, et al.",
+      "year": 2018,
+      "journal": "ArXiv",
+      "citations": 1149,
+      "doi": "",
+      "pmid": "",
+      "abstract": "Deep learning (DL) based semantic segmentation methods have been providing state-of-the-art performance in the last few years. More specifically, these techniques have been successfully applied to medical image classification, segmentation, and detection tasks. One deep learning technique, U-Net, has become one of the most popular for these applications. In this paper, we propose a Recurrent Convolutional Neural Network (RCNN) based on U-Net as well as a Recurrent Residual Convolutional Neural N",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.49078571428571427,
+      "url": "https://www.semanticscholar.org/paper/27c761258329eddb90b64d52679ff190cb4527b5"
+    },
+    "6e5865bb00875421c5cdfdc36f0ff7c5dc35995c": {
+      "paper_id": "6e5865bb00875421c5cdfdc36f0ff7c5dc35995c",
+      "title": "Use of 2D U-Net Convolutional Neural Networks for Automated Cartilage and Meniscus Segmentation of Knee MR Imaging Data to Determine Relaxometry and Morphometry.",
+      "authors": "Berk Norman, V. Pedoia, S. Majumdar",
+      "year": 2018,
+      "journal": "Radiology",
+      "citations": 349,
+      "doi": "10.1148/radiol.2018172322",
+      "pmid": "29584598",
+      "abstract": "Purpose To analyze how automatic segmentation translates in accuracy and precision to morphology and relaxometry compared with manual segmentation and increases the speed and accuracy of the work flow that uses quantitative magnetic resonance (MR) imaging to study knee degenerative diseases such as osteoarthritis (OA). Materials and Methods This retrospective study involved the analysis of 638 MR imaging volumes from two data cohorts acquired at 3.0 T: (a) spoiled gradient-recalled acquisition i",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.48542857142857143,
+      "url": "https://www.semanticscholar.org/paper/6e5865bb00875421c5cdfdc36f0ff7c5dc35995c"
+    },
+    "2446fefa0b4466592254ee90bad6737a511351ff": {
+      "paper_id": "2446fefa0b4466592254ee90bad6737a511351ff",
+      "title": "Automatic lung segmentation in routine imaging is primarily a data diversity problem, not a methodology problem",
+      "authors": "J. Hofmanninger, F. Prayer, Jeanny Pan, et al.",
+      "year": 2020,
+      "journal": "European Radiology Experimental",
+      "citations": 492,
+      "doi": "10.1186/s41747-020-00173-2",
+      "pmid": "32814998",
+      "abstract": "Automated segmentation of anatomical structures is a crucial step in image analysis. For lung segmentation in computed tomography, a variety of approaches exists, involving sophisticated pipelines trained and validated on different datasets. However, the clinical applicability of these approaches across diseases remains limited. We compared four generic deep learning approaches trained on various datasets and two readily available lung segmentation algorithms. We performed evaluation on routine ",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.45321428571428574,
+      "url": "https://www.semanticscholar.org/paper/2446fefa0b4466592254ee90bad6737a511351ff"
+    },
+    "42b0a8f757e45462e627e57f9af7e9849dcdacdf": {
+      "paper_id": "42b0a8f757e45462e627e57f9af7e9849dcdacdf",
+      "title": "UNet++: Redesigning Skip Connections to Exploit Multiscale Features in Image Segmentation",
+      "authors": "Zongwei Zhou, M. R. Siddiquee, Nima Tajbakhsh, et al.",
+      "year": 2019,
+      "journal": "IEEE Transactions on Medical Imaging",
+      "citations": 3207,
+      "doi": "10.1109/TMI.2019.2959609",
+      "pmid": "31841402",
+      "abstract": "The state-of-the-art models for medical image segmentation are variants of U-Net and fully convolutional networks (FCN). Despite their success, these models have two limitations: (1) their optimal depth is apriori unknown, requiring extensive architecture search or inefficient ensemble of models of varying depths; and (2) their skip connections impose an unnecessarily restrictive fusion scheme, forcing aggregation only at the same-scale feature maps of the encoder and decoder sub-networks. To ov",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.44521428571428573,
+      "url": "https://www.semanticscholar.org/paper/42b0a8f757e45462e627e57f9af7e9849dcdacdf"
+    },
+    "e52393ca944c9fb8b4add3f04435f04c2d19fbd0": {
+      "paper_id": "e52393ca944c9fb8b4add3f04435f04c2d19fbd0",
+      "title": "Artificial intelligence to diagnose ischemic stroke and identify large vessel occlusions: a systematic review",
+      "authors": "Nick M. Murray, M. Unberath, G. Hager, et al.",
+      "year": 2019,
+      "journal": "Journal of NeuroInterventional Surgery",
+      "citations": 238,
+      "doi": "10.1136/neurintsurg-2019-015135",
+      "pmid": "31594798",
+      "abstract": "Background and purpose Acute stroke caused by large vessel occlusions (LVOs) requires emergent detection and treatment by endovascular thrombectomy. However, radiologic LVO detection and treatment is subject to variable delays and human expertise, resulting in morbidity. Imaging software using artificial intelligence (AI) and machine learning (ML), a branch of AI, may improve rapid frontline detection of LVO strokes. This report is a systematic review of AI in acute LVO stroke identification and",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.44521428571428573,
+      "url": "https://www.semanticscholar.org/paper/e52393ca944c9fb8b4add3f04435f04c2d19fbd0"
+    },
+    "00a43fd83bef341da691695dc9acd3c9f6c4338f": {
+      "paper_id": "00a43fd83bef341da691695dc9acd3c9f6c4338f",
+      "title": "Multi-Scale Self-Guided Attention for Medical Image Segmentation",
+      "authors": "Ashish Sinha, J. Dolz",
+      "year": 2019,
+      "journal": "IEEE Journal of Biomedical and Health Informatics",
+      "citations": 477,
+      "doi": "10.1109/JBHI.2020.2986926",
+      "pmid": "32305947",
+      "abstract": "Even though convolutional neural networks (CNNs) are driving progress in medical image segmentation, standard models still have some drawbacks. First, the use of multi-scale approaches, i.e., encoder-decoder architectures, leads to a redundant use of information, where similar low-level features are extracted multiple times at multiple scales. Second, long-range feature dependencies are not efficiently modeled, resulting in non-optimal discriminative feature representations associated with each ",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.41950000000000004,
+      "url": "https://www.semanticscholar.org/paper/00a43fd83bef341da691695dc9acd3c9f6c4338f"
+    },
+    "cab372bc3824780cce20d9dd1c22d4df39ed081a": {
+      "paper_id": "cab372bc3824780cce20d9dd1c22d4df39ed081a",
+      "title": "DeepLab: Semantic Image Segmentation with Deep Convolutional Nets, Atrous Convolution, and Fully Connected CRFs",
+      "authors": "Liang-Chieh Chen, G. Papandreou, Iasonas Kokkinos, et al.",
+      "year": 2016,
+      "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "citations": 19970,
+      "doi": "10.1109/TPAMI.2017.2699184",
+      "pmid": "28463186",
+      "abstract": "In this work we address the task of semantic image segmentation with Deep Learning and make three main contributions that are experimentally shown to have substantial practical merit. First, we highlight convolution with upsampled filters, or ‘atrous convolution’, as a powerful tool in dense prediction tasks. Atrous convolution allows us to explicitly control the resolution at which feature responses are computed within Deep Convolutional Neural Networks. It also allows us to effectively enlarge",
+      "depth": 1,
+      "parent_id": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "relevance_score": 0.41800000000000004,
+      "url": "https://www.semanticscholar.org/paper/cab372bc3824780cce20d9dd1c22d4df39ed081a"
+    },
+    "a63fd82a35c41b9a07f72b696623da9e33ca075a": {
+      "paper_id": "a63fd82a35c41b9a07f72b696623da9e33ca075a",
+      "title": "Deep Learning in Neuroradiology",
+      "authors": "G. Zaharchuk, E. Gong, M. Wintermark, et al.",
+      "year": 2018,
+      "journal": "American Journal of Neuroradiology",
+      "citations": 232,
+      "doi": "10.3174/ajnr.A5543",
+      "pmid": "29419402",
+      "abstract": "SUMMARY: Deep learning is a form of machine learning using a convolutional neural network architecture that shows tremendous promise for imaging applications. It is increasingly being adapted from its original demonstration in computer vision applications to medical imaging. Because of the high volume and wealth of multimodal imaging information acquired in typical studies, neuroradiology is poised to be an early adopter of deep learning. Compelling deep learning research applications have been ",
+      "depth": 1,
+      "parent_id": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "relevance_score": 0.4147142857142857,
+      "url": "https://www.semanticscholar.org/paper/a63fd82a35c41b9a07f72b696623da9e33ca075a"
+    },
+    "8da55e685a7bef9c897788ab519a8710c695c419": {
+      "paper_id": "8da55e685a7bef9c897788ab519a8710c695c419",
+      "title": "Holistically-Nested Edge Detection",
+      "authors": "Saining Xie, Z. Tu",
+      "year": 2015,
+      "journal": "International Journal of Computer Vision",
+      "citations": 3737,
+      "doi": "10.1007/s11263-017-1004-z",
+      "pmid": "",
+      "abstract": "We develop a new edge detection algorithm that addresses two important issues in this long-standing vision problem: (1) holistic image training and prediction; and (2) multi-scale and multi-level feature learning. Our proposed method, holistically-nested edge detection (HED), performs image-to-image prediction by means of a deep learning model that leverages fully convolutional neural networks and deeply-supervised nets. HED automatically learns rich hierarchical representations (guided by deep ",
+      "depth": 1,
+      "parent_id": "678d7db924485754f726c1049dd0c49961f26b32",
+      "relevance_score": 0.4132142857142857,
+      "url": "https://www.semanticscholar.org/paper/8da55e685a7bef9c897788ab519a8710c695c419"
+    },
+    "e0067a9c3f30aab46d9e6f8844dc36e83c85869f": {
+      "paper_id": "e0067a9c3f30aab46d9e6f8844dc36e83c85869f",
+      "title": "Automatic Brain Tumor Detection and Segmentation Using U-Net Based Fully Convolutional Networks",
+      "authors": "Hao Dong, Guang Yang, Fangde Liu, et al.",
+      "year": 2017,
+      "journal": "ArXiv",
+      "citations": 757,
+      "doi": "10.1007/978-3-319-60964-5_44",
+      "pmid": "",
+      "abstract": "A major challenge in brain tumor treatment planning and quantitative evaluation is determination of the tumor extent. The noninvasive magnetic resonance imaging (MRI) technique has emerged as a front-line diagnostic tool for brain tumors without ionizing radiation. Manual segmentation of brain tumor extent from 3D MRI volumes is a very time-consuming task and the performance is highly relied on operator’s experience. In this context, a reliable fully automatic segmentation method for the brain t",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.40671428571428575,
+      "url": "https://www.semanticscholar.org/paper/e0067a9c3f30aab46d9e6f8844dc36e83c85869f"
+    },
+    "0b444f74dd9cc06c2833dd15f9258ef5e169e6ea": {
+      "paper_id": "0b444f74dd9cc06c2833dd15f9258ef5e169e6ea",
+      "title": "UNet 3+: A Full-Scale Connected UNet for Medical Image Segmentation",
+      "authors": "Huimin Huang, Lanfen Lin, Ruofeng Tong, et al.",
+      "year": 2020,
+      "journal": "ICASSP 2020 - 2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+      "citations": 2315,
+      "doi": "10.1109/ICASSP40776.2020.9053405",
+      "pmid": "",
+      "abstract": "Recently, a growing interest has been seen in deep learning-based semantic segmentation. UNet, which is one of deep learning networks with an encoder-decoder architecture, is widely used in medical image segmentation. Combining multi-scale features is one of important factors for accurate segmentation. UNet++ was developed as a modified Unet by designing an architecture with nested and dense skip connections. However, it does not explore sufficient information from full scales and there is still",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.405,
+      "url": "https://www.semanticscholar.org/paper/0b444f74dd9cc06c2833dd15f9258ef5e169e6ea"
+    },
+    "5f8bc6319446f38d62fb154505312115e7f59baf": {
+      "paper_id": "5f8bc6319446f38d62fb154505312115e7f59baf",
+      "title": "Segmentation of corneal endothelium images using a U-Net-based convolutional neural network",
+      "authors": "A. Fabijańska",
+      "year": 2018,
+      "journal": "Artificial intelligence in medicine",
+      "citations": 96,
+      "doi": "10.1016/j.artmed.2018.04.004",
+      "pmid": "29680687",
+      "abstract": "",
+      "depth": 1,
+      "parent_id": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "relevance_score": 0.40349999999999997,
+      "url": "https://www.semanticscholar.org/paper/5f8bc6319446f38d62fb154505312115e7f59baf"
+    },
+    "6dbc5b57a37c041e02abd808f054791ca325239f": {
+      "paper_id": "6dbc5b57a37c041e02abd808f054791ca325239f",
+      "title": "Thrombus Imaging Characteristics and Outcomes in Acute Ischemic Stroke Patients Undergoing Endovascular Treatment.",
+      "authors": "B. Dutra, M. Tolhuisen, Heitor Alves, et al.",
+      "year": 2019,
+      "journal": "Stroke",
+      "citations": 95,
+      "doi": "10.1161/STROKEAHA.118.024247",
+      "pmid": "31216961",
+      "abstract": "Background and Purpose- Thrombus imaging characteristics have been reported to be useful to predict functional outcome and reperfusion in acute ischemic stroke. However, conflicting data about this subject exist in patients undergoing endovascular treatment. Therefore, we aimed to evaluate whether thrombus imaging characteristics assessed on computed tomography are associated with outcomes in patients with acute ischemic stroke treated by endovascular treatment. Methods- The MR CLEAN (Multicente",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.402,
+      "url": "https://www.semanticscholar.org/paper/6dbc5b57a37c041e02abd808f054791ca325239f"
+    },
+    "50004c086ffd6a201a4b782281aaa930fbfe6ecf": {
+      "paper_id": "50004c086ffd6a201a4b782281aaa930fbfe6ecf",
+      "title": "V-Net: Fully Convolutional Neural Networks for Volumetric Medical Image Segmentation",
+      "authors": "F. Milletarì, N. Navab, Seyed-Ahmad Ahmadi",
+      "year": 2016,
+      "journal": "2016 Fourth International Conference on 3D Vision (3DV)",
+      "citations": 9841,
+      "doi": "10.1109/3DV.2016.79",
+      "pmid": "",
+      "abstract": "Convolutional Neural Networks (CNNs) have been recently employed to solve problems from both the computer vision and medical image analysis fields. Despite their popularity, most approaches are only able to process 2D images while most medical data used in clinical practice consists of 3D volumes. In this work we propose an approach to 3D image segmentation based on a volumetric, fully convolutional, neural network. Our CNN is trained end-to-end on MRI volumes depicting prostate, and learns to p",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.3955,
+      "url": "https://www.semanticscholar.org/paper/50004c086ffd6a201a4b782281aaa930fbfe6ecf"
+    },
+    "edcfcddee5e319dce8aa4057a784d5ba1969437c": {
+      "paper_id": "edcfcddee5e319dce8aa4057a784d5ba1969437c",
+      "title": "Deep Retinal Image Understanding",
+      "authors": "Kevis-Kokitsi Maninis, J. Pont-Tuset, Pablo Arbeláez, et al.",
+      "year": 2016,
+      "journal": "N/A",
+      "citations": 525,
+      "doi": "10.1007/978-3-319-46723-8_17",
+      "pmid": "",
+      "abstract": "This paper presents Deep Retinal Image Understanding (DRIU), a unified framework of retinal image analysis that provides both retinal vessel and optic disc segmentation. We make use of deep Convolutional Neural Networks (CNNs), which have proven revolutionary in other fields of computer vision such as object detection and image classification, and we bring their power to the study of eye fundus images. DRIU uses a base network architecture on which two set of specialized layers are trained to so",
+      "depth": 1,
+      "parent_id": "678d7db924485754f726c1049dd0c49961f26b32",
+      "relevance_score": 0.3955,
+      "url": "https://www.semanticscholar.org/paper/edcfcddee5e319dce8aa4057a784d5ba1969437c"
+    },
+    "0485745f7470856427b76abe2b68797b9e2a8bd1": {
+      "paper_id": "0485745f7470856427b76abe2b68797b9e2a8bd1",
+      "title": "Robust liver vessel extraction using 3D U-Net with variant dice loss function",
+      "authors": "Qing Huang, Jinfeng Sun, H. Ding, et al.",
+      "year": 2018,
+      "journal": "Computers in biology and medicine",
+      "citations": 176,
+      "doi": "10.1016/j.compbiomed.2018.08.018",
+      "pmid": "30144657",
+      "abstract": "",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.389,
+      "url": "https://www.semanticscholar.org/paper/0485745f7470856427b76abe2b68797b9e2a8bd1"
+    },
+    "86da68568ad3c22154f56f4f821ba7954109c11c": {
+      "paper_id": "86da68568ad3c22154f56f4f821ba7954109c11c",
+      "title": "Pushing the Boundaries of Boundary Detection using Deep Learning",
+      "authors": "Iasonas Kokkinos",
+      "year": 2015,
+      "journal": "arXiv: Computer Vision and Pattern Recognition",
+      "citations": 240,
+      "doi": "",
+      "pmid": "",
+      "abstract": "In this work we show that adapting Deep Convolutional Neural Network training to the task of boundary detection can result in substantial improvements over the current state-of-the-art in boundary detection. \nOur contributions consist firstly in combining a careful design of the loss for boundary detection training, a multi-resolution architecture and training with external data to improve the detection accuracy of the current state of the art. When measured on the standard Berkeley Segmentation",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.3875,
+      "url": "https://www.semanticscholar.org/paper/86da68568ad3c22154f56f4f821ba7954109c11c"
+    },
+    "709c509e97c1d6e2361ea30568690f63f8ac2bc6": {
+      "paper_id": "709c509e97c1d6e2361ea30568690f63f8ac2bc6",
+      "title": "Pixel-wise Deep Learning for Contour Detection",
+      "authors": "Jyh-Jing Hwang, Tyng-Luh Liu",
+      "year": 2015,
+      "journal": "CoRR",
+      "citations": 110,
+      "doi": "",
+      "pmid": "",
+      "abstract": "We address the problem of contour detection via per-pixel classifications of edge point. To facilitate the process, the proposed approach leverages with DenseNet, an efficient implementation of multiscale convolutional neural networks (CNNs), to extract an informative feature vector for each pixel and uses an SVM classifier to accomplish contour detection. In the experiment of contour detection, we look into the effectiveness of combining per-pixel features from different CNN layers and verify t",
+      "depth": 1,
+      "parent_id": "678d7db924485754f726c1049dd0c49961f26b32",
+      "relevance_score": 0.3875,
+      "url": "https://www.semanticscholar.org/paper/709c509e97c1d6e2361ea30568690f63f8ac2bc6"
+    },
+    "9207dab2492e8a95fe5e024998d58aea1bf23441": {
+      "paper_id": "9207dab2492e8a95fe5e024998d58aea1bf23441",
+      "title": "using Deep Learning",
+      "authors": "Prof. Samra Turajilic, Prof. James Larkin, Dr. Guang Yang",
+      "year": 2020,
+      "journal": "N/A",
+      "citations": 241,
+      "doi": "",
+      "pmid": "",
+      "abstract": "",
+      "depth": 1,
+      "parent_id": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "relevance_score": 0.38250000000000006,
+      "url": "https://www.semanticscholar.org/paper/9207dab2492e8a95fe5e024998d58aea1bf23441"
+    },
+    "b8e9fc311a6f2d9e60a62d8e18163b208cbe0b3c": {
+      "paper_id": "b8e9fc311a6f2d9e60a62d8e18163b208cbe0b3c",
+      "title": "Automatic Liver and Tumor Segmentation of CT and MRI Volumes using Cascaded Fully Convolutional Neural Networks",
+      "authors": "P. Christ, Florian Ettlinger, Felix Grün, et al.",
+      "year": 2017,
+      "journal": "ArXiv",
+      "citations": 351,
+      "doi": "",
+      "pmid": "",
+      "abstract": "Automatic segmentation of the liver and hepatic lesions is an important step towards deriving quantitative biomarkers for accurate clinical diagnosis and computer-aided decision support systems. This paper presents a method to automatically segment liver and lesions in CT and MRI abdomen images using cascaded fully convolutional neural networks (CFCNs) enabling the segmentation of a large-scale medical trial or quantitative image analysis. We train and cascade two FCNs for a combined segmentatio",
+      "depth": 1,
+      "parent_id": "678d7db924485754f726c1049dd0c49961f26b32",
+      "relevance_score": 0.381,
+      "url": "https://www.semanticscholar.org/paper/b8e9fc311a6f2d9e60a62d8e18163b208cbe0b3c"
+    },
+    "39ad6c911f3351a3b390130a6e4265355b4d593b": {
+      "paper_id": "39ad6c911f3351a3b390130a6e4265355b4d593b",
+      "title": "Semantic Image Segmentation with Deep Convolutional Nets and Fully Connected CRFs",
+      "authors": "Liang-Chieh Chen, G. Papandreou, Iasonas Kokkinos, et al.",
+      "year": 2014,
+      "journal": "CoRR",
+      "citations": 5133,
+      "doi": "",
+      "pmid": "",
+      "abstract": "Deep Convolutional Neural Networks (DCNNs) have recently shown state of the art performance in high level vision tasks, such as image classification and object detection. This work brings together methods from DCNNs and probabilistic graphical models for addressing the task of pixel-level classification (also called \"semantic image segmentation\"). We show that responses at the final layer of DCNNs are not sufficiently localized for accurate object segmentation. This is due to the very invariance",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.37950000000000006,
+      "url": "https://www.semanticscholar.org/paper/39ad6c911f3351a3b390130a6e4265355b4d593b"
+    },
+    "ddd388c5e4094cb827c1d072a20278aa9ed2aa14": {
+      "paper_id": "ddd388c5e4094cb827c1d072a20278aa9ed2aa14",
+      "title": "European Stroke Organisation (ESO) – European Society for Minimally Invasive Neurological Therapy (ESMINT) Guidelines on Mechanical Thrombectomy in Acute Ischaemic StrokeEndorsed by Stroke Alliance for Europe (SAFE)",
+      "authors": "G. Turc, P. Bhogal, U. Fischer, et al.",
+      "year": 2019,
+      "journal": "European Stroke Journal",
+      "citations": 470,
+      "doi": "10.1177/2396987319832140",
+      "pmid": "31165090",
+      "abstract": "Background Mechanical thrombectomy (MT) has become the cornerstone of acute ischaemic stroke management in patients with large vessel occlusion (LVO). The aim of this guideline document is to assist physicians in their clinical decisions with regard to MT. Methods These Guidelines were developed based on the standard operating procedure of the European Stroke Organisation and followed the Grading of Recommendations, Assessment, Development, and Evaluation (GRADE) approach. An interdisciplinary w",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.3777142857142858,
+      "url": "https://www.semanticscholar.org/paper/ddd388c5e4094cb827c1d072a20278aa9ed2aa14"
+    },
+    "60f791a926ed64830736d3d25ae0dbd89e60671d": {
+      "paper_id": "60f791a926ed64830736d3d25ae0dbd89e60671d",
+      "title": "Adaptive Pyramid Context Network for Semantic Segmentation",
+      "authors": "Junjun He, Zhongying Deng, Lei Zhou, et al.",
+      "year": 2019,
+      "journal": "2019 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "citations": 370,
+      "doi": "10.1109/CVPR.2019.00770",
+      "pmid": "",
+      "abstract": "Recent studies witnessed that context features can significantly improve the performance of deep semantic segmentation networks. Current context based segmentation methods differ with each other in how to construct context features and perform differently in practice. This paper firstly introduces three desirable properties of context features in segmentation task. Specially, we find that Global-guided Local Affinity (GLA) can play a vital role in constructing effective context features, while t",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.37450000000000006,
+      "url": "https://www.semanticscholar.org/paper/60f791a926ed64830736d3d25ae0dbd89e60671d"
+    },
+    "7c2bcf6f32b05a04cd3444c030db743e5666af88": {
+      "paper_id": "7c2bcf6f32b05a04cd3444c030db743e5666af88",
+      "title": "Efficient multi‐scale 3D CNN with fully connected CRF for accurate brain lesion segmentation",
+      "authors": "K. Kamnitsas, C. Ledig, V. Newcombe, et al.",
+      "year": 2016,
+      "journal": "Medical Image Analysis",
+      "citations": 3178,
+      "doi": "10.1016/j.media.2016.10.004",
+      "pmid": "27865153",
+      "abstract": "",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.373,
+      "url": "https://www.semanticscholar.org/paper/7c2bcf6f32b05a04cd3444c030db743e5666af88"
+    },
+    "9c9d7247f8c51ec5a02b0d911d1d7b9e8160495d": {
+      "paper_id": "9c9d7247f8c51ec5a02b0d911d1d7b9e8160495d",
+      "title": "TensorFlow: Large-Scale Machine Learning on Heterogeneous Distributed Systems",
+      "authors": "Martín Abadi, Ashish Agarwal, P. Barham, et al.",
+      "year": 2016,
+      "journal": "ArXiv",
+      "citations": 11504,
+      "doi": "",
+      "pmid": "",
+      "abstract": "TensorFlow is an interface for expressing machine learning algorithms, and an implementation for executing such algorithms. A computation expressed using TensorFlow can be executed with little or no change on a wide variety of heterogeneous systems, ranging from mobile devices such as phones and tablets up to large-scale distributed systems of hundreds of machines and thousands of computational devices such as GPU cards. The system is flexible and can be used to express a wide variety of algorit",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.373,
+      "url": "https://www.semanticscholar.org/paper/9c9d7247f8c51ec5a02b0d911d1d7b9e8160495d"
+    },
+    "59d5a686c82c9c73ee5f6ef42b8be0c245dc84b1": {
+      "paper_id": "59d5a686c82c9c73ee5f6ef42b8be0c245dc84b1",
+      "title": "Automatic Liver and Lesion Segmentation in CT Using Cascaded Fully Convolutional Neural Networks and 3D Conditional Random Fields",
+      "authors": "P. Christ, Mohamed Ezzeldin A. Elshaer, Florian Ettlinger, et al.",
+      "year": 2016,
+      "journal": "ArXiv",
+      "citations": 661,
+      "doi": "10.1007/978-3-319-46723-8_48",
+      "pmid": "",
+      "abstract": "Automatic segmentation of the liver and its lesion is an important step towards deriving quantitative biomarkers for accurate clinical diagnosis and computer-aided decision support systems. This paper presents a method to automatically segment liver and lesions in CT abdomen images using cascaded fully convolutional neural networks (CFCNs) and dense 3D conditional random fields (CRFs). We train and cascade two FCNs for a combined segmentation of the liver and its lesions. In the first step, we t",
+      "depth": 1,
+      "parent_id": "678d7db924485754f726c1049dd0c49961f26b32",
+      "relevance_score": 0.373,
+      "url": "https://www.semanticscholar.org/paper/59d5a686c82c9c73ee5f6ef42b8be0c245dc84b1"
+    },
+    "7fc464470b441c691d10e7331b14a525bc79b8bb": {
+      "paper_id": "7fc464470b441c691d10e7331b14a525bc79b8bb",
+      "title": "3D U-Net: Learning Dense Volumetric Segmentation from Sparse Annotation",
+      "authors": "Özgün Çiçek, A. Abdulkadir, S. Lienkamp, et al.",
+      "year": 2016,
+      "journal": "N/A",
+      "citations": 7376,
+      "doi": "10.1007/978-3-319-46723-8_49",
+      "pmid": "",
+      "abstract": "This paper introduces a network for volumetric segmentation that learns from sparsely annotated volumetric images. We outline two attractive use cases of this method: (1) In a semi-automated setup, the user annotates some slices in the volume to be segmented. The network learns from these sparse annotations and provides a dense 3D segmentation. (2) In a fully-automated setup, we assume that a representative, sparsely annotated training set exists. Trained on this data set, the network densely se",
+      "depth": 1,
+      "parent_id": "678d7db924485754f726c1049dd0c49961f26b32",
+      "relevance_score": 0.373,
+      "url": "https://www.semanticscholar.org/paper/7fc464470b441c691d10e7331b14a525bc79b8bb"
+    },
+    "c69eb33b4410b6f6ac3a67abb58c5f559de1a24d": {
+      "paper_id": "c69eb33b4410b6f6ac3a67abb58c5f559de1a24d",
+      "title": "A Survey of Graph Cuts/Graph Search Based Medical Image Segmentation",
+      "authors": "Xinjian Chen, Lingjiao Pan",
+      "year": 2018,
+      "journal": "IEEE Reviews in Biomedical Engineering",
+      "citations": 111,
+      "doi": "10.1109/RBME.2018.2798701",
+      "pmid": "29994356",
+      "abstract": "",
+      "depth": 1,
+      "parent_id": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "relevance_score": 0.3665,
+      "url": "https://www.semanticscholar.org/paper/c69eb33b4410b6f6ac3a67abb58c5f559de1a24d"
+    },
+    "b0c065cd43aa7280e766b5dcbcc7e26abce59330": {
+      "paper_id": "b0c065cd43aa7280e766b5dcbcc7e26abce59330",
+      "title": "SegNet: A Deep Convolutional Encoder-Decoder Architecture for Image Segmentation",
+      "authors": "Vijay Badrinarayanan, Alex Kendall, R. Cipolla",
+      "year": 2015,
+      "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "citations": 17142,
+      "doi": "10.1109/TPAMI.2016.2644615",
+      "pmid": "28060704",
+      "abstract": "We present a novel and practical deep fully convolutional neural network architecture for semantic pixel-wise segmentation termed SegNet. This core trainable segmentation engine consists of an encoder network, a corresponding decoder network followed by a pixel-wise classification layer. The architecture of the encoder network is topologically identical to the 13 convolutional layers in the VGG16 network [1] . The role of the decoder network is to map the low resolution encoder feature maps to f",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.365,
+      "url": "https://www.semanticscholar.org/paper/b0c065cd43aa7280e766b5dcbcc7e26abce59330"
+    },
+    "b57e6468740d9320f3f14c6079168b8e21366416": {
+      "paper_id": "b57e6468740d9320f3f14c6079168b8e21366416",
+      "title": "The History Began from AlexNet: A Comprehensive Survey on Deep Learning Approaches",
+      "authors": "Md. Zahangir Alom, T. Taha, C. Yakopcic, et al.",
+      "year": 2018,
+      "journal": "ArXiv",
+      "citations": 964,
+      "doi": "",
+      "pmid": "",
+      "abstract": "Deep learning has demonstrated tremendous success in variety of application domains in the past few years. This new field of machine learning has been growing rapidly and applied in most of the application domains with some new modalities of applications, which helps to open new opportunity. There are different methods have been proposed on different category of learning approaches, which includes supervised, semi-supervised and un-supervised learning. The experimental results show state-of-the-",
+      "depth": 2,
+      "parent_id": "27c761258329eddb90b64d52679ff190cb4527b5",
+      "relevance_score": 0.43721428571428567,
+      "url": "https://www.semanticscholar.org/paper/b57e6468740d9320f3f14c6079168b8e21366416"
+    },
+    "b760e1cb7dc6d7088af687f96d469937856d5a94": {
+      "paper_id": "b760e1cb7dc6d7088af687f96d469937856d5a94",
+      "title": "CNN-based Segmentation of Medical Imaging Data",
+      "authors": "Baris Kayalibay, Grady Jensen, Patrick van der Smagt",
+      "year": 2017,
+      "journal": "ArXiv",
+      "citations": 449,
+      "doi": "",
+      "pmid": "",
+      "abstract": "Convolutional neural networks have been applied to a wide variety of computer vision tasks. Recent advances in semantic segmentation have enabled their application to medical image segmentation. While most CNNs use two-dimensional kernels, recent CNN-based publications on medical image segmentation featured three-dimensional kernels, allowing full access to the three-dimensional structure of medical images. Though closely related to semantic segmentation, medical image segmentation includes spec",
+      "depth": 2,
+      "parent_id": "27c761258329eddb90b64d52679ff190cb4527b5",
+      "relevance_score": 0.4292142857142857,
+      "url": "https://www.semanticscholar.org/paper/b760e1cb7dc6d7088af687f96d469937856d5a94"
+    },
+    "f06ff5f719eb9cd939dde8fc9b199b17adcbc75f": {
+      "paper_id": "f06ff5f719eb9cd939dde8fc9b199b17adcbc75f",
+      "title": "Road Extraction by Deep Residual U-Net",
+      "authors": "Zhengxin Zhang, Qingjie Liu, Yunhong Wang",
+      "year": 2017,
+      "journal": "IEEE Geoscience and Remote Sensing Letters",
+      "citations": 2469,
+      "doi": "10.1109/LGRS.2018.2802944",
+      "pmid": "",
+      "abstract": "Road extraction from aerial images has been a hot research topic in the field of remote sensing image analysis. In this letter, a semantic segmentation neural network, which combines the strengths of residual learning and U-Net, is proposed for road area extraction. The network is built with residual units and has similar architecture to that of U-Net. The benefits of this model are twofold: first, residual units ease training of deep networks. Second, the rich skip connections within the networ",
+      "depth": 2,
+      "parent_id": "27c761258329eddb90b64d52679ff190cb4527b5",
+      "relevance_score": 0.42600000000000005,
+      "url": "https://www.semanticscholar.org/paper/f06ff5f719eb9cd939dde8fc9b199b17adcbc75f"
+    },
+    "57f9ca8e8d396e62ac5f0c869afaf32e1d812685": {
+      "paper_id": "57f9ca8e8d396e62ac5f0c869afaf32e1d812685",
+      "title": "DeepUNet: A Deep Fully Convolutional Network for Pixel-Level Sea-Land Segmentation",
+      "authors": "Ruirui Li, Wenjie Liu, Lei Yang, et al.",
+      "year": 2017,
+      "journal": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+      "citations": 315,
+      "doi": "10.1109/JSTARS.2018.2833382",
+      "pmid": "",
+      "abstract": "Semantic segmentation is a fundamental research in optical remote sensing image processing. Because of the complex maritime environment, the sea-land segmentation is a challenging task. Although the neural network has achieved excellent performance in semantic segmentation in the last years, there were a few of works using CNN for sea-land segmentation and the results could be further improved. This paper proposes a novel deep convolution neural network named DeepUNet. Like the U-Net, its struct",
+      "depth": 2,
+      "parent_id": "27c761258329eddb90b64d52679ff190cb4527b5",
+      "relevance_score": 0.42600000000000005,
+      "url": "https://www.semanticscholar.org/paper/57f9ca8e8d396e62ac5f0c869afaf32e1d812685"
+    },
+    "48950e9d0db01c05f71146b8fde1c45dc18e6570": {
+      "paper_id": "48950e9d0db01c05f71146b8fde1c45dc18e6570",
+      "title": "Skin Lesion Analysis towards Melanoma Detection Using Deep Learning Network",
+      "authors": "Yuexiang Li, L. Shen",
+      "year": 2017,
+      "journal": "Sensors (Basel, Switzerland)",
+      "citations": 560,
+      "doi": "10.3390/s18020556",
+      "pmid": "29439500",
+      "abstract": "Skin lesions are a severe disease globally. Early detection of melanoma in dermoscopy images significantly increases the survival rate. However, the accurate recognition of melanoma is extremely challenging due to the following reasons: low contrast between lesions and skin, visual similarity between melanoma and non-melanoma lesions, etc. Hence, reliable automatic detection of skin tumors is very useful to increase the accuracy and efficiency of pathologists. In this paper, we proposed two deep",
+      "depth": 2,
+      "parent_id": "27c761258329eddb90b64d52679ff190cb4527b5",
+      "relevance_score": 0.42600000000000005,
+      "url": "https://www.semanticscholar.org/paper/48950e9d0db01c05f71146b8fde1c45dc18e6570"
+    },
+    "fbda91cfacd2b792794fb726e9417aef58480c72": {
+      "paper_id": "fbda91cfacd2b792794fb726e9417aef58480c72",
+      "title": "Variable generalization performance of a deep learning model to detect pneumonia in chest radiographs: A cross-sectional study",
+      "authors": "J. Zech, Marcus A. Badgeley, Manway Liu, et al.",
+      "year": 2018,
+      "journal": "PLoS Medicine",
+      "citations": 1314,
+      "doi": "10.1371/journal.pmed.1002683",
+      "pmid": "30399157",
+      "abstract": "Background There is interest in using convolutional neural networks (CNNs) to analyze medical imaging to provide computer-aided diagnosis (CAD). Recent work has suggested that image classification CNNs may not generalize to new data as well as previously believed. We assessed how well CNNs generalized across three hospital systems for a simulated pneumonia screening task. Methods and findings A cross-sectional design with multiple model training cohorts was used to evaluate model generalizabilit",
+      "depth": 2,
+      "parent_id": "2446fefa0b4466592254ee90bad6737a511351ff",
+      "relevance_score": 0.43721428571428567,
+      "url": "https://www.semanticscholar.org/paper/fbda91cfacd2b792794fb726e9417aef58480c72"
+    },
+    "f59e67f1aaac0057f8f4c72957d08ab17a2425a7": {
+      "paper_id": "f59e67f1aaac0057f8f4c72957d08ab17a2425a7",
+      "title": "Autosegmentation for thoracic radiation treatment planning: A grand challenge at AAPM 2017",
+      "authors": "Jinzhong Yang, H. Veeraraghavan, S. Armato, et al.",
+      "year": 2018,
+      "journal": "Medical Physics",
+      "citations": 224,
+      "doi": "10.1002/mp.13141",
+      "pmid": "30144101",
+      "abstract": "PURPOSE\nThis report presents the methods and results of the Thoracic Auto-Segmentation Challenge organized at the 2017 Annual Meeting of American Association of Physicists in Medicine. The purpose of the challenge was to provide a benchmark dataset and platform for evaluating performance of autosegmentation methods of organs at risk (OARs) in thoracic CT images.\n\n\nMETHODS\nSixty thoracic CT scans provided by three different institutions were separated into 36 training, 12 offline testing, and 12 ",
+      "depth": 2,
+      "parent_id": "2446fefa0b4466592254ee90bad6737a511351ff",
+      "relevance_score": 0.4147142857142857,
+      "url": "https://www.semanticscholar.org/paper/f59e67f1aaac0057f8f4c72957d08ab17a2425a7"
+    },
+    "af14c80f20b7de61da0458c544fa6645e4d19bfb": {
+      "paper_id": "af14c80f20b7de61da0458c544fa6645e4d19bfb",
+      "title": "Progressive and Multi-path Holistically Nested Neural Networks for Pathological Lung Segmentation from CT Images",
+      "authors": "Adam P. Harrison, Ziyue Xu, Kevin George, et al.",
+      "year": 2017,
+      "journal": "N/A",
+      "citations": 128,
+      "doi": "10.1007/978-3-319-66179-7_71",
+      "pmid": "",
+      "abstract": "Pathological lung segmentation (PLS) is an important, yet challenging, medical image application due to the wide variability of pathological lung appearance and shape. Because PLS is often a pre-requisite for other imaging analytics, methodological simplicity and generality are key factors in usability. Along those lines, we present a bottom-up deep-learning based approach that is expressive enough to handle variations in appearance, while remaining unaffected by any variations in shape. We inco",
+      "depth": 2,
+      "parent_id": "2446fefa0b4466592254ee90bad6737a511351ff",
+      "relevance_score": 0.40671428571428575,
+      "url": "https://www.semanticscholar.org/paper/af14c80f20b7de61da0458c544fa6645e4d19bfb"
+    },
+    "f3b1f236070bf3b9155b0118b712e0b9e8d4f9ec": {
+      "paper_id": "f3b1f236070bf3b9155b0118b712e0b9e8d4f9ec",
+      "title": "Precision Radiology: Predicting longevity using feature engineering and deep learning methods in a radiomics framework",
+      "authors": "Luke Oakden-Rayner, G. Carneiro, Taryn Bessen, et al.",
+      "year": 2017,
+      "journal": "Scientific Reports",
+      "citations": 144,
+      "doi": "10.1038/s41598-017-01931-w",
+      "pmid": "28490744",
+      "abstract": "Precision medicine approaches rely on obtaining precise knowledge of the true state of health of an individual patient, which results from a combination of their genetic risks and environmental exposures. This approach is currently limited by the lack of effective and efficient non-invasive medical tests to define the full range of phenotypic variation associated with individual health. Such knowledge is critical for improved early intervention, for better treatment decisions, and for ameliorati",
+      "depth": 2,
+      "parent_id": "2446fefa0b4466592254ee90bad6737a511351ff",
+      "relevance_score": 0.40671428571428575,
+      "url": "https://www.semanticscholar.org/paper/f3b1f236070bf3b9155b0118b712e0b9e8d4f9ec"
+    },
+    "fc3fbd45446371160b707d7069465b2715bf880f": {
+      "paper_id": "fc3fbd45446371160b707d7069465b2715bf880f",
+      "title": "nnU-Net: Breaking the Spell on Successful Medical Image Segmentation",
+      "authors": "Fabian Isensee, Jens Petersen, Simon A. A. Kohl, et al.",
+      "year": 2019,
+      "journal": "ArXiv",
+      "citations": 183,
+      "doi": "",
+      "pmid": "",
+      "abstract": "Fueled by the diversity of datasets, semantic segmentation is a popular subfield in medical image analysis with a vast number of new methods being proposed each year. This ever-growing jungle of methodologies, however, becomes increasingly impenetrable. At the same time, many proposed methods fail to generalize beyond the experiments they were demonstrated on, thus hampering the process of developing a segmentation algorithm on a new dataset. Here we present nnU-Net ('no-new-Net'), a framework t",
+      "depth": 2,
+      "parent_id": "2446fefa0b4466592254ee90bad6737a511351ff",
+      "relevance_score": 0.397,
+      "url": "https://www.semanticscholar.org/paper/fc3fbd45446371160b707d7069465b2715bf880f"
+    },
+    "1fb5d9c589ea53f25b981673a7a750e854e7d687": {
+      "paper_id": "1fb5d9c589ea53f25b981673a7a750e854e7d687",
+      "title": "Residual Conv-Deconv Grid Network for Semantic Segmentation",
+      "authors": "Damien Fourure, R. Emonet, Élisa Fromont, et al.",
+      "year": 2017,
+      "journal": "ArXiv",
+      "citations": 233,
+      "doi": "10.5244/C.31.181",
+      "pmid": "",
+      "abstract": "This paper presents GridNet, a new Convolutional Neural Network (CNN) architecture for semantic image segmentation (full scene labelling). Classical neural networks are implemented as one stream from the input to the output with subsampling operators applied in the stream in order to reduce the feature maps size and to increase the receptive field for the final prediction. However, for semantic image segmentation, where the task consists in providing a semantic class to each pixel of an image, f",
+      "depth": 2,
+      "parent_id": "42b0a8f757e45462e627e57f9af7e9849dcdacdf",
+      "relevance_score": 0.42600000000000005,
+      "url": "https://www.semanticscholar.org/paper/1fb5d9c589ea53f25b981673a7a750e854e7d687"
+    },
+    "52e63086d87e67464f71ecd3cba05fb6c8051d3b": {
+      "paper_id": "52e63086d87e67464f71ecd3cba05fb6c8051d3b",
+      "title": "Multiple Resolution Residually Connected Feature Streams for Automatic Lung Tumor Segmentation From CT Images",
+      "authors": "Jue Jiang, Yu-chi Hu, Chia-Ju Liu, et al.",
+      "year": 2019,
+      "journal": "IEEE Transactions on Medical Imaging",
+      "citations": 221,
+      "doi": "10.1109/TMI.2018.2857800",
+      "pmid": "30040632",
+      "abstract": "Volumetric lung tumor segmentation and accurate longitudinal tracking of tumor volume changes from computed tomography images are essential for monitoring tumor response to therapy. Hence, we developed two multiple resolution residually connected network (MRRN) formulations called incremental-MRRN and dense-MRRN. Our networks simultaneously combine features across multiple image resolution and feature levels through residual connections to detect and segment the lung tumors. We evaluated our met",
+      "depth": 2,
+      "parent_id": "42b0a8f757e45462e627e57f9af7e9849dcdacdf",
+      "relevance_score": 0.42271428571428576,
+      "url": "https://www.semanticscholar.org/paper/52e63086d87e67464f71ecd3cba05fb6c8051d3b"
+    },
+    "374b4b7db9bc7cfff74dd37c8dadccbd67e16f87": {
+      "paper_id": "374b4b7db9bc7cfff74dd37c8dadccbd67e16f87",
+      "title": "Embracing Imperfect Datasets: A Review of Deep Learning Solutions for Medical Image Segmentation",
+      "authors": "Nima Tajbakhsh, Laura Jeyaseelan, Q. Li, et al.",
+      "year": 2019,
+      "journal": "Medical image analysis",
+      "citations": 863,
+      "doi": "10.1016/j.media.2020.101693",
+      "pmid": "32289663",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "42b0a8f757e45462e627e57f9af7e9849dcdacdf",
+      "relevance_score": 0.397,
+      "url": "https://www.semanticscholar.org/paper/374b4b7db9bc7cfff74dd37c8dadccbd67e16f87"
+    },
+    "5c1680927fdbe638976207bfbbfb006e5bcecfbc": {
+      "paper_id": "5c1680927fdbe638976207bfbbfb006e5bcecfbc",
+      "title": "End-to-End Change Detection for High Resolution Satellite Images Using Improved UNet++",
+      "authors": "Daifeng Peng, Yongjun Zhang, H. Guan",
+      "year": 2019,
+      "journal": "Remote. Sens.",
+      "citations": 675,
+      "doi": "10.3390/RS11111382",
+      "pmid": "",
+      "abstract": "Change detection (CD) is essential to the accurate understanding of land surface changes using available Earth observation data. Due to the great advantages in deep feature representation and nonlinear problem modeling, deep learning is becoming increasingly popular to solve CD tasks in remote-sensing community. However, most existing deep learning-based CD methods are implemented by either generating difference images using deep features or learning change relations between pixel patches, which",
+      "depth": 2,
+      "parent_id": "42b0a8f757e45462e627e57f9af7e9849dcdacdf",
+      "relevance_score": 0.397,
+      "url": "https://www.semanticscholar.org/paper/5c1680927fdbe638976207bfbbfb006e5bcecfbc"
+    },
+    "aee3dc1a2d88d1b95f387117e6c09f4a4b3688ba": {
+      "paper_id": "aee3dc1a2d88d1b95f387117e6c09f4a4b3688ba",
+      "title": "High-Resolution Representations for Labeling Pixels and Regions",
+      "authors": "Ke Sun, Yang Zhao, Borui Jiang, et al.",
+      "year": 2019,
+      "journal": "ArXiv",
+      "citations": 850,
+      "doi": "",
+      "pmid": "",
+      "abstract": "High-resolution representation learning plays an essential role in many vision problems, e.g., pose estimation and semantic segmentation. The high-resolution network (HRNet)~\\cite{SunXLW19}, recently developed for human pose estimation, maintains high-resolution representations through the whole process by connecting high-to-low resolution convolutions in \\emph{parallel} and produces strong high-resolution representations by repeatedly conducting fusions across parallel convolutions. \nIn this pa",
+      "depth": 2,
+      "parent_id": "42b0a8f757e45462e627e57f9af7e9849dcdacdf",
+      "relevance_score": 0.397,
+      "url": "https://www.semanticscholar.org/paper/aee3dc1a2d88d1b95f387117e6c09f4a4b3688ba"
+    },
+    "3069b8a2e7ff22020e0cf9a6f8a2c6cf33a736f2": {
+      "paper_id": "3069b8a2e7ff22020e0cf9a6f8a2c6cf33a736f2",
+      "title": "HyperDense-Net: A Hyper-Densely Connected CNN for Multi-Modal Image Segmentation",
+      "authors": "J. Dolz, Karthik Gopinath, Jing Yuan, et al.",
+      "year": 2018,
+      "journal": "IEEE Transactions on Medical Imaging",
+      "citations": 478,
+      "doi": "10.1109/TMI.2018.2878669",
+      "pmid": "30387726",
+      "abstract": "Recently, dense connections have attracted substantial attention in computer vision because they facilitate gradient flow and implicit deep supervision during training. Particularly, DenseNet that connects each layer to every other layer in a feed-forward fashion and has shown impressive performances in natural image classification tasks. We propose HyperDenseNet, a 3-D fully convolutional neural network that extends the definition of dense connectivity to multi-modal segmentation problems. Each",
+      "depth": 2,
+      "parent_id": "00a43fd83bef341da691695dc9acd3c9f6c4338f",
+      "relevance_score": 0.43721428571428567,
+      "url": "https://www.semanticscholar.org/paper/3069b8a2e7ff22020e0cf9a6f8a2c6cf33a736f2"
+    },
+    "9e5252e56f949fa78788c24db1020ce2ff8a0a17": {
+      "paper_id": "9e5252e56f949fa78788c24db1020ce2ff8a0a17",
+      "title": "Concurrent Spatial and Channel Squeeze & Excitation in Fully Convolutional Networks",
+      "authors": "Abhijit Guha Roy, Nassir Navab, C. Wachinger",
+      "year": 2018,
+      "journal": "N/A",
+      "citations": 929,
+      "doi": "10.1007/978-3-030-00928-1_48",
+      "pmid": "",
+      "abstract": "Fully convolutional neural networks (F-CNNs) have set the state-of-the-art in image segmentation for a plethora of applications. Architectural innovations within F-CNNs have mainly focused on improving spatial encoding or network connectivity to aid gradient flow. In this paper, we explore an alternate direction of recalibrating the feature maps adaptively, to boost meaningful features, while suppressing weak ones. We draw inspiration from the recently proposed squeeze & excitation (SE) module f",
+      "depth": 2,
+      "parent_id": "00a43fd83bef341da691695dc9acd3c9f6c4338f",
+      "relevance_score": 0.43400000000000005,
+      "url": "https://www.semanticscholar.org/paper/9e5252e56f949fa78788c24db1020ce2ff8a0a17"
+    },
+    "32f9d9090b3c8885f44a3db008b2bf6f02c08139": {
+      "paper_id": "32f9d9090b3c8885f44a3db008b2bf6f02c08139",
+      "title": "Convolutional Neural Network With Shape Prior Applied to Cardiac MRI Segmentation",
+      "authors": "Clément Zotti, Zhiming Luo, A. Lalande, et al.",
+      "year": 2019,
+      "journal": "IEEE Journal of Biomedical and Health Informatics",
+      "citations": 163,
+      "doi": "10.1109/JBHI.2018.2865450",
+      "pmid": "30113903",
+      "abstract": "In this paper, we present a novel convolutional neural network architecture to segment images from a series of short-axis cardiac magnetic resonance slices (CMRI). The proposed model is an extension of the U-net that embeds a cardiac shape prior and involves a loss function tailored to the cardiac anatomy. Since the shape prior is computed offline only once, the execution of our model is not limited by its calculation. Our system takes as input raw magnetic resonance images, requires no manual p",
+      "depth": 2,
+      "parent_id": "00a43fd83bef341da691695dc9acd3c9f6c4338f",
+      "relevance_score": 0.41950000000000004,
+      "url": "https://www.semanticscholar.org/paper/32f9d9090b3c8885f44a3db008b2bf6f02c08139"
+    },
+    "a5a2070036a1a39247f735ae79bf2266668de273": {
+      "paper_id": "a5a2070036a1a39247f735ae79bf2266668de273",
+      "title": "Deep Q Learning Driven CT Pancreas Segmentation With Geometry-Aware U-Net",
+      "authors": "Yunze Man, Yangsibo Huang, Junyi Feng, et al.",
+      "year": 2019,
+      "journal": "IEEE Transactions on Medical Imaging",
+      "citations": 135,
+      "doi": "10.1109/TMI.2019.2911588",
+      "pmid": "30998461",
+      "abstract": "The segmentation of pancreas is important for medical image analysis, yet it faces great challenges of class imbalance, background distractions, and non-rigid geometrical features. To address these difficulties, we introduce a deep Q network (DQN) driven approach with deformable U-Net to accurately segment the pancreas by explicitly interacting with contextual information and extract anisotropic features from pancreas. The DQN-based model learns a context-adaptive localization policy to produce ",
+      "depth": 2,
+      "parent_id": "00a43fd83bef341da691695dc9acd3c9f6c4338f",
+      "relevance_score": 0.41950000000000004,
+      "url": "https://www.semanticscholar.org/paper/a5a2070036a1a39247f735ae79bf2266668de273"
+    },
+    "9406246f6972c03e5bfaac4df4676648dc4ac935": {
+      "paper_id": "9406246f6972c03e5bfaac4df4676648dc4ac935",
+      "title": "Deep Learning Techniques for Automatic MRI Cardiac Multi-Structures Segmentation and Diagnosis: Is the Problem Solved?",
+      "authors": "O. Bernard, A. Lalande, Clément Zotti, et al.",
+      "year": 2018,
+      "journal": "IEEE Transactions on Medical Imaging",
+      "citations": 1915,
+      "doi": "10.1109/TMI.2018.2837502",
+      "pmid": "29994302",
+      "abstract": "Delineation of the left ventricular cavity, myocardium, and right ventricle from cardiac magnetic resonance images (multi-slice 2-D cine MRI) is a common clinical task to establish diagnosis. The automation of the corresponding tasks has thus been the subject of intense research over the past decades. In this paper, we introduce the “Automatic Cardiac Diagnosis Challenge” dataset (ACDC), the largest publicly available and fully annotated dataset for the purpose of cardiac MRI (CMR) assessment. T",
+      "depth": 2,
+      "parent_id": "00a43fd83bef341da691695dc9acd3c9f6c4338f",
+      "relevance_score": 0.4115,
+      "url": "https://www.semanticscholar.org/paper/9406246f6972c03e5bfaac4df4676648dc4ac935"
+    },
+    "321c3a3da10d4b327b44f50c46f3305acb3bbaec": {
+      "paper_id": "321c3a3da10d4b327b44f50c46f3305acb3bbaec",
+      "title": "Higher Order Conditional Random Fields in Deep Neural Networks",
+      "authors": "Anurag Arnab, Sadeep Jayasumana, Shuai Zheng, et al.",
+      "year": 2015,
+      "journal": "N/A",
+      "citations": 232,
+      "doi": "10.1007/978-3-319-46475-6_33",
+      "pmid": "",
+      "abstract": "We address the problem of semantic segmentation using deep learning. Most segmentation systems include a Conditional Random Field (CRF) to produce a structured output that is consistent with the image's visual features. Recent deep learning approaches have incorporated CRFs into Convolutional Neural Networks (CNNs), with some even training the CRF end-to-end with the rest of the network. However, these approaches have not employed higher order potentials, which have previously been shown to sign",
+      "depth": 2,
+      "parent_id": "cab372bc3824780cce20d9dd1c22d4df39ed081a",
+      "relevance_score": 0.41000000000000003,
+      "url": "https://www.semanticscholar.org/paper/321c3a3da10d4b327b44f50c46f3305acb3bbaec"
+    },
+    "ff3850ff71c9998589c6fd0b778d89883a51fa72": {
+      "paper_id": "ff3850ff71c9998589c6fd0b778d89883a51fa72",
+      "title": "Pixel-Level Encoding and Depth Layering for Instance-Level Semantic Labeling",
+      "authors": "J. Uhrig, Marius Cordts, Uwe Franke, et al.",
+      "year": 2016,
+      "journal": "N/A",
+      "citations": 179,
+      "doi": "10.1007/978-3-319-45886-1_2",
+      "pmid": "",
+      "abstract": "Recent approaches for instance-aware semantic labeling have augmented convolutional neural networks (CNNs) with complex multi-task architectures or computationally expensive graphical models. We present a method that leverages a fully convolutional network (FCN) to predict semantic labels, depth and an instance-based encoding using each pixel’s direction towards its corresponding instance center. Subsequently, we apply low-level computer vision techniques to generate state-of-the-art instance se",
+      "depth": 2,
+      "parent_id": "cab372bc3824780cce20d9dd1c22d4df39ed081a",
+      "relevance_score": 0.3955,
+      "url": "https://www.semanticscholar.org/paper/ff3850ff71c9998589c6fd0b778d89883a51fa72"
+    },
+    "b196bc11ad516c8e6ff96f83acfc443fd7161730": {
+      "paper_id": "b196bc11ad516c8e6ff96f83acfc443fd7161730",
+      "title": "ABC-CNN: An Attention Based Convolutional Neural Network for Visual Question Answering",
+      "authors": "Kan Chen, Jiang Wang, Liang-Chieh Chen, et al.",
+      "year": 2015,
+      "journal": "ArXiv",
+      "citations": 298,
+      "doi": "",
+      "pmid": "",
+      "abstract": "We propose a novel attention based deep learning architecture for visual question answering task (VQA). Given an image and an image related natural language question, VQA generates the natural language answer for the question. Generating the correct answers requires the model's attention to focus on the regions corresponding to the question, because different questions inquire about the attributes of different image regions. We introduce an attention based configurable convolutional neural netwo",
+      "depth": 2,
+      "parent_id": "cab372bc3824780cce20d9dd1c22d4df39ed081a",
+      "relevance_score": 0.3875,
+      "url": "https://www.semanticscholar.org/paper/b196bc11ad516c8e6ff96f83acfc443fd7161730"
+    },
+    "6b9d3e50e3de7f2a0c7ec6a0291e3265274c8e25": {
+      "paper_id": "6b9d3e50e3de7f2a0c7ec6a0291e3265274c8e25",
+      "title": "Semantic Image Segmentation with Task-Specific Edge Detection Using CNNs and a Discriminatively Trained Domain Transform",
+      "authors": "Liang-Chieh Chen, J. Barron, G. Papandreou, et al.",
+      "year": 2015,
+      "journal": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "citations": 372,
+      "doi": "10.1109/CVPR.2016.492",
+      "pmid": "",
+      "abstract": "Deep convolutional neural networks (CNNs) are the backbone of state-of-art semantic image segmentation systems. Recent work has shown that complementing CNNs with fully-connected conditional random fields (CRFs) can significantly enhance their object localization accuracy, yet dense CRF inference is computationally expensive. We propose replacing the fully-connected CRF with domain transform (DT), a modern edge-preserving filtering method in which the amount of smoothing is controlled by a refer",
+      "depth": 2,
+      "parent_id": "cab372bc3824780cce20d9dd1c22d4df39ed081a",
+      "relevance_score": 0.3875,
+      "url": "https://www.semanticscholar.org/paper/6b9d3e50e3de7f2a0c7ec6a0291e3265274c8e25"
+    },
+    "b61c0b11b1c25958d202b4f7ca772e1d95ee1037": {
+      "paper_id": "b61c0b11b1c25958d202b4f7ca772e1d95ee1037",
+      "title": "Bridging Category-level and Instance-level Semantic Image Segmentation",
+      "authors": "Zifeng Wu, Chunhua Shen, Anton van den Hengel",
+      "year": 2016,
+      "journal": "ArXiv",
+      "citations": 168,
+      "doi": "",
+      "pmid": "",
+      "abstract": "We propose an approach to instance-level image segmentation that is built on top of category-level segmentation. Specifically, for each pixel in a semantic category mask, its corresponding instance bounding box is predicted using a deep fully convolutional regression network. Thus it follows a different pipeline to the popular detect-then-segment approaches that first predict instances' bounding boxes, which are the current state-of-the-art in instance segmentation. We show that, by leveraging t",
+      "depth": 2,
+      "parent_id": "cab372bc3824780cce20d9dd1c22d4df39ed081a",
+      "relevance_score": 0.3762142857142857,
+      "url": "https://www.semanticscholar.org/paper/b61c0b11b1c25958d202b4f7ca772e1d95ee1037"
+    },
+    "603bb905322c80725dab75b4343a78325c662d66": {
+      "paper_id": "603bb905322c80725dab75b4343a78325c662d66",
+      "title": "Low-Dose CT With a Residual Encoder-Decoder Convolutional Neural Network",
+      "authors": "Hu Chen, Yi Zhang, M. Kalra, et al.",
+      "year": 2017,
+      "journal": "IEEE Transactions on Medical Imaging",
+      "citations": 1461,
+      "doi": "10.1109/TMI.2017.2715284",
+      "pmid": "28622671",
+      "abstract": "Given the potential risk of X-ray radiation to the patient, low-dose CT has attracted a considerable interest in the medical imaging field. Currently, the main stream low-dose CT methods include vendor-specific sinogram domain filtration and iterative reconstruction algorithms, but they need to access raw data, whose formats are not transparent to most users. Due to the difficulty of modeling the statistical characteristics in the image domain, the existing methods for directly processing recons",
+      "depth": 2,
+      "parent_id": "a63fd82a35c41b9a07f72b696623da9e33ca075a",
+      "relevance_score": 0.4292142857142857,
+      "url": "https://www.semanticscholar.org/paper/603bb905322c80725dab75b4343a78325c662d66"
+    },
+    "7b25c2869e72848fc4765e4405f523f76da9d495": {
+      "paper_id": "7b25c2869e72848fc4765e4405f523f76da9d495",
+      "title": "A Deep Cascade of Convolutional Neural Networks for Dynamic MR Image Reconstruction",
+      "authors": "Jo Schlemper, Jose Caballero, J. Hajnal, et al.",
+      "year": 2017,
+      "journal": "IEEE Transactions on Medical Imaging",
+      "citations": 1208,
+      "doi": "10.1109/TMI.2017.2760978",
+      "pmid": "29035212",
+      "abstract": "Inspired by recent advances in deep learning, we propose a framework for reconstructing dynamic sequences of 2-D cardiac magnetic resonance (MR) images from undersampled data using a deep cascade of convolutional neural networks (CNNs) to accelerate the data acquisition process. In particular, we address the case where data are acquired using aggressive Cartesian undersampling. First, we show that when each 2-D image frame is reconstructed independently, the proposed method outperforms state-of-",
+      "depth": 2,
+      "parent_id": "a63fd82a35c41b9a07f72b696623da9e33ca075a",
+      "relevance_score": 0.4035,
+      "url": "https://www.semanticscholar.org/paper/7b25c2869e72848fc4765e4405f523f76da9d495"
+    },
+    "fb9ef4969e7dc92fe67851b5488d0cb7d206b19c": {
+      "paper_id": "fb9ef4969e7dc92fe67851b5488d0cb7d206b19c",
+      "title": "Image reconstruction by domain-transform manifold learning",
+      "authors": "Bo Zhu, Jeremiah Zhe Liu, B. Rosen, et al.",
+      "year": 2017,
+      "journal": "Nature",
+      "citations": 1602,
+      "doi": "10.1038/nature25988",
+      "pmid": "29565357",
+      "abstract": "Image reconstruction is essential for imaging applications across the physical and life sciences, including optical and radar systems, magnetic resonance imaging, X-ray computed tomography, positron emission tomography, ultrasound imaging and radio astronomy. During image acquisition, the sensor encodes an intermediate representation of an object in the sensor domain, which is subsequently reconstructed into an image by an inversion of the encoding function. Image reconstruction is challenging b",
+      "depth": 2,
+      "parent_id": "a63fd82a35c41b9a07f72b696623da9e33ca075a",
+      "relevance_score": 0.38421428571428573,
+      "url": "https://www.semanticscholar.org/paper/fb9ef4969e7dc92fe67851b5488d0cb7d206b19c"
+    },
+    "8031b81338c05d5fe4e2e5f8820d185b32734fb6": {
+      "paper_id": "8031b81338c05d5fe4e2e5f8820d185b32734fb6",
+      "title": "Fully automatic acute ischemic lesion segmentation in DWI using convolutional neural networks",
+      "authors": "Liang Chen, P. Bentley, D. Rueckert",
+      "year": 2017,
+      "journal": "NeuroImage : Clinical",
+      "citations": 269,
+      "doi": "10.1016/j.nicl.2017.06.016",
+      "pmid": "28664034",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "a63fd82a35c41b9a07f72b696623da9e33ca075a",
+      "relevance_score": 0.381,
+      "url": "https://www.semanticscholar.org/paper/8031b81338c05d5fe4e2e5f8820d185b32734fb6"
+    },
+    "43162522aa88cfc89835b2368de6ea025366a73a": {
+      "paper_id": "43162522aa88cfc89835b2368de6ea025366a73a",
+      "title": "Accelerating magnetic resonance imaging via deep learning",
+      "authors": "Shanshan Wang, Zhenghang Su, L. Ying, et al.",
+      "year": 2016,
+      "journal": "2016 IEEE 13th International Symposium on Biomedical Imaging (ISBI)",
+      "citations": 848,
+      "doi": "10.1109/ISBI.2016.7493320",
+      "pmid": "31709031",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "a63fd82a35c41b9a07f72b696623da9e33ca075a",
+      "relevance_score": 0.3762142857142857,
+      "url": "https://www.semanticscholar.org/paper/43162522aa88cfc89835b2368de6ea025366a73a"
+    },
+    "4dce2dd69c1d3a33cc5ea8467f87415fcadaf9f5": {
+      "paper_id": "4dce2dd69c1d3a33cc5ea8467f87415fcadaf9f5",
+      "title": "Dense Volume-to-Volume Vascular Boundary Detection",
+      "authors": "J. Merkow, A. Marsden, D. Kriegman, et al.",
+      "year": 2016,
+      "journal": "ArXiv",
+      "citations": 90,
+      "doi": "10.1007/978-3-319-46726-9_43",
+      "pmid": "",
+      "abstract": "In this work, we tackle the important problem of dense 3D volume labeling in medical imaging. We start by introducing HED-3D, a 3D extension of the state-of-the-art 2D edge detector (HED). Next, we develop a novel 3D-Convolutional Neural Network (CNN) architecture, I2I-3D, that predicts boundary location in volumetric data. Our fine-to-fine, deeply supervised framework addresses three critical issues to 3D boundary detection: (1) efficient, holistic, end-to-end volumetric label training and pred",
+      "depth": 2,
+      "parent_id": "8da55e685a7bef9c897788ab519a8710c695c419",
+      "relevance_score": 0.40121428571428575,
+      "url": "https://www.semanticscholar.org/paper/4dce2dd69c1d3a33cc5ea8467f87415fcadaf9f5"
+    },
+    "71b79d98256c0b122fd452efde8caaf97d1dcbcc": {
+      "paper_id": "71b79d98256c0b122fd452efde8caaf97d1dcbcc",
+      "title": "Convolutional Oriented Boundaries: From Image Segmentation to High-Level Tasks",
+      "authors": "Kevis-Kokitsi Maninis, J. Pont-Tuset, P. Arbeláez, et al.",
+      "year": 2016,
+      "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "citations": 243,
+      "doi": "10.1007/978-3-319-46448-0_35",
+      "pmid": "28475046",
+      "abstract": "We present Convolutional Oriented Boundaries (COB), which produces multiscale oriented contours and region hierarchies starting from generic image classification Convolutional Neural Networks (CNNs). COB is computationally efficient, because it requires a single CNN forward pass for multi-scale contour detection and it uses a novel sparse boundary representation for hierarchical segmentation; it gives a significant leap in performance over the state-of-the-art, and it generalizes very well to un",
+      "depth": 2,
+      "parent_id": "8da55e685a7bef9c897788ab519a8710c695c419",
+      "relevance_score": 0.3955,
+      "url": "https://www.semanticscholar.org/paper/71b79d98256c0b122fd452efde8caaf97d1dcbcc"
+    },
+    "2f4df08d9072fc2ac181b7fced6a245315ce05c8": {
+      "paper_id": "2f4df08d9072fc2ac181b7fced6a245315ce05c8",
+      "title": "Rich Feature Hierarchies for Accurate Object Detection and Semantic Segmentation",
+      "authors": "Ross B. Girshick, Jeff Donahue, Trevor Darrell, et al.",
+      "year": 2013,
+      "journal": "2014 IEEE Conference on Computer Vision and Pattern Recognition",
+      "citations": 27998,
+      "doi": "10.1109/CVPR.2014.81",
+      "pmid": "",
+      "abstract": "Object detection performance, as measured on the canonical PASCAL VOC dataset, has plateaued in the last few years. The best-performing methods are complex ensemble systems that typically combine multiple low-level image features with high-level context. In this paper, we propose a simple and scalable detection algorithm that improves mean average precision (mAP) by more than 30% relative to the previous best result on VOC 2012 -- achieving a mAP of 53.3%. Our approach combines two key insights:",
+      "depth": 2,
+      "parent_id": "8da55e685a7bef9c897788ab519a8710c695c419",
+      "relevance_score": 0.37150000000000005,
+      "url": "https://www.semanticscholar.org/paper/2f4df08d9072fc2ac181b7fced6a245315ce05c8"
+    },
+    "428db42e86f6d51292e23fa57797e35cecd0e2ee": {
+      "paper_id": "428db42e86f6d51292e23fa57797e35cecd0e2ee",
+      "title": "Hypercolumns for object segmentation and fine-grained localization",
+      "authors": "Bharath Hariharan, Pablo Arbeláez, Ross B. Girshick, et al.",
+      "year": 2014,
+      "journal": "2015 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "citations": 1625,
+      "doi": "10.1109/CVPR.2015.7298642",
+      "pmid": "",
+      "abstract": "Recognition algorithms based on convolutional networks (CNNs) typically use the output of the last layer as a feature representation. However, the information in this layer may be too coarse spatially to allow precise localization. On the contrary, earlier layers may be precise in localization but will not capture semantics. To get the best of both worlds, we define the hypercolumn at a pixel as the vector of activations of all CNN units above that pixel. Using hypercolumns as pixel descriptors,",
+      "depth": 2,
+      "parent_id": "8da55e685a7bef9c897788ab519a8710c695c419",
+      "relevance_score": 0.357,
+      "url": "https://www.semanticscholar.org/paper/428db42e86f6d51292e23fa57797e35cecd0e2ee"
+    },
+    "fb91db6aa4f710814f8aec28a7f3ecbc4e5ad4fd": {
+      "paper_id": "fb91db6aa4f710814f8aec28a7f3ecbc4e5ad4fd",
+      "title": "Deeply-Supervised Nets",
+      "authors": "Chen-Yu Lee, Saining Xie, Patrick W. Gallagher, et al.",
+      "year": 2014,
+      "journal": "ArXiv",
+      "citations": 2378,
+      "doi": "",
+      "pmid": "",
+      "abstract": "Our proposed deeply-supervised nets (DSN) method simultaneously minimizes classification error while making the learning process of hidden layers direct and transparent. We make an attempt to boost the classification performance by studying a new formulation in deep networks. Three aspects in convolutional neural networks (CNN) style architectures are being looked at: (1) transparency of the intermediate layers to the overall classification; (2) discriminativeness and robustness of learned featu",
+      "depth": 2,
+      "parent_id": "8da55e685a7bef9c897788ab519a8710c695c419",
+      "relevance_score": 0.357,
+      "url": "https://www.semanticscholar.org/paper/fb91db6aa4f710814f8aec28a7f3ecbc4e5ad4fd"
+    },
+    "ba6961160c10bab1b37b89dbee65d91133ba4acf": {
+      "paper_id": "ba6961160c10bab1b37b89dbee65d91133ba4acf",
+      "title": "Brain Tumor Segmentation Using Convolutional Neural Networks in MRI Images",
+      "authors": "M. M. Thaha, K. Pradeep, Mohan Kumar, et al.",
+      "year": 2019,
+      "journal": "Journal of Medical Systems",
+      "citations": 335,
+      "doi": "10.1007/s10916-019-1416-0",
+      "pmid": "31342192",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "e0067a9c3f30aab46d9e6f8844dc36e83c85869f",
+      "relevance_score": 0.397,
+      "url": "https://www.semanticscholar.org/paper/ba6961160c10bab1b37b89dbee65d91133ba4acf"
+    },
+    "8c85a978c23e953a7384f5e0cd86324204d61108": {
+      "paper_id": "8c85a978c23e953a7384f5e0cd86324204d61108",
+      "title": "Automated brain tumour detection and segmentation using superpixel-based extremely randomized trees in FLAIR MRI",
+      "authors": "M. Soltaninejad, Guang Yang, T. Lambrou, et al.",
+      "year": 2016,
+      "journal": "International Journal of Computer Assisted Radiology and Surgery",
+      "citations": 281,
+      "doi": "10.1007/s11548-016-1483-3",
+      "pmid": "27651330",
+      "abstract": "PurposeWe propose a fully automated method for detection and segmentation of the abnormal tissue associated with brain tumour (tumour core and oedema) from Fluid- Attenuated Inversion Recovery (FLAIR) Magnetic Resonance Imaging (MRI).MethodsThe method is based on superpixel technique and classification of each superpixel. A number of novel image features including intensity-based, Gabor textons, fractal analysis and curvatures are calculated from each superpixel within the entire brain area in F",
+      "depth": 2,
+      "parent_id": "e0067a9c3f30aab46d9e6f8844dc36e83c85869f",
+      "relevance_score": 0.3762142857142857,
+      "url": "https://www.semanticscholar.org/paper/8c85a978c23e953a7384f5e0cd86324204d61108"
+    },
+    "420f3f1078a6d8e0696572c032877079286051c6": {
+      "paper_id": "420f3f1078a6d8e0696572c032877079286051c6",
+      "title": "Brain Tumor Segmentation Using Convolutional Neural Networks in MRI Images",
+      "authors": "Sérgio Pereira, Adriano Pinto, Victor Alves, et al.",
+      "year": 2016,
+      "journal": "IEEE Transactions on Medical Imaging",
+      "citations": 2231,
+      "doi": "10.1109/TMI.2016.2538465",
+      "pmid": "26960222",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "e0067a9c3f30aab46d9e6f8844dc36e83c85869f",
+      "relevance_score": 0.373,
+      "url": "https://www.semanticscholar.org/paper/420f3f1078a6d8e0696572c032877079286051c6"
+    },
+    "6364fdaa0a0eccd823a779fcdd489173f938e91a": {
+      "paper_id": "6364fdaa0a0eccd823a779fcdd489173f938e91a",
+      "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+      "authors": "O. Ronneberger, P. Fischer, T. Brox",
+      "year": 2015,
+      "journal": "ArXiv",
+      "citations": 88120,
+      "doi": "10.1007/978-3-319-24574-4_28",
+      "pmid": "",
+      "abstract": "There is large consent that successful training of deep networks requires many thousand annotated training samples. In this paper, we present a network and training strategy that relies on the strong use of data augmentation to use the available annotated samples more efficiently. The architecture consists of a contracting path to capture context and a symmetric expanding path that enables precise localization. We show that such a network can be trained end-to-end from very few images and outper",
+      "depth": 2,
+      "parent_id": "e0067a9c3f30aab46d9e6f8844dc36e83c85869f",
+      "relevance_score": 0.365,
+      "url": "https://www.semanticscholar.org/paper/6364fdaa0a0eccd823a779fcdd489173f938e91a"
+    },
+    "441ff323c92331e655ce9ff896773fc00b55089a": {
+      "paper_id": "441ff323c92331e655ce9ff896773fc00b55089a",
+      "title": "Brain tumor segmentation with Deep Neural Networks",
+      "authors": "Mohammad Havaei, Axel Davy, David Warde-Farley, et al.",
+      "year": 2015,
+      "journal": "Medical Image Analysis",
+      "citations": 2974,
+      "doi": "10.1016/j.media.2016.05.004",
+      "pmid": "27310171",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "e0067a9c3f30aab46d9e6f8844dc36e83c85869f",
+      "relevance_score": 0.365,
+      "url": "https://www.semanticscholar.org/paper/441ff323c92331e655ce9ff896773fc00b55089a"
+    },
+    "ae1c89817a3a239e5344293138bdd80293983460": {
+      "paper_id": "ae1c89817a3a239e5344293138bdd80293983460",
+      "title": "Attention U-Net: Learning Where to Look for the Pancreas",
+      "authors": "O. Oktay, Jo Schlemper, L. L. Folgoc, et al.",
+      "year": 2018,
+      "journal": "ArXiv",
+      "citations": 6279,
+      "doi": "",
+      "pmid": "",
+      "abstract": "We propose a novel attention gate (AG) model for medical imaging that automatically learns to focus on target structures of varying shapes and sizes. Models trained with AGs implicitly learn to suppress irrelevant regions in an input image while highlighting salient features useful for a specific task. This enables us to eliminate the necessity of using explicit external tissue/organ localisation modules of cascaded convolutional neural networks (CNNs). AGs can be easily integrated into standard",
+      "depth": 2,
+      "parent_id": "0b444f74dd9cc06c2833dd15f9258ef5e169e6ea",
+      "relevance_score": 0.45971428571428574,
+      "url": "https://www.semanticscholar.org/paper/ae1c89817a3a239e5344293138bdd80293983460"
+    },
+    "a6876ea89e677a7cc42dd43f27165ff6fd414de5": {
+      "paper_id": "a6876ea89e677a7cc42dd43f27165ff6fd414de5",
+      "title": "UNet++: A Nested U-Net Architecture for Medical Image Segmentation",
+      "authors": "Zongwei Zhou, M. R. Siddiquee, Nima Tajbakhsh, et al.",
+      "year": 2018,
+      "journal": "Deep Learning in Medical Image Analysis and Multimodal Learning for Clinical Decision Support : 4th International Workshop, DLMIA 2018, and 8th International Workshop, ML-CDS 2018, held in conjunction with MICCAI 2018, Granada, Spain, S...",
+      "citations": 7616,
+      "doi": "10.1007/978-3-030-00889-5_1",
+      "pmid": "32613207",
+      "abstract": "In this paper, we present UNet++, a new, more powerful architecture for medical image segmentation. Our architecture is essentially a deeply-supervised encoder-decoder network where the encoder and decoder sub-networks are connected through a series of nested, dense skip pathways. The re-designed skip pathways aim at reducing the semantic gap between the feature maps of the encoder and decoder sub-networks. We argue that the optimizer would deal with an easier learning task when the feature maps",
+      "depth": 2,
+      "parent_id": "0b444f74dd9cc06c2833dd15f9258ef5e169e6ea",
+      "relevance_score": 0.389,
+      "url": "https://www.semanticscholar.org/paper/a6876ea89e677a7cc42dd43f27165ff6fd414de5"
+    },
+    "9217e28b2273eb3b26e4e9b7b498b4661e6e09f5": {
+      "paper_id": "9217e28b2273eb3b26e4e9b7b498b4661e6e09f5",
+      "title": "Encoder-Decoder with Atrous Separable Convolution for Semantic Image Segmentation",
+      "authors": "Liang-Chieh Chen, Yukun Zhu, G. Papandreou, et al.",
+      "year": 2018,
+      "journal": "N/A",
+      "citations": 15152,
+      "doi": "10.1007/978-3-030-01234-2_49",
+      "pmid": "",
+      "abstract": "Spatial pyramid pooling module or encode-decoder structure are used in deep neural networks for semantic segmentation task. The former networks are able to encode multi-scale contextual information by probing the incoming features with filters or pooling operations at multiple rates and multiple effective fields-of-view, while the latter networks can capture sharper object boundaries by gradually recovering the spatial information. In this work, we propose to combine the advantages from both met",
+      "depth": 2,
+      "parent_id": "0b444f74dd9cc06c2833dd15f9258ef5e169e6ea",
+      "relevance_score": 0.389,
+      "url": "https://www.semanticscholar.org/paper/9217e28b2273eb3b26e4e9b7b498b4661e6e09f5"
+    },
+    "4f5bed48a00719fbbba05b6b58116a0b0dae87ca": {
+      "paper_id": "4f5bed48a00719fbbba05b6b58116a0b0dae87ca",
+      "title": "Deep Learning in Medical Image Analysis and Multimodal Learning for Clinical Decision Support",
+      "authors": "M. Jorge Cardoso, T. Arbel, G. Carneiro, et al.",
+      "year": 2017,
+      "journal": "ArXiv",
+      "citations": 426,
+      "doi": "10.1007/978-3-319-67558-9",
+      "pmid": "",
+      "abstract": "Preparing and scanning histopathology slides consists of several steps, each with a multitude of parameters. The parameters can vary between pathology labs and within the same lab over time, resulting in significant variability of the tissue appearance that hampers the generalization of automatic image analysis methods. Typically, this is addressed with ad-hoc approaches such as staining normalization that aim to reduce the appearance variability. In this paper, we propose a systematic solution ",
+      "depth": 2,
+      "parent_id": "0b444f74dd9cc06c2833dd15f9258ef5e169e6ea",
+      "relevance_score": 0.381,
+      "url": "https://www.semanticscholar.org/paper/4f5bed48a00719fbbba05b6b58116a0b0dae87ca"
+    },
+    "ee4a012a4b12d11d7ab8c0e79c61e807927a163c": {
+      "paper_id": "ee4a012a4b12d11d7ab8c0e79c61e807927a163c",
+      "title": "Rethinking Atrous Convolution for Semantic Image Segmentation",
+      "authors": "Liang-Chieh Chen, G. Papandreou, Florian Schroff, et al.",
+      "year": 2017,
+      "journal": "ArXiv",
+      "citations": 9365,
+      "doi": "",
+      "pmid": "",
+      "abstract": "In this work, we revisit atrous convolution, a powerful tool to explicitly adjust filter's field-of-view as well as control the resolution of feature responses computed by Deep Convolutional Neural Networks, in the application of semantic image segmentation. To handle the problem of segmenting objects at multiple scales, we design modules which employ atrous convolution in cascade or in parallel to capture multi-scale context by adopting multiple atrous rates. Furthermore, we propose to augment ",
+      "depth": 2,
+      "parent_id": "0b444f74dd9cc06c2833dd15f9258ef5e169e6ea",
+      "relevance_score": 0.381,
+      "url": "https://www.semanticscholar.org/paper/ee4a012a4b12d11d7ab8c0e79c61e807927a163c"
+    },
+    "9530c8c266df08b7013277384881b2431ca85924": {
+      "paper_id": "9530c8c266df08b7013277384881b2431ca85924",
+      "title": "Hough-CNN: Deep learning for segmentation of deep brain regions in MRI and ultrasound",
+      "authors": "F. Milletarì, Seyed-Ahmad Ahmadi, Christine Kroll, et al.",
+      "year": 2016,
+      "journal": "Comput. Vis. Image Underst.",
+      "citations": 369,
+      "doi": "10.1016/J.CVIU.2017.04.002",
+      "pmid": "",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "50004c086ffd6a201a4b782281aaa930fbfe6ecf",
+      "relevance_score": 0.3955,
+      "url": "https://www.semanticscholar.org/paper/9530c8c266df08b7013277384881b2431ca85924"
+    },
+    "98454bde6b989251034266c6ae699f7b7c96d6e8": {
+      "paper_id": "98454bde6b989251034266c6ae699f7b7c96d6e8",
+      "title": "Urinary bladder segmentation in CT urography using deep-learning convolutional neural network and level sets.",
+      "authors": "Kenny H. Cha, Lubomir M. Hadjiiski, Ravi K. Samala, et al.",
+      "year": 2016,
+      "journal": "Medical physics",
+      "citations": 241,
+      "doi": "10.1118/1.4944498",
+      "pmid": "27036584",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "50004c086ffd6a201a4b782281aaa930fbfe6ecf",
+      "relevance_score": 0.373,
+      "url": "https://www.semanticscholar.org/paper/98454bde6b989251034266c6ae699f7b7c96d6e8"
+    },
+    "2c03df8b48bf3fa39054345bafabfeff15bfd11d": {
+      "paper_id": "2c03df8b48bf3fa39054345bafabfeff15bfd11d",
+      "title": "Deep Residual Learning for Image Recognition",
+      "authors": "Kaiming He, X. Zhang, Shaoqing Ren, et al.",
+      "year": 2015,
+      "journal": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "citations": 214903,
+      "doi": "10.1109/cvpr.2016.90",
+      "pmid": "",
+      "abstract": "Deeper neural networks are more difficult to train. We present a residual learning framework to ease the training of networks that are substantially deeper than those used previously. We explicitly reformulate the layers as learning residual functions with reference to the layer inputs, instead of learning unreferenced functions. We provide comprehensive empirical evidence showing that these residual networks are easier to optimize, and can gain accuracy from considerably increased depth. On the",
+      "depth": 2,
+      "parent_id": "50004c086ffd6a201a4b782281aaa930fbfe6ecf",
+      "relevance_score": 0.365,
+      "url": "https://www.semanticscholar.org/paper/2c03df8b48bf3fa39054345bafabfeff15bfd11d"
+    },
+    "33af9298e5399269a12d4b9901492fe406af62b4": {
+      "paper_id": "33af9298e5399269a12d4b9901492fe406af62b4",
+      "title": "Striving for Simplicity: The All Convolutional Net",
+      "authors": "Jost Tobias Springenberg, Alexey Dosovitskiy, T. Brox, et al.",
+      "year": 2014,
+      "journal": "CoRR",
+      "citations": 4887,
+      "doi": "",
+      "pmid": "",
+      "abstract": "Most modern convolutional neural networks (CNNs) used for object recognition are built using the same principles: Alternating convolution and max-pooling layers followed by a small number of fully connected layers. We re-evaluate the state of the art for object recognition from small images with convolutional networks, questioning the necessity of different components in the pipeline. We find that max-pooling can simply be replaced by a convolutional layer with increased stride without loss in a",
+      "depth": 2,
+      "parent_id": "50004c086ffd6a201a4b782281aaa930fbfe6ecf",
+      "relevance_score": 0.357,
+      "url": "https://www.semanticscholar.org/paper/33af9298e5399269a12d4b9901492fe406af62b4"
+    },
+    "6bdb186ec4726e00a8051119636d4df3b94043b5": {
+      "paper_id": "6bdb186ec4726e00a8051119636d4df3b94043b5",
+      "title": "Caffe: Convolutional Architecture for Fast Feature Embedding",
+      "authors": "Yangqing Jia, Evan Shelhamer, Jeff Donahue, et al.",
+      "year": 2014,
+      "journal": "Proceedings of the 22nd ACM international conference on Multimedia",
+      "citations": 14803,
+      "doi": "10.1145/2647868.2654889",
+      "pmid": "",
+      "abstract": "Caffe provides multimedia scientists and practitioners with a clean and modifiable framework for state-of-the-art deep learning algorithms and a collection of reference models. The framework is a BSD-licensed C++ library with Python and MATLAB bindings for training and deploying general-purpose convolutional neural networks and other deep models efficiently on commodity architectures. Caffe fits industry and internet-scale media needs by CUDA GPU computation, processing over 40 million images a ",
+      "depth": 2,
+      "parent_id": "50004c086ffd6a201a4b782281aaa930fbfe6ecf",
+      "relevance_score": 0.357,
+      "url": "https://www.semanticscholar.org/paper/6bdb186ec4726e00a8051119636d4df3b94043b5"
+    },
+    "09415598649f019f905c70b183417d83f06e9d49": {
+      "paper_id": "09415598649f019f905c70b183417d83f06e9d49",
+      "title": "Learning Fully-Connected CRFs for Blood Vessel Segmentation in Retinal Images",
+      "authors": "J. Orlando, Matthew B. Blaschko",
+      "year": 2014,
+      "journal": "Medical image computing and computer-assisted intervention : MICCAI ... International Conference on Medical Image Computing and Computer-Assisted Intervention",
+      "citations": 144,
+      "doi": "10.1007/978-3-319-10404-1_79",
+      "pmid": "25333172",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "edcfcddee5e319dce8aa4057a784d5ba1969437c",
+      "relevance_score": 0.3687857142857143,
+      "url": "https://www.semanticscholar.org/paper/09415598649f019f905c70b183417d83f06e9d49"
+    },
+    "032fe8f12db2403ad960ff9ed39505a42fdbdc3c": {
+      "paper_id": "032fe8f12db2403ad960ff9ed39505a42fdbdc3c",
+      "title": "An effective retinal blood vessel segmentation method using multi-scale line detection",
+      "authors": "U. Nguyen, A. Bhuiyan, L. Park, et al.",
+      "year": 2013,
+      "journal": "Pattern Recognit.",
+      "citations": 471,
+      "doi": "10.1016/j.patcog.2012.08.009",
+      "pmid": "",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "edcfcddee5e319dce8aa4057a784d5ba1969437c",
+      "relevance_score": 0.36078571428571427,
+      "url": "https://www.semanticscholar.org/paper/032fe8f12db2403ad960ff9ed39505a42fdbdc3c"
+    },
+    "d6c29c6b00233b7b2e5c70d86d87fdd5a05a9674": {
+      "paper_id": "d6c29c6b00233b7b2e5c70d86d87fdd5a05a9674",
+      "title": "N4-Fields: Neural Network Nearest Neighbor Fields for Image Transforms",
+      "authors": "Yaroslav Ganin, V. Lempitsky",
+      "year": 2014,
+      "journal": "ArXiv",
+      "citations": 276,
+      "doi": "",
+      "pmid": "",
+      "abstract": "We propose a new architecture for difficult image processing operations, such as natural edge detection or thin object segmentation. The architecture is based on a simple combination of convolutional neural networks with the nearest neighbor search. \nWe focus our attention on the situations when the desired image transformation is too hard for a neural network to learn explicitly. We show that in such situations, the use of the nearest neighbor search on top of the network output allows to impro",
+      "depth": 2,
+      "parent_id": "edcfcddee5e319dce8aa4057a784d5ba1969437c",
+      "relevance_score": 0.357,
+      "url": "https://www.semanticscholar.org/paper/d6c29c6b00233b7b2e5c70d86d87fdd5a05a9674"
+    },
+    "8a56de217a22761b8ccec0fbf2bc29aca48b1e0f": {
+      "paper_id": "8a56de217a22761b8ccec0fbf2bc29aca48b1e0f",
+      "title": "Blood vessel segmentation methodologies in retinal images - A survey",
+      "authors": "M. Fraz, Paolo Remagnino, A. Hoppe, et al.",
+      "year": 2012,
+      "journal": "Computer methods and programs in biomedicine",
+      "citations": 997,
+      "doi": "10.1016/j.cmpb.2012.03.009",
+      "pmid": "22525589",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "edcfcddee5e319dce8aa4057a784d5ba1969437c",
+      "relevance_score": 0.35278571428571426,
+      "url": "https://www.semanticscholar.org/paper/8a56de217a22761b8ccec0fbf2bc29aca48b1e0f"
+    },
+    "1b7829db2d8007e553d3f583bffb961cc44acf94": {
+      "paper_id": "1b7829db2d8007e553d3f583bffb961cc44acf94",
+      "title": "Supervised Evaluation of Image Segmentation and Object Proposal Techniques",
+      "authors": "J. Pont-Tuset, F. Marqués",
+      "year": 2016,
+      "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "citations": 145,
+      "doi": "10.1109/TPAMI.2015.2481406",
+      "pmid": "26415155",
+      "abstract": "This paper tackles the supervised evaluation of image segmentation and object proposal algorithms. It surveys, structures, and deduplicates the measures used to compare both segmentation results and object proposals with a ground truth database; and proposes a new measure: the precision-recall for objects and parts. To compare the quality of these measures, eight state-of-the-art object proposal techniques are analyzed and two quantitative meta-measures involving nine state of the art segmentati",
+      "depth": 2,
+      "parent_id": "edcfcddee5e319dce8aa4057a784d5ba1969437c",
+      "relevance_score": 0.35050000000000003,
+      "url": "https://www.semanticscholar.org/paper/1b7829db2d8007e553d3f583bffb961cc44acf94"
+    },
+    "ca5c766b2d31a1f5ce8896a0a42b40a2bff9323a": {
+      "paper_id": "ca5c766b2d31a1f5ce8896a0a42b40a2bff9323a",
+      "title": "Conditional Random Fields as Recurrent Neural Networks",
+      "authors": "Shuai Zheng, Sadeep Jayasumana, Bernardino Romera-Paredes, et al.",
+      "year": 2015,
+      "journal": "2015 IEEE International Conference on Computer Vision (ICCV)",
+      "citations": 2570,
+      "doi": "10.1109/ICCV.2015.179",
+      "pmid": "",
+      "abstract": "Pixel-level labelling tasks, such as semantic segmentation, play a central role in image understanding. Recent approaches have attempted to harness the capabilities of deep learning techniques for image recognition to tackle pixel-level labelling tasks. One central issue in this methodology is the limited capacity of deep learning techniques to delineate visual objects. To solve this problem, we introduce a new form of convolutional neural network that combines the strengths of Convolutional Neu",
+      "depth": 2,
+      "parent_id": "86da68568ad3c22154f56f4f821ba7954109c11c",
+      "relevance_score": 0.41000000000000003,
+      "url": "https://www.semanticscholar.org/paper/ca5c766b2d31a1f5ce8896a0a42b40a2bff9323a"
+    },
+    "55a3b288b6885cd8dcc247212de9e82e713702db": {
+      "paper_id": "55a3b288b6885cd8dcc247212de9e82e713702db",
+      "title": "Semantic Image Segmentation via Deep Parsing Network",
+      "authors": "Ziwei Liu, Xiaoxiao Li, Ping Luo, et al.",
+      "year": 2015,
+      "journal": "2015 IEEE International Conference on Computer Vision (ICCV)",
+      "citations": 669,
+      "doi": "10.1109/ICCV.2015.162",
+      "pmid": "",
+      "abstract": "This paper addresses semantic image segmentation by incorporating rich information into Markov Random Field (MRF), including high-order relations and mixture of label contexts. Unlike previous works that optimized MRFs using iterative algorithm, we solve MRF by proposing a Convolutional Neural Network (CNN), namely Deep Parsing Network (DPN), which enables deterministic end-to-end computation in a single forward pass. Specifically, DPN extends a contemporary CNN architecture to model unary terms",
+      "depth": 2,
+      "parent_id": "86da68568ad3c22154f56f4f821ba7954109c11c",
+      "relevance_score": 0.3875,
+      "url": "https://www.semanticscholar.org/paper/55a3b288b6885cd8dcc247212de9e82e713702db"
+    },
+    "4cef5476f9da50c1a8fefdcb7114863966f61d67": {
+      "paper_id": "4cef5476f9da50c1a8fefdcb7114863966f61d67",
+      "title": "Efficient Piecewise Training of Deep Structured Models for Semantic Segmentation",
+      "authors": "Guosheng Lin, Chunhua Shen, Anton van dan Hengel, et al.",
+      "year": 2015,
+      "journal": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "citations": 936,
+      "doi": "10.1109/CVPR.2016.348",
+      "pmid": "",
+      "abstract": "Recent advances in semantic image segmentation have mostly been achieved by training deep convolutional neural networks (CNNs). We show how to improve semantic segmentation through the use of contextual information, specifically, we explore 'patch-patch' context between image regions, and 'patch-background' context. For learning from the patch-patch context, we formulate Conditional Random Fields (CRFs) with CNN-based pairwise potential functions to capture semantic correlations between neighbor",
+      "depth": 2,
+      "parent_id": "86da68568ad3c22154f56f4f821ba7954109c11c",
+      "relevance_score": 0.3875,
+      "url": "https://www.semanticscholar.org/paper/4cef5476f9da50c1a8fefdcb7114863966f61d67"
+    },
+    "f084f0126d48a0793cf7e60830089b93ef09c844": {
+      "paper_id": "f084f0126d48a0793cf7e60830089b93ef09c844",
+      "title": "BoxSup: Exploiting Bounding Boxes to Supervise Convolutional Networks for Semantic Segmentation",
+      "authors": "Jifeng Dai, Kaiming He, Jian Sun",
+      "year": 2015,
+      "journal": "2015 IEEE International Conference on Computer Vision (ICCV)",
+      "citations": 1086,
+      "doi": "10.1109/ICCV.2015.191",
+      "pmid": "",
+      "abstract": "Recent leading approaches to semantic segmentation rely on deep convolutional networks trained with human-annotated, pixel-level segmentation masks. Such pixel-accurate supervision demands expensive labeling effort and limits the performance of deep networks that usually benefit from more training data. In this paper, we propose a method that achieves competitive accuracy but only requires easily obtained bounding box annotations. The basic idea is to iterate between automatically generating reg",
+      "depth": 2,
+      "parent_id": "86da68568ad3c22154f56f4f821ba7954109c11c",
+      "relevance_score": 0.3682142857142857,
+      "url": "https://www.semanticscholar.org/paper/f084f0126d48a0793cf7e60830089b93ef09c844"
+    },
+    "a030bdc1c201cd41dff7f30b81d9007008699254": {
+      "paper_id": "a030bdc1c201cd41dff7f30b81d9007008699254",
+      "title": "Weakly- and Semi-Supervised Learning of a DCNN for Semantic Image Segmentation",
+      "authors": "G. Papandreou, Liang-Chieh Chen, K. Murphy, et al.",
+      "year": 2015,
+      "journal": "ArXiv",
+      "citations": 412,
+      "doi": "",
+      "pmid": "",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "86da68568ad3c22154f56f4f821ba7954109c11c",
+      "relevance_score": 0.365,
+      "url": "https://www.semanticscholar.org/paper/a030bdc1c201cd41dff7f30b81d9007008699254"
+    },
+    "abd1c342495432171beb7ca8fd9551ef13cbd0ff": {
+      "paper_id": "abd1c342495432171beb7ca8fd9551ef13cbd0ff",
+      "title": "ImageNet classification with deep convolutional neural networks",
+      "authors": "A. Krizhevsky, I. Sutskever, Geoffrey E. Hinton",
+      "year": 2012,
+      "journal": "Communications of the ACM",
+      "citations": 125310,
+      "doi": "10.1145/3065386",
+      "pmid": "",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "709c509e97c1d6e2361ea30568690f63f8ac2bc6",
+      "relevance_score": 0.3185,
+      "url": "https://www.semanticscholar.org/paper/abd1c342495432171beb7ca8fd9551ef13cbd0ff"
+    },
+    "0e5a262bf59b68ba8a7a1103d16fa33a9f5ffc28": {
+      "paper_id": "0e5a262bf59b68ba8a7a1103d16fa33a9f5ffc28",
+      "title": "Contour Detection and Hierarchical Image Segmentation",
+      "authors": "Pablo Arbeláez, M. Maire, Charless C. Fowlkes, et al.",
+      "year": 2011,
+      "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "citations": 5600,
+      "doi": "10.1109/TPAMI.2010.161",
+      "pmid": "20733228",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "709c509e97c1d6e2361ea30568690f63f8ac2bc6",
+      "relevance_score": 0.3105,
+      "url": "https://www.semanticscholar.org/paper/0e5a262bf59b68ba8a7a1103d16fa33a9f5ffc28"
+    },
+    "d2c733e34d48784a37d717fe43d9e93277a8c53e": {
+      "paper_id": "d2c733e34d48784a37d717fe43d9e93277a8c53e",
+      "title": "ImageNet: A large-scale hierarchical image database",
+      "authors": "Jia Deng, Wei Dong, R. Socher, et al.",
+      "year": 2009,
+      "journal": "2009 IEEE Conference on Computer Vision and Pattern Recognition",
+      "citations": 69469,
+      "doi": "10.1109/CVPR.2009.5206848",
+      "pmid": "",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "709c509e97c1d6e2361ea30568690f63f8ac2bc6",
+      "relevance_score": 0.272,
+      "url": "https://www.semanticscholar.org/paper/d2c733e34d48784a37d717fe43d9e93277a8c53e"
+    },
+    "9a1ed876196ec9733acb1daa6d65e35ff0414291": {
+      "paper_id": "9a1ed876196ec9733acb1daa6d65e35ff0414291",
+      "title": "A database of human segmented natural images and its application to evaluating segmentation algorithms and measuring ecological statistics",
+      "authors": "David R. Martin, Charless C. Fowlkes, D. Tal, et al.",
+      "year": 2001,
+      "journal": "Proceedings Eighth IEEE International Conference on Computer Vision. ICCV 2001",
+      "citations": 8530,
+      "doi": "10.1109/ICCV.2001.937655",
+      "pmid": "",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "709c509e97c1d6e2361ea30568690f63f8ac2bc6",
+      "relevance_score": 0.2305,
+      "url": "https://www.semanticscholar.org/paper/9a1ed876196ec9733acb1daa6d65e35ff0414291"
+    },
+    "fcf9fc4e23b45345c2404ce7d6cb0fc9dea2c9ec": {
+      "paper_id": "fcf9fc4e23b45345c2404ce7d6cb0fc9dea2c9ec",
+      "title": "A Computational Approach to Edge Detection",
+      "authors": "J. Canny",
+      "year": 1986,
+      "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "citations": 33054,
+      "doi": "10.1109/TPAMI.1986.4767851",
+      "pmid": "21869365",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "709c509e97c1d6e2361ea30568690f63f8ac2bc6",
+      "relevance_score": 0.2,
+      "url": "https://www.semanticscholar.org/paper/fcf9fc4e23b45345c2404ce7d6cb0fc9dea2c9ec"
+    },
+    "bd791adfab5b7d5657dfe1c598daedfd8ae59561": {
+      "paper_id": "bd791adfab5b7d5657dfe1c598daedfd8ae59561",
+      "title": "VoxResNet: Deep Voxelwise Residual Networks for Volumetric Brain Segmentation",
+      "authors": "Hao Chen, Q. Dou, Lequan Yu, et al.",
+      "year": 2016,
+      "journal": "ArXiv",
+      "citations": 144,
+      "doi": "",
+      "pmid": "",
+      "abstract": "Recently deep residual learning with residual units for training very deep neural networks advanced the state-of-the-art performance on 2D image recognition tasks, e.g., object detection and segmentation. However, how to fully leverage contextual representations for recognition tasks from volumetric data has not been well studied, especially in the field of medical image computing, where a majority of image modalities are in volumetric format. In this paper we explore the deep residual learning ",
+      "depth": 2,
+      "parent_id": "b8e9fc311a6f2d9e60a62d8e18163b208cbe0b3c",
+      "relevance_score": 0.3955,
+      "url": "https://www.semanticscholar.org/paper/bd791adfab5b7d5657dfe1c598daedfd8ae59561"
+    },
+    "ec8ad9784823cc27b1c4221d732392a4d0780a2d": {
+      "paper_id": "ec8ad9784823cc27b1c4221d732392a4d0780a2d",
+      "title": "Parallel Multi-Dimensional LSTM, With Application to Fast Biomedical Volumetric Image Segmentation",
+      "authors": "Marijn F. Stollenga, Wonmin Byeon, M. Liwicki, et al.",
+      "year": 2015,
+      "journal": "N/A",
+      "citations": 300,
+      "doi": "",
+      "pmid": "",
+      "abstract": "Convolutional Neural Networks (CNNs) can be shifted across 2D images or 3D videos to segment them. They have a fixed input size and typically perceive only small local contexts of the pixels to be classified as foreground or background. In contrast, Multi-Dimensional Recurrent NNs (MD-RNNs) can perceive the entire spatio-temporal context of each pixel in a few sweeps through all pixels, especially when the RNN is a Long Short-Term Memory (LSTM). Despite these theoretical advantages, however, unl",
+      "depth": 2,
+      "parent_id": "b8e9fc311a6f2d9e60a62d8e18163b208cbe0b3c",
+      "relevance_score": 0.3875,
+      "url": "https://www.semanticscholar.org/paper/ec8ad9784823cc27b1c4221d732392a4d0780a2d"
+    },
+    "ca29aaab1ecdd80120b80a405ecec530ec4d63a8": {
+      "paper_id": "ca29aaab1ecdd80120b80a405ecec530ec4d63a8",
+      "title": "DeepOrgan: Multi-level Deep Convolutional Networks for Automated Pancreas Segmentation",
+      "authors": "H. Roth, Le Lu, A. Farag, et al.",
+      "year": 2015,
+      "journal": "N/A",
+      "citations": 806,
+      "doi": "10.1007/978-3-319-24553-9_68",
+      "pmid": "",
+      "abstract": "Automatic organ segmentation is an important yet challenging problem for medical image analysis. The pancreas is an abdominal organ with very high anatomical variability. This inhibits previous segmentation methods from achieving high accuracies, especially compared to other organs such as the liver, heart or kidneys. In this paper, we present a probabilistic bottom-up approach for pancreas segmentation in abdominal computed tomography CT scans, using multi-level deep convolutional networks Conv",
+      "depth": 2,
+      "parent_id": "b8e9fc311a6f2d9e60a62d8e18163b208cbe0b3c",
+      "relevance_score": 0.3682142857142857,
+      "url": "https://www.semanticscholar.org/paper/ca29aaab1ecdd80120b80a405ecec530ec4d63a8"
+    },
+    "d152ffe125a3f61161a15311f03ef1c5a5ff4a58": {
+      "paper_id": "d152ffe125a3f61161a15311f03ef1c5a5ff4a58",
+      "title": "Fully Convolutional Network for Liver Segmentation and Lesions Detection",
+      "authors": "Avi Ben-Cohen, I. Diamant, E. Klang, et al.",
+      "year": 2016,
+      "journal": "N/A",
+      "citations": 226,
+      "doi": "10.1007/978-3-319-46976-8_9",
+      "pmid": "",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "b8e9fc311a6f2d9e60a62d8e18163b208cbe0b3c",
+      "relevance_score": 0.35050000000000003,
+      "url": "https://www.semanticscholar.org/paper/d152ffe125a3f61161a15311f03ef1c5a5ff4a58"
+    },
+    "c538d1b01505c8780de2c40a5e0118c88e3b166a": {
+      "paper_id": "c538d1b01505c8780de2c40a5e0118c88e3b166a",
+      "title": "Deep Feature Learning for Knee Cartilage Segmentation Using a Triplanar Convolutional Neural Network",
+      "authors": "Adhish Prasoon, K. Petersen, C. Igel, et al.",
+      "year": 2013,
+      "journal": "Medical image computing and computer-assisted intervention : MICCAI ... International Conference on Medical Image Computing and Computer-Assisted Intervention",
+      "citations": 596,
+      "doi": "10.1007/978-3-642-40763-5_31",
+      "pmid": "24579147",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "b8e9fc311a6f2d9e60a62d8e18163b208cbe0b3c",
+      "relevance_score": 0.349,
+      "url": "https://www.semanticscholar.org/paper/c538d1b01505c8780de2c40a5e0118c88e3b166a"
+    },
+    "0959ef8fefe9e7041f508c2448fc026bc9e08393": {
+      "paper_id": "0959ef8fefe9e7041f508c2448fc026bc9e08393",
+      "title": "Material recognition in the wild with the Materials in Context Database",
+      "authors": "Sean Bell, P. Upchurch, Noah Snavely, et al.",
+      "year": 2014,
+      "journal": "2015 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "citations": 549,
+      "doi": "10.1109/CVPR.2015.7298970",
+      "pmid": "",
+      "abstract": "Recognizing materials in real-world images is a challenging task. Real-world materials have rich surface texture, geometry, lighting conditions, and clutter, which combine to make the problem particularly difficult. In this paper, we introduce a new, large-scale, open dataset of materials in the wild, the Materials in Context Database (MINC), and combine this dataset with deep learning to achieve material recognition and segmentation of images in the wild. MINC is an order of magnitude larger th",
+      "depth": 2,
+      "parent_id": "39ad6c911f3351a3b390130a6e4265355b4d593b",
+      "relevance_score": 0.402,
+      "url": "https://www.semanticscholar.org/paper/0959ef8fefe9e7041f508c2448fc026bc9e08393"
+    },
+    "3ad998a9b2c071c4a1971048f8a2d754530f08e8": {
+      "paper_id": "3ad998a9b2c071c4a1971048f8a2d754530f08e8",
+      "title": "Convolutional feature masking for joint object and stuff segmentation",
+      "authors": "Jifeng Dai, Kaiming He, Jian Sun",
+      "year": 2014,
+      "journal": "2015 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "citations": 453,
+      "doi": "10.1109/CVPR.2015.7299025",
+      "pmid": "",
+      "abstract": "The topic of semantic segmentation has witnessed considerable progress due to the powerful features learned by convolutional neural networks (CNNs) [13]. The current leading approaches for semantic segmentation exploit shape information by extracting CNN features from masked image regions. This strategy introduces artificial boundaries on the images and may impact the quality of the extracted features. Besides, the operations on the raw image domain require to compute thousands of networks on a ",
+      "depth": 2,
+      "parent_id": "39ad6c911f3351a3b390130a6e4265355b4d593b",
+      "relevance_score": 0.37950000000000006,
+      "url": "https://www.semanticscholar.org/paper/3ad998a9b2c071c4a1971048f8a2d754530f08e8"
+    },
+    "342786659379879f58bf5c4ff43c84c83a6a7389": {
+      "paper_id": "342786659379879f58bf5c4ff43c84c83a6a7389",
+      "title": "Simultaneous Detection and Segmentation",
+      "authors": "Bharath Hariharan, Pablo Arbeláez, Ross B. Girshick, et al.",
+      "year": 2014,
+      "journal": "ArXiv",
+      "citations": 1324,
+      "doi": "10.1007/978-3-319-10584-0_20",
+      "pmid": "",
+      "abstract": "We aim to detect all instances of a category in an image and, for each instance, mark the pixels that belong to it. We call this task Simultaneous Detection and Segmentation (SDS). Unlike classical bounding box detection, SDS requires a segmentation and not just a box. Unlike classical semantic segmentation, we require individual object instances. We build on recent work that uses convolutional neural networks to classify category-independent region proposals (R-CNN [16]), introducing a novel ar",
+      "depth": 2,
+      "parent_id": "39ad6c911f3351a3b390130a6e4265355b4d593b",
+      "relevance_score": 0.37950000000000006,
+      "url": "https://www.semanticscholar.org/paper/342786659379879f58bf5c4ff43c84c83a6a7389"
+    },
+    "98bb60748eb8ef7a671cdd22faa87e377fd13060": {
+      "paper_id": "98bb60748eb8ef7a671cdd22faa87e377fd13060",
+      "title": "Part-Based R-CNNs for Fine-Grained Category Detection",
+      "authors": "Ning Zhang, Jeff Donahue, Ross B. Girshick, et al.",
+      "year": 2014,
+      "journal": "N/A",
+      "citations": 1281,
+      "doi": "10.1007/978-3-319-10590-1_54",
+      "pmid": "",
+      "abstract": "Semantic part localization can facilitate fine-grained categorization by explicitly isolating subtle appearance differences associated with specific object parts. Methods for pose-normalized representations have been proposed, but generally presume bounding box annotations at test time due to the difficulty of object detection. We propose a model for fine-grained categorization that overcomes these limitations by leveraging deep convolutional features computed on bottom-up region proposals. Our ",
+      "depth": 2,
+      "parent_id": "39ad6c911f3351a3b390130a6e4265355b4d593b",
+      "relevance_score": 0.3602142857142857,
+      "url": "https://www.semanticscholar.org/paper/98bb60748eb8ef7a671cdd22faa87e377fd13060"
+    },
+    "ed9a133865295aee70c62f8764a904be0498350e": {
+      "paper_id": "ed9a133865295aee70c62f8764a904be0498350e",
+      "title": "Articulated Pose Estimation by a Graphical Model with Image Dependent Pairwise Relations",
+      "authors": "Xianjie Chen, A. Yuille",
+      "year": 2014,
+      "journal": "N/A",
+      "citations": 525,
+      "doi": "",
+      "pmid": "",
+      "abstract": "We present a method for estimating articulated human pose from a single static image based on a graphical model with novel pairwise relations that make adaptive use of local image measurements. More precisely, we specify a graphical model for human pose which exploits the fact the local image measurements can be used both to detect parts (or joints) and also to predict the spatial relationships between them (Image Dependent Pairwise Relations). These spatial relationships are represented by a mi",
+      "depth": 2,
+      "parent_id": "39ad6c911f3351a3b390130a6e4265355b4d593b",
+      "relevance_score": 0.357,
+      "url": "https://www.semanticscholar.org/paper/ed9a133865295aee70c62f8764a904be0498350e"
+    },
+    "a65aa010419e891186e688039f98afc34e99bd7b": {
+      "paper_id": "a65aa010419e891186e688039f98afc34e99bd7b",
+      "title": "Deep Convolutional Neural Networks for the Segmentation of Gliomas in Multi-sequence MRI",
+      "authors": "Sérgio Pereira, Adriano Pinto, Victor Alves, et al.",
+      "year": 2015,
+      "journal": "N/A",
+      "citations": 125,
+      "doi": "10.1007/978-3-319-30858-6_12",
+      "pmid": "",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "7c2bcf6f32b05a04cd3444c030db743e5666af88",
+      "relevance_score": 0.365,
+      "url": "https://www.semanticscholar.org/paper/a65aa010419e891186e688039f98afc34e99bd7b"
+    },
+    "8a25125427b1b438311281b60b452d04252fa764": {
+      "paper_id": "8a25125427b1b438311281b60b452d04252fa764",
+      "title": "Multi-scale 3D convolutional neural networks for lesion segmentation in brain MRI",
+      "authors": "K. Kamnitsas, Liang Chen, C. Ledig, et al.",
+      "year": 2015,
+      "journal": "",
+      "citations": 130,
+      "doi": "",
+      "pmid": "",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "7c2bcf6f32b05a04cd3444c030db743e5666af88",
+      "relevance_score": 0.365,
+      "url": "https://www.semanticscholar.org/paper/8a25125427b1b438311281b60b452d04252fa764"
+    },
+    "658de92fb67651d566ec069141ed890a0e58dfec": {
+      "paper_id": "658de92fb67651d566ec069141ed890a0e58dfec",
+      "title": "An Ensemble of 2D Convolutional Neural Networks for Tumor Segmentation",
+      "authors": "M. Lyksborg, O. Puonti, Mikael Agn, et al.",
+      "year": 2015,
+      "journal": "N/A",
+      "citations": 111,
+      "doi": "10.1007/978-3-319-19665-7_17",
+      "pmid": "",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "7c2bcf6f32b05a04cd3444c030db743e5666af88",
+      "relevance_score": 0.365,
+      "url": "https://www.semanticscholar.org/paper/658de92fb67651d566ec069141ed890a0e58dfec"
+    },
+    "f35de4f9b1a7c4d3fa96a0d2ab1bf8937671f6b6": {
+      "paper_id": "f35de4f9b1a7c4d3fa96a0d2ab1bf8937671f6b6",
+      "title": "Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning",
+      "authors": "Y. Gal, Zoubin Ghahramani",
+      "year": 2015,
+      "journal": "N/A",
+      "citations": 10554,
+      "doi": "",
+      "pmid": "",
+      "abstract": "Deep learning tools have gained tremendous attention in applied machine learning. However such tools for regression and classification do not capture model uncertainty. In comparison, Bayesian models offer a mathematically grounded framework to reason about model uncertainty, but usually come with a prohibitive computational cost. In this paper we develop a new theoretical framework casting dropout training in deep neural networks (NNs) as approximate Bayesian inference in deep Gaussian processe",
+      "depth": 2,
+      "parent_id": "7c2bcf6f32b05a04cd3444c030db743e5666af88",
+      "relevance_score": 0.365,
+      "url": "https://www.semanticscholar.org/paper/f35de4f9b1a7c4d3fa96a0d2ab1bf8937671f6b6"
+    },
+    "1e17cc9d319f5dc886bf1382acaf3318de9b2e7f": {
+      "paper_id": "1e17cc9d319f5dc886bf1382acaf3318de9b2e7f",
+      "title": "Deep convolutional neural networks for multi-modality isointense infant brain image segmentation",
+      "authors": "Wenlu Zhang, Rongjian Li, Houtao Deng, et al.",
+      "year": 2015,
+      "journal": "NeuroImage",
+      "citations": 783,
+      "doi": "10.1016/j.neuroimage.2014.12.061",
+      "pmid": "25562829",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "7c2bcf6f32b05a04cd3444c030db743e5666af88",
+      "relevance_score": 0.365,
+      "url": "https://www.semanticscholar.org/paper/1e17cc9d319f5dc886bf1382acaf3318de9b2e7f"
+    },
+    "b3d8dffb73bc93de239998548386c84177caa2ad": {
+      "paper_id": "b3d8dffb73bc93de239998548386c84177caa2ad",
+      "title": "Multi-digit Number Recognition from Street View Imagery using Deep Convolutional Neural Networks",
+      "authors": "I. Goodfellow, Yaroslav Bulatov, Julian Ibarz, et al.",
+      "year": 2013,
+      "journal": "CoRR",
+      "citations": 736,
+      "doi": "",
+      "pmid": "",
+      "abstract": "Abstract: Recognizing arbitrary multi-character text in unconstrained natural photographs is a hard problem. In this paper, we address an equally hard sub-problem in this domain viz. recognizing arbitrary multi-digit numbers from Street View imagery. Traditional approaches to solve this problem typically separate out the localization, segmentation, and recognition steps. In this paper we propose a unified approach that integrates these three steps via the use of a deep convolutional neural netwo",
+      "depth": 2,
+      "parent_id": "9c9d7247f8c51ec5a02b0d911d1d7b9e8160495d",
+      "relevance_score": 0.349,
+      "url": "https://www.semanticscholar.org/paper/b3d8dffb73bc93de239998548386c84177caa2ad"
+    },
+    "d5ed07113ddcd038062525a5a54550c012ac9a74": {
+      "paper_id": "d5ed07113ddcd038062525a5a54550c012ac9a74",
+      "title": "Massively Parallel Methods for Deep Reinforcement Learning",
+      "authors": "Arun Nair, Praveen Srinivasan, Sam Blackwell, et al.",
+      "year": 2015,
+      "journal": "ArXiv",
+      "citations": 529,
+      "doi": "",
+      "pmid": "",
+      "abstract": "We present the first massively distributed architecture for deep reinforcement learning. This architecture uses four main components: parallel actors that generate new behaviour; parallel learners that are trained from stored experience; a distributed neural network to represent the value function or behaviour policy; and a distributed store of experience. We used our architecture to implement the Deep Q-Network algorithm (DQN). Our distributed algorithm was applied to 49 games from Atari 2600 g",
+      "depth": 2,
+      "parent_id": "9c9d7247f8c51ec5a02b0d911d1d7b9e8160495d",
+      "relevance_score": 0.3425,
+      "url": "https://www.semanticscholar.org/paper/d5ed07113ddcd038062525a5a54550c012ac9a74"
+    },
+    "995c5f5e62614fcb4d2796ad2faab969da51713e": {
+      "paper_id": "995c5f5e62614fcb4d2796ad2faab969da51713e",
+      "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+      "authors": "Sergey Ioffe, Christian Szegedy",
+      "year": 2015,
+      "journal": "ArXiv",
+      "citations": 45513,
+      "doi": "",
+      "pmid": "",
+      "abstract": "Training Deep Neural Networks is complicated by the fact that the distribution of each layer's inputs changes during training, as the parameters of the previous layers change. This slows down the training by requiring lower learning rates and careful parameter initialization, and makes it notoriously hard to train models with saturating nonlinearities. We refer to this phenomenon as internal covariate shift, and address the problem by normalizing layer inputs. Our method draws its strength from ",
+      "depth": 2,
+      "parent_id": "9c9d7247f8c51ec5a02b0d911d1d7b9e8160495d",
+      "relevance_score": 0.3425,
+      "url": "https://www.semanticscholar.org/paper/995c5f5e62614fcb4d2796ad2faab969da51713e"
+    },
+    "67ba5dc9c87e94f31bd6a10ebc1ecb015bdb8f95": {
+      "paper_id": "67ba5dc9c87e94f31bd6a10ebc1ecb015bdb8f95",
+      "title": "Multiple Object Recognition with Visual Attention",
+      "authors": "Jimmy Ba, Volodymyr Mnih, K. Kavukcuoglu",
+      "year": 2014,
+      "journal": "CoRR",
+      "citations": 119,
+      "doi": "",
+      "pmid": "",
+      "abstract": "We present an attention-based model for recognizing multiple objects in images. The proposed model is a deep recurrent neural network trained with reinforcement learning to attend to the most relevant regions of the input image. We show that the model learns to both localize and recognize multiple objects despite being given only class labels during training. We evaluate the model on the challenging task of transcribing house number sequences from Google Street View images and show that it is bo",
+      "depth": 2,
+      "parent_id": "9c9d7247f8c51ec5a02b0d911d1d7b9e8160495d",
+      "relevance_score": 0.3345,
+      "url": "https://www.semanticscholar.org/paper/67ba5dc9c87e94f31bd6a10ebc1ecb015bdb8f95"
+    },
+    "127f464c2dc8d85b7612a6924495f79e5458710f": {
+      "paper_id": "127f464c2dc8d85b7612a6924495f79e5458710f",
+      "title": "Move Evaluation in Go Using Deep Convolutional Neural Networks",
+      "authors": "Chris J. Maddison, Aja Huang, I. Sutskever, et al.",
+      "year": 2014,
+      "journal": "",
+      "citations": 135,
+      "doi": "",
+      "pmid": "",
+      "abstract": "Abstract: The game of Go is more challenging than other board games, due to the difficulty of constructing a position or move evaluation function. In this paper we investigate whether deep convolutional networks can be used to directly represent and learn this knowledge. We train a large 12-layer convolutional neural network by supervised learning from a database of human professional games. The network correctly predicts the expert move in 55% of positions, equalling the accuracy of a 6 dan hum",
+      "depth": 2,
+      "parent_id": "9c9d7247f8c51ec5a02b0d911d1d7b9e8160495d",
+      "relevance_score": 0.3345,
+      "url": "https://www.semanticscholar.org/paper/127f464c2dc8d85b7612a6924495f79e5458710f"
+    },
+    "5dd2e5b21d7d72696920069225e0a252fee402e3": {
+      "paper_id": "5dd2e5b21d7d72696920069225e0a252fee402e3",
+      "title": "Automatic Liver Segmentation Based on Shape Constraints and Deformable Graph Cut in CT Images",
+      "authors": "Guodong Li, Xinjian Chen, Fei Shi, et al.",
+      "year": 2015,
+      "journal": "IEEE Transactions on Image Processing",
+      "citations": 162,
+      "doi": "10.1109/TIP.2015.2481326",
+      "pmid": "26415173",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "59d5a686c82c9c73ee5f6ef42b8be0c245dc84b1",
+      "relevance_score": 0.3425,
+      "url": "https://www.semanticscholar.org/paper/5dd2e5b21d7d72696920069225e0a252fee402e3"
+    },
+    "6fc6803df5f9ae505cae5b2f178ade4062c768d0": {
+      "paper_id": "6fc6803df5f9ae505cae5b2f178ade4062c768d0",
+      "title": "Fully convolutional networks for semantic segmentation",
+      "authors": "Evan Shelhamer, Jonathan Long, Trevor Darrell",
+      "year": 2014,
+      "journal": "2015 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "citations": 40466,
+      "doi": "10.1109/CVPR.2015.7298965",
+      "pmid": "",
+      "abstract": "Convolutional networks are powerful visual models that yield hierarchies of features. We show that convolutional networks by themselves, trained end-to-end, pixels-to-pixels, exceed the state-of-the-art in semantic segmentation. Our key insight is to build “fully convolutional” networks that take input of arbitrary size and produce correspondingly-sized output with efficient inference and learning. We define and detail the space of fully convolutional networks, explain their application to spati",
+      "depth": 2,
+      "parent_id": "59d5a686c82c9c73ee5f6ef42b8be0c245dc84b1",
+      "relevance_score": 0.3345,
+      "url": "https://www.semanticscholar.org/paper/6fc6803df5f9ae505cae5b2f178ade4062c768d0"
+    },
+    "e2554c8ee7a3678feb9a8317ff8cf03e84e3ed36": {
+      "paper_id": "e2554c8ee7a3678feb9a8317ff8cf03e84e3ed36",
+      "title": "A Likelihood and Local Constraint Level Set Model for Liver Tumor Segmentation from CT Volumes",
+      "authors": "Changyang Li, Xiuying Wang, S. Eberl, et al.",
+      "year": 2013,
+      "journal": "IEEE Transactions on Biomedical Engineering",
+      "citations": 128,
+      "doi": "10.1109/TBME.2013.2267212",
+      "pmid": "23771304",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "59d5a686c82c9c73ee5f6ef42b8be0c245dc84b1",
+      "relevance_score": 0.3265,
+      "url": "https://www.semanticscholar.org/paper/e2554c8ee7a3678feb9a8317ff8cf03e84e3ed36"
+    },
+    "14f5f818628a33c6aab3ccfad300c077fcbe6a25": {
+      "paper_id": "14f5f818628a33c6aab3ccfad300c077fcbe6a25",
+      "title": "Tumor Burden Analysis on Computed Tomography by Automated Liver and Tumor Segmentation",
+      "authors": "M. Linguraru, William J. Richbourg, Jianfei Liu, et al.",
+      "year": 2012,
+      "journal": "IEEE Transactions on Medical Imaging",
+      "citations": 142,
+      "doi": "10.1109/TMI.2012.2211887",
+      "pmid": "22893379",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "59d5a686c82c9c73ee5f6ef42b8be0c245dc84b1",
+      "relevance_score": 0.3185,
+      "url": "https://www.semanticscholar.org/paper/14f5f818628a33c6aab3ccfad300c077fcbe6a25"
+    },
+    "c81c20109c809cfc47565a9477c04ee005d424bf": {
+      "paper_id": "c81c20109c809cfc47565a9477c04ee005d424bf",
+      "title": "Efficient Inference in Fully Connected CRFs with Gaussian Edge Potentials",
+      "authors": "Philipp Krähenbühl, V. Koltun",
+      "year": 2011,
+      "journal": "ArXiv",
+      "citations": 3591,
+      "doi": "",
+      "pmid": "",
+      "abstract": "Most state-of-the-art techniques for multi-class image segmentation and labeling use conditional random fields defined over pixels or image regions. While region-level models often feature dense pairwise connectivity, pixel-level models are considerably larger and have only permitted sparse graph structures. In this paper, we consider fully connected CRF models defined on the complete set of pixels in an image. The resulting graphs have billions of edges, making traditional inference algorithms ",
+      "depth": 2,
+      "parent_id": "59d5a686c82c9c73ee5f6ef42b8be0c245dc84b1",
+      "relevance_score": 0.3105,
+      "url": "https://www.semanticscholar.org/paper/c81c20109c809cfc47565a9477c04ee005d424bf"
+    },
+    "5e10a999925907c8018a10a338a3734e111c6c70": {
+      "paper_id": "5e10a999925907c8018a10a338a3734e111c6c70",
+      "title": "Deep MRI brain extraction: A 3D convolutional neural network for skull stripping",
+      "authors": "Jens Kleesiek, G. Urban, Alexander Hubert, et al.",
+      "year": 2016,
+      "journal": "NeuroImage",
+      "citations": 479,
+      "doi": "10.1016/j.neuroimage.2016.01.024",
+      "pmid": "26808333",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "7fc464470b441c691d10e7331b14a525bc79b8bb",
+      "relevance_score": 0.373,
+      "url": "https://www.semanticscholar.org/paper/5e10a999925907c8018a10a338a3734e111c6c70"
+    },
+    "a46db7a6eb94f30e4e8a8d256b043ea42fba61c4": {
+      "paper_id": "a46db7a6eb94f30e4e8a8d256b043ea42fba61c4",
+      "title": "Deep End2End Voxel2Voxel Prediction",
+      "authors": "Du Tran, Lubomir D. Bourdev, R. Fergus, et al.",
+      "year": 2015,
+      "journal": "2016 IEEE Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+      "citations": 121,
+      "doi": "10.1109/CVPRW.2016.57",
+      "pmid": "",
+      "abstract": "Over the last few years deep learning methods have emerged as one of the most prominent approaches for video analysis. However, so far their most successful applications have been in the area of video classification and detection, i.e., problems involving the prediction of a single class label or a handful of output variables per video. Furthermore, while deep networks are commonly recognized as the best models to use in these domains, there is a widespread perception that in order to yield succ",
+      "depth": 2,
+      "parent_id": "7fc464470b441c691d10e7331b14a525bc79b8bb",
+      "relevance_score": 0.365,
+      "url": "https://www.semanticscholar.org/paper/a46db7a6eb94f30e4e8a8d256b043ea42fba61c4"
+    },
+    "26e209f7f6c6ced7376e7b0dab4d7f1c2ba8d702": {
+      "paper_id": "26e209f7f6c6ced7376e7b0dab4d7f1c2ba8d702",
+      "title": "3D Slicer as an image computing platform for the Quantitative Imaging Network.",
+      "authors": "Andrey Fedorov, R. Beichel, Jayashree Kalpathy-Cramer, et al.",
+      "year": 2012,
+      "journal": "Magnetic resonance imaging",
+      "citations": 7440,
+      "doi": "10.1016/j.mri.2012.05.001",
+      "pmid": "22770690",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "7fc464470b441c691d10e7331b14a525bc79b8bb",
+      "relevance_score": 0.32171428571428573,
+      "url": "https://www.semanticscholar.org/paper/26e209f7f6c6ced7376e7b0dab4d7f1c2ba8d702"
+    },
+    "23ffaa0fe06eae05817f527a47ac3291077f9e58": {
+      "paper_id": "23ffaa0fe06eae05817f527a47ac3291077f9e58",
+      "title": "Rethinking the Inception Architecture for Computer Vision",
+      "authors": "Christian Szegedy, Vincent Vanhoucke, Sergey Ioffe, et al.",
+      "year": 2015,
+      "journal": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "citations": 29640,
+      "doi": "10.1109/CVPR.2016.308",
+      "pmid": "",
+      "abstract": "Convolutional networks are at the core of most state of-the-art computer vision solutions for a wide variety of tasks. Since 2014 very deep convolutional networks started to become mainstream, yielding substantial gains in various benchmarks. Although increased model size and computational cost tend to translate to immediate quality gains for most tasks (as long as enough labeled data is provided for training), computational efficiency and low parameter count are still enabling factors for vario",
+      "depth": 2,
+      "parent_id": "7fc464470b441c691d10e7331b14a525bc79b8bb",
+      "relevance_score": 0.32,
+      "url": "https://www.semanticscholar.org/paper/23ffaa0fe06eae05817f527a47ac3291077f9e58"
+    },
+    "4f03888450fde9e8234f616badaae499740e57a4": {
+      "paper_id": "4f03888450fde9e8234f616badaae499740e57a4",
+      "title": "Image Segmentation with Cascaded Hierarchical Models and Logistic Disjunctive Normal Networks",
+      "authors": "Mojtaba Seyedhosseini, Mehdi S. M. Sajjadi, T. Tasdizen",
+      "year": 2013,
+      "journal": "2013 IEEE International Conference on Computer Vision",
+      "citations": 87,
+      "doi": "10.1109/ICCV.2013.269",
+      "pmid": "25419193",
+      "abstract": "",
+      "depth": 2,
+      "parent_id": "7fc464470b441c691d10e7331b14a525bc79b8bb",
+      "relevance_score": 0.3005,
+      "url": "https://www.semanticscholar.org/paper/4f03888450fde9e8234f616badaae499740e57a4"
+    },
+    "416a242f24246f8ee2c00f4d3d1561443dc65b59": {
+      "paper_id": "416a242f24246f8ee2c00f4d3d1561443dc65b59",
+      "title": "Fully Connected Deep Structured Networks",
+      "authors": "A. Schwing, R. Urtasun",
+      "year": 2015,
+      "journal": "ArXiv",
+      "citations": 320,
+      "doi": "",
+      "pmid": "",
+      "abstract": "Convolutional neural networks with many layers have recently been shown to achieve excellent results on many high-level tasks such as image classification, object detection and more recently also semantic segmentation. Particularly for semantic segmentation, a two-stage procedure is often employed. Hereby, convolutional networks are trained to provide good local pixel-wise features for the second step being traditionally a more global graphical model. In this work we unify this two-stage process",
+      "depth": 2,
+      "parent_id": "b0c065cd43aa7280e766b5dcbcc7e26abce59330",
+      "relevance_score": 0.39071428571428574,
+      "url": "https://www.semanticscholar.org/paper/416a242f24246f8ee2c00f4d3d1561443dc65b59"
+    },
+    "2daa90492b5509b33567eaf49360926f0e79f286": {
+      "paper_id": "2daa90492b5509b33567eaf49360926f0e79f286",
+      "title": "Bayesian SegNet: Model Uncertainty in Deep Convolutional Encoder-Decoder Architectures for Scene Understanding",
+      "authors": "Alex Kendall, Vijay Badrinarayanan, R. Cipolla",
+      "year": 2015,
+      "journal": "ArXiv",
+      "citations": 1111,
+      "doi": "10.5244/C.31.57",
+      "pmid": "",
+      "abstract": "We present a deep learning framework for probabilistic pixel-wise semantic segmentation, which we term Bayesian SegNet. Semantic segmentation is an important tool for visual scene understanding and a meaningful measure of uncertainty is essential for decision making. Our contribution is a practical system which is able to predict pixel-wise class labels with a measure of model uncertainty. We achieve this by Monte Carlo sampling with dropout at test time to generate a posterior distribution of p",
+      "depth": 2,
+      "parent_id": "b0c065cd43aa7280e766b5dcbcc7e26abce59330",
+      "relevance_score": 0.365,
+      "url": "https://www.semanticscholar.org/paper/2daa90492b5509b33567eaf49360926f0e79f286"
+    },
+    "588b518bf7fe8112a2abc63a2cc188c1c883a16b": {
+      "paper_id": "588b518bf7fe8112a2abc63a2cc188c1c883a16b",
+      "title": "Decoupled Deep Neural Network for Semi-supervised Semantic Segmentation",
+      "authors": "Seunghoon Hong, Hyeonwoo Noh, Bohyung Han",
+      "year": 2015,
+      "journal": "N/A",
+      "citations": 344,
+      "doi": "",
+      "pmid": "",
+      "abstract": "We propose a novel deep neural network architecture for semi-supervised semantic segmentation using heterogeneous annotations. Contrary to existing approaches posing semantic segmentation as a single task of region-based classification, our algorithm decouples classification and segmentation, and learns a separate network for each task. In this architecture, labels associated with an image are identified by classification network, and binary segmentation is subsequently performed for each identi",
+      "depth": 2,
+      "parent_id": "b0c065cd43aa7280e766b5dcbcc7e26abce59330",
+      "relevance_score": 0.365,
+      "url": "https://www.semanticscholar.org/paper/588b518bf7fe8112a2abc63a2cc188c1c883a16b"
+    },
+    "401192b00b650adfa5ac49de59b720e1c81f1410": {
+      "paper_id": "401192b00b650adfa5ac49de59b720e1c81f1410",
+      "title": "Object Detectors Emerge in Deep Scene CNNs",
+      "authors": "Bolei Zhou, A. Khosla, Àgata Lapedriza, et al.",
+      "year": 2014,
+      "journal": "CoRR",
+      "citations": 1309,
+      "doi": "",
+      "pmid": "",
+      "abstract": "With the success of new computational architectures for visual processing, such as convolutional neural networks (CNN) and access to image databases with millions of labeled examples (e.g., ImageNet, Places), the state of the art in computer vision is advancing rapidly. One important factor for continued progress is to understand the representations that are learned by the inner layers of these deep architectures. Here we show that object detectors emerge from training CNNs to perform scene clas",
+      "depth": 2,
+      "parent_id": "b0c065cd43aa7280e766b5dcbcc7e26abce59330",
+      "relevance_score": 0.357,
+      "url": "https://www.semanticscholar.org/paper/401192b00b650adfa5ac49de59b720e1c81f1410"
+    },
+    "c8c494ee5488fe20e0aa01bddf3fc4632086d654": {
+      "paper_id": "c8c494ee5488fe20e0aa01bddf3fc4632086d654",
+      "title": "The Cityscapes Dataset for Semantic Urban Scene Understanding",
+      "authors": "Marius Cordts, Mohamed Omran, Sebastian Ramos, et al.",
+      "year": 2016,
+      "journal": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "citations": 12732,
+      "doi": "10.1109/CVPR.2016.350",
+      "pmid": "",
+      "abstract": "Visual understanding of complex urban street scenes is an enabling factor for a wide range of applications. Object detection has benefited enormously from large-scale datasets, especially in the context of deep learning. For semantic urban scene understanding, however, no current dataset adequately captures the complexity of real-world urban scenes. To address this, we introduce Cityscapes, a benchmark suite and large-scale dataset to train and test approaches for pixel-level and instance-level ",
+      "depth": 2,
+      "parent_id": "b0c065cd43aa7280e766b5dcbcc7e26abce59330",
+      "relevance_score": 0.35050000000000003,
+      "url": "https://www.semanticscholar.org/paper/c8c494ee5488fe20e0aa01bddf3fc4632086d654"
+    }
+  },
+  "edges": [
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "636caf10552e22e855ddd1855a55a6036267891c",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "636caf10552e22e855ddd1855a55a6036267891c",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "636caf10552e22e855ddd1855a55a6036267891c",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "27c761258329eddb90b64d52679ff190cb4527b5",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "27c761258329eddb90b64d52679ff190cb4527b5",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "27c761258329eddb90b64d52679ff190cb4527b5",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "6e5865bb00875421c5cdfdc36f0ff7c5dc35995c",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "6e5865bb00875421c5cdfdc36f0ff7c5dc35995c",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "6e5865bb00875421c5cdfdc36f0ff7c5dc35995c",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "2446fefa0b4466592254ee90bad6737a511351ff",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "2446fefa0b4466592254ee90bad6737a511351ff",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "2446fefa0b4466592254ee90bad6737a511351ff",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "42b0a8f757e45462e627e57f9af7e9849dcdacdf",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "42b0a8f757e45462e627e57f9af7e9849dcdacdf",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "42b0a8f757e45462e627e57f9af7e9849dcdacdf",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "e52393ca944c9fb8b4add3f04435f04c2d19fbd0",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "e52393ca944c9fb8b4add3f04435f04c2d19fbd0",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "e52393ca944c9fb8b4add3f04435f04c2d19fbd0",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "00a43fd83bef341da691695dc9acd3c9f6c4338f",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "00a43fd83bef341da691695dc9acd3c9f6c4338f",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "00a43fd83bef341da691695dc9acd3c9f6c4338f",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "cab372bc3824780cce20d9dd1c22d4df39ed081a",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "cab372bc3824780cce20d9dd1c22d4df39ed081a",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "cab372bc3824780cce20d9dd1c22d4df39ed081a",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "a63fd82a35c41b9a07f72b696623da9e33ca075a",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "a63fd82a35c41b9a07f72b696623da9e33ca075a",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "a63fd82a35c41b9a07f72b696623da9e33ca075a",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "8da55e685a7bef9c897788ab519a8710c695c419",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "8da55e685a7bef9c897788ab519a8710c695c419",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "8da55e685a7bef9c897788ab519a8710c695c419",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "e0067a9c3f30aab46d9e6f8844dc36e83c85869f",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "e0067a9c3f30aab46d9e6f8844dc36e83c85869f",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "e0067a9c3f30aab46d9e6f8844dc36e83c85869f",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "0b444f74dd9cc06c2833dd15f9258ef5e169e6ea",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "0b444f74dd9cc06c2833dd15f9258ef5e169e6ea",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "0b444f74dd9cc06c2833dd15f9258ef5e169e6ea",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "5f8bc6319446f38d62fb154505312115e7f59baf",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "5f8bc6319446f38d62fb154505312115e7f59baf",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "5f8bc6319446f38d62fb154505312115e7f59baf",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "6dbc5b57a37c041e02abd808f054791ca325239f",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "6dbc5b57a37c041e02abd808f054791ca325239f",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "6dbc5b57a37c041e02abd808f054791ca325239f",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "50004c086ffd6a201a4b782281aaa930fbfe6ecf",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "50004c086ffd6a201a4b782281aaa930fbfe6ecf",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "50004c086ffd6a201a4b782281aaa930fbfe6ecf",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "edcfcddee5e319dce8aa4057a784d5ba1969437c",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "edcfcddee5e319dce8aa4057a784d5ba1969437c",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "edcfcddee5e319dce8aa4057a784d5ba1969437c",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "0485745f7470856427b76abe2b68797b9e2a8bd1",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "0485745f7470856427b76abe2b68797b9e2a8bd1",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "0485745f7470856427b76abe2b68797b9e2a8bd1",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "86da68568ad3c22154f56f4f821ba7954109c11c",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "86da68568ad3c22154f56f4f821ba7954109c11c",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "86da68568ad3c22154f56f4f821ba7954109c11c",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "709c509e97c1d6e2361ea30568690f63f8ac2bc6",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "709c509e97c1d6e2361ea30568690f63f8ac2bc6",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "709c509e97c1d6e2361ea30568690f63f8ac2bc6",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "9207dab2492e8a95fe5e024998d58aea1bf23441",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "9207dab2492e8a95fe5e024998d58aea1bf23441",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "9207dab2492e8a95fe5e024998d58aea1bf23441",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "b8e9fc311a6f2d9e60a62d8e18163b208cbe0b3c",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "b8e9fc311a6f2d9e60a62d8e18163b208cbe0b3c",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "b8e9fc311a6f2d9e60a62d8e18163b208cbe0b3c",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "39ad6c911f3351a3b390130a6e4265355b4d593b",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "39ad6c911f3351a3b390130a6e4265355b4d593b",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "39ad6c911f3351a3b390130a6e4265355b4d593b",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "ddd388c5e4094cb827c1d072a20278aa9ed2aa14",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "ddd388c5e4094cb827c1d072a20278aa9ed2aa14",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "ddd388c5e4094cb827c1d072a20278aa9ed2aa14",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "60f791a926ed64830736d3d25ae0dbd89e60671d",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "60f791a926ed64830736d3d25ae0dbd89e60671d",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "60f791a926ed64830736d3d25ae0dbd89e60671d",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "7c2bcf6f32b05a04cd3444c030db743e5666af88",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "7c2bcf6f32b05a04cd3444c030db743e5666af88",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "7c2bcf6f32b05a04cd3444c030db743e5666af88",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "9c9d7247f8c51ec5a02b0d911d1d7b9e8160495d",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "9c9d7247f8c51ec5a02b0d911d1d7b9e8160495d",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "9c9d7247f8c51ec5a02b0d911d1d7b9e8160495d",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "59d5a686c82c9c73ee5f6ef42b8be0c245dc84b1",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "59d5a686c82c9c73ee5f6ef42b8be0c245dc84b1",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "59d5a686c82c9c73ee5f6ef42b8be0c245dc84b1",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "7fc464470b441c691d10e7331b14a525bc79b8bb",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "7fc464470b441c691d10e7331b14a525bc79b8bb",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "7fc464470b441c691d10e7331b14a525bc79b8bb",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "c69eb33b4410b6f6ac3a67abb58c5f559de1a24d",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "c69eb33b4410b6f6ac3a67abb58c5f559de1a24d",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "c69eb33b4410b6f6ac3a67abb58c5f559de1a24d",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "b0c065cd43aa7280e766b5dcbcc7e26abce59330",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "b0c065cd43aa7280e766b5dcbcc7e26abce59330",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "b0c065cd43aa7280e766b5dcbcc7e26abce59330",
+      "depth": 1
+    },
+    {
+      "source": "27c761258329eddb90b64d52679ff190cb4527b5",
+      "target": "b57e6468740d9320f3f14c6079168b8e21366416",
+      "depth": 2
+    },
+    {
+      "source": "27c761258329eddb90b64d52679ff190cb4527b5",
+      "target": "b760e1cb7dc6d7088af687f96d469937856d5a94",
+      "depth": 2
+    },
+    {
+      "source": "27c761258329eddb90b64d52679ff190cb4527b5",
+      "target": "f06ff5f719eb9cd939dde8fc9b199b17adcbc75f",
+      "depth": 2
+    },
+    {
+      "source": "27c761258329eddb90b64d52679ff190cb4527b5",
+      "target": "57f9ca8e8d396e62ac5f0c869afaf32e1d812685",
+      "depth": 2
+    },
+    {
+      "source": "27c761258329eddb90b64d52679ff190cb4527b5",
+      "target": "48950e9d0db01c05f71146b8fde1c45dc18e6570",
+      "depth": 2
+    },
+    {
+      "source": "2446fefa0b4466592254ee90bad6737a511351ff",
+      "target": "fbda91cfacd2b792794fb726e9417aef58480c72",
+      "depth": 2
+    },
+    {
+      "source": "2446fefa0b4466592254ee90bad6737a511351ff",
+      "target": "f59e67f1aaac0057f8f4c72957d08ab17a2425a7",
+      "depth": 2
+    },
+    {
+      "source": "2446fefa0b4466592254ee90bad6737a511351ff",
+      "target": "af14c80f20b7de61da0458c544fa6645e4d19bfb",
+      "depth": 2
+    },
+    {
+      "source": "2446fefa0b4466592254ee90bad6737a511351ff",
+      "target": "f3b1f236070bf3b9155b0118b712e0b9e8d4f9ec",
+      "depth": 2
+    },
+    {
+      "source": "2446fefa0b4466592254ee90bad6737a511351ff",
+      "target": "fc3fbd45446371160b707d7069465b2715bf880f",
+      "depth": 2
+    },
+    {
+      "source": "42b0a8f757e45462e627e57f9af7e9849dcdacdf",
+      "target": "1fb5d9c589ea53f25b981673a7a750e854e7d687",
+      "depth": 2
+    },
+    {
+      "source": "42b0a8f757e45462e627e57f9af7e9849dcdacdf",
+      "target": "52e63086d87e67464f71ecd3cba05fb6c8051d3b",
+      "depth": 2
+    },
+    {
+      "source": "42b0a8f757e45462e627e57f9af7e9849dcdacdf",
+      "target": "374b4b7db9bc7cfff74dd37c8dadccbd67e16f87",
+      "depth": 2
+    },
+    {
+      "source": "42b0a8f757e45462e627e57f9af7e9849dcdacdf",
+      "target": "5c1680927fdbe638976207bfbbfb006e5bcecfbc",
+      "depth": 2
+    },
+    {
+      "source": "42b0a8f757e45462e627e57f9af7e9849dcdacdf",
+      "target": "aee3dc1a2d88d1b95f387117e6c09f4a4b3688ba",
+      "depth": 2
+    },
+    {
+      "source": "00a43fd83bef341da691695dc9acd3c9f6c4338f",
+      "target": "3069b8a2e7ff22020e0cf9a6f8a2c6cf33a736f2",
+      "depth": 2
+    },
+    {
+      "source": "00a43fd83bef341da691695dc9acd3c9f6c4338f",
+      "target": "9e5252e56f949fa78788c24db1020ce2ff8a0a17",
+      "depth": 2
+    },
+    {
+      "source": "00a43fd83bef341da691695dc9acd3c9f6c4338f",
+      "target": "32f9d9090b3c8885f44a3db008b2bf6f02c08139",
+      "depth": 2
+    },
+    {
+      "source": "00a43fd83bef341da691695dc9acd3c9f6c4338f",
+      "target": "a5a2070036a1a39247f735ae79bf2266668de273",
+      "depth": 2
+    },
+    {
+      "source": "00a43fd83bef341da691695dc9acd3c9f6c4338f",
+      "target": "9406246f6972c03e5bfaac4df4676648dc4ac935",
+      "depth": 2
+    },
+    {
+      "source": "cab372bc3824780cce20d9dd1c22d4df39ed081a",
+      "target": "321c3a3da10d4b327b44f50c46f3305acb3bbaec",
+      "depth": 2
+    },
+    {
+      "source": "cab372bc3824780cce20d9dd1c22d4df39ed081a",
+      "target": "ff3850ff71c9998589c6fd0b778d89883a51fa72",
+      "depth": 2
+    },
+    {
+      "source": "cab372bc3824780cce20d9dd1c22d4df39ed081a",
+      "target": "b196bc11ad516c8e6ff96f83acfc443fd7161730",
+      "depth": 2
+    },
+    {
+      "source": "cab372bc3824780cce20d9dd1c22d4df39ed081a",
+      "target": "6b9d3e50e3de7f2a0c7ec6a0291e3265274c8e25",
+      "depth": 2
+    },
+    {
+      "source": "cab372bc3824780cce20d9dd1c22d4df39ed081a",
+      "target": "b61c0b11b1c25958d202b4f7ca772e1d95ee1037",
+      "depth": 2
+    },
+    {
+      "source": "a63fd82a35c41b9a07f72b696623da9e33ca075a",
+      "target": "603bb905322c80725dab75b4343a78325c662d66",
+      "depth": 2
+    },
+    {
+      "source": "a63fd82a35c41b9a07f72b696623da9e33ca075a",
+      "target": "7b25c2869e72848fc4765e4405f523f76da9d495",
+      "depth": 2
+    },
+    {
+      "source": "a63fd82a35c41b9a07f72b696623da9e33ca075a",
+      "target": "fb9ef4969e7dc92fe67851b5488d0cb7d206b19c",
+      "depth": 2
+    },
+    {
+      "source": "a63fd82a35c41b9a07f72b696623da9e33ca075a",
+      "target": "8031b81338c05d5fe4e2e5f8820d185b32734fb6",
+      "depth": 2
+    },
+    {
+      "source": "a63fd82a35c41b9a07f72b696623da9e33ca075a",
+      "target": "43162522aa88cfc89835b2368de6ea025366a73a",
+      "depth": 2
+    },
+    {
+      "source": "8da55e685a7bef9c897788ab519a8710c695c419",
+      "target": "4dce2dd69c1d3a33cc5ea8467f87415fcadaf9f5",
+      "depth": 2
+    },
+    {
+      "source": "8da55e685a7bef9c897788ab519a8710c695c419",
+      "target": "71b79d98256c0b122fd452efde8caaf97d1dcbcc",
+      "depth": 2
+    },
+    {
+      "source": "8da55e685a7bef9c897788ab519a8710c695c419",
+      "target": "2f4df08d9072fc2ac181b7fced6a245315ce05c8",
+      "depth": 2
+    },
+    {
+      "source": "8da55e685a7bef9c897788ab519a8710c695c419",
+      "target": "428db42e86f6d51292e23fa57797e35cecd0e2ee",
+      "depth": 2
+    },
+    {
+      "source": "8da55e685a7bef9c897788ab519a8710c695c419",
+      "target": "fb91db6aa4f710814f8aec28a7f3ecbc4e5ad4fd",
+      "depth": 2
+    },
+    {
+      "source": "e0067a9c3f30aab46d9e6f8844dc36e83c85869f",
+      "target": "ba6961160c10bab1b37b89dbee65d91133ba4acf",
+      "depth": 2
+    },
+    {
+      "source": "e0067a9c3f30aab46d9e6f8844dc36e83c85869f",
+      "target": "8c85a978c23e953a7384f5e0cd86324204d61108",
+      "depth": 2
+    },
+    {
+      "source": "e0067a9c3f30aab46d9e6f8844dc36e83c85869f",
+      "target": "420f3f1078a6d8e0696572c032877079286051c6",
+      "depth": 2
+    },
+    {
+      "source": "e0067a9c3f30aab46d9e6f8844dc36e83c85869f",
+      "target": "6364fdaa0a0eccd823a779fcdd489173f938e91a",
+      "depth": 2
+    },
+    {
+      "source": "e0067a9c3f30aab46d9e6f8844dc36e83c85869f",
+      "target": "441ff323c92331e655ce9ff896773fc00b55089a",
+      "depth": 2
+    },
+    {
+      "source": "0b444f74dd9cc06c2833dd15f9258ef5e169e6ea",
+      "target": "ae1c89817a3a239e5344293138bdd80293983460",
+      "depth": 2
+    },
+    {
+      "source": "0b444f74dd9cc06c2833dd15f9258ef5e169e6ea",
+      "target": "a6876ea89e677a7cc42dd43f27165ff6fd414de5",
+      "depth": 2
+    },
+    {
+      "source": "0b444f74dd9cc06c2833dd15f9258ef5e169e6ea",
+      "target": "9217e28b2273eb3b26e4e9b7b498b4661e6e09f5",
+      "depth": 2
+    },
+    {
+      "source": "0b444f74dd9cc06c2833dd15f9258ef5e169e6ea",
+      "target": "4f5bed48a00719fbbba05b6b58116a0b0dae87ca",
+      "depth": 2
+    },
+    {
+      "source": "0b444f74dd9cc06c2833dd15f9258ef5e169e6ea",
+      "target": "ee4a012a4b12d11d7ab8c0e79c61e807927a163c",
+      "depth": 2
+    },
+    {
+      "source": "50004c086ffd6a201a4b782281aaa930fbfe6ecf",
+      "target": "9530c8c266df08b7013277384881b2431ca85924",
+      "depth": 2
+    },
+    {
+      "source": "50004c086ffd6a201a4b782281aaa930fbfe6ecf",
+      "target": "98454bde6b989251034266c6ae699f7b7c96d6e8",
+      "depth": 2
+    },
+    {
+      "source": "50004c086ffd6a201a4b782281aaa930fbfe6ecf",
+      "target": "2c03df8b48bf3fa39054345bafabfeff15bfd11d",
+      "depth": 2
+    },
+    {
+      "source": "50004c086ffd6a201a4b782281aaa930fbfe6ecf",
+      "target": "33af9298e5399269a12d4b9901492fe406af62b4",
+      "depth": 2
+    },
+    {
+      "source": "50004c086ffd6a201a4b782281aaa930fbfe6ecf",
+      "target": "6bdb186ec4726e00a8051119636d4df3b94043b5",
+      "depth": 2
+    },
+    {
+      "source": "edcfcddee5e319dce8aa4057a784d5ba1969437c",
+      "target": "09415598649f019f905c70b183417d83f06e9d49",
+      "depth": 2
+    },
+    {
+      "source": "edcfcddee5e319dce8aa4057a784d5ba1969437c",
+      "target": "032fe8f12db2403ad960ff9ed39505a42fdbdc3c",
+      "depth": 2
+    },
+    {
+      "source": "edcfcddee5e319dce8aa4057a784d5ba1969437c",
+      "target": "d6c29c6b00233b7b2e5c70d86d87fdd5a05a9674",
+      "depth": 2
+    },
+    {
+      "source": "edcfcddee5e319dce8aa4057a784d5ba1969437c",
+      "target": "8a56de217a22761b8ccec0fbf2bc29aca48b1e0f",
+      "depth": 2
+    },
+    {
+      "source": "edcfcddee5e319dce8aa4057a784d5ba1969437c",
+      "target": "1b7829db2d8007e553d3f583bffb961cc44acf94",
+      "depth": 2
+    },
+    {
+      "source": "86da68568ad3c22154f56f4f821ba7954109c11c",
+      "target": "ca5c766b2d31a1f5ce8896a0a42b40a2bff9323a",
+      "depth": 2
+    },
+    {
+      "source": "86da68568ad3c22154f56f4f821ba7954109c11c",
+      "target": "55a3b288b6885cd8dcc247212de9e82e713702db",
+      "depth": 2
+    },
+    {
+      "source": "86da68568ad3c22154f56f4f821ba7954109c11c",
+      "target": "4cef5476f9da50c1a8fefdcb7114863966f61d67",
+      "depth": 2
+    },
+    {
+      "source": "86da68568ad3c22154f56f4f821ba7954109c11c",
+      "target": "f084f0126d48a0793cf7e60830089b93ef09c844",
+      "depth": 2
+    },
+    {
+      "source": "86da68568ad3c22154f56f4f821ba7954109c11c",
+      "target": "a030bdc1c201cd41dff7f30b81d9007008699254",
+      "depth": 2
+    },
+    {
+      "source": "709c509e97c1d6e2361ea30568690f63f8ac2bc6",
+      "target": "abd1c342495432171beb7ca8fd9551ef13cbd0ff",
+      "depth": 2
+    },
+    {
+      "source": "709c509e97c1d6e2361ea30568690f63f8ac2bc6",
+      "target": "0e5a262bf59b68ba8a7a1103d16fa33a9f5ffc28",
+      "depth": 2
+    },
+    {
+      "source": "709c509e97c1d6e2361ea30568690f63f8ac2bc6",
+      "target": "d2c733e34d48784a37d717fe43d9e93277a8c53e",
+      "depth": 2
+    },
+    {
+      "source": "709c509e97c1d6e2361ea30568690f63f8ac2bc6",
+      "target": "9a1ed876196ec9733acb1daa6d65e35ff0414291",
+      "depth": 2
+    },
+    {
+      "source": "709c509e97c1d6e2361ea30568690f63f8ac2bc6",
+      "target": "fcf9fc4e23b45345c2404ce7d6cb0fc9dea2c9ec",
+      "depth": 2
+    },
+    {
+      "source": "b8e9fc311a6f2d9e60a62d8e18163b208cbe0b3c",
+      "target": "bd791adfab5b7d5657dfe1c598daedfd8ae59561",
+      "depth": 2
+    },
+    {
+      "source": "b8e9fc311a6f2d9e60a62d8e18163b208cbe0b3c",
+      "target": "ec8ad9784823cc27b1c4221d732392a4d0780a2d",
+      "depth": 2
+    },
+    {
+      "source": "b8e9fc311a6f2d9e60a62d8e18163b208cbe0b3c",
+      "target": "ca29aaab1ecdd80120b80a405ecec530ec4d63a8",
+      "depth": 2
+    },
+    {
+      "source": "b8e9fc311a6f2d9e60a62d8e18163b208cbe0b3c",
+      "target": "d152ffe125a3f61161a15311f03ef1c5a5ff4a58",
+      "depth": 2
+    },
+    {
+      "source": "b8e9fc311a6f2d9e60a62d8e18163b208cbe0b3c",
+      "target": "c538d1b01505c8780de2c40a5e0118c88e3b166a",
+      "depth": 2
+    },
+    {
+      "source": "39ad6c911f3351a3b390130a6e4265355b4d593b",
+      "target": "0959ef8fefe9e7041f508c2448fc026bc9e08393",
+      "depth": 2
+    },
+    {
+      "source": "39ad6c911f3351a3b390130a6e4265355b4d593b",
+      "target": "3ad998a9b2c071c4a1971048f8a2d754530f08e8",
+      "depth": 2
+    },
+    {
+      "source": "39ad6c911f3351a3b390130a6e4265355b4d593b",
+      "target": "342786659379879f58bf5c4ff43c84c83a6a7389",
+      "depth": 2
+    },
+    {
+      "source": "39ad6c911f3351a3b390130a6e4265355b4d593b",
+      "target": "98bb60748eb8ef7a671cdd22faa87e377fd13060",
+      "depth": 2
+    },
+    {
+      "source": "39ad6c911f3351a3b390130a6e4265355b4d593b",
+      "target": "ed9a133865295aee70c62f8764a904be0498350e",
+      "depth": 2
+    },
+    {
+      "source": "7c2bcf6f32b05a04cd3444c030db743e5666af88",
+      "target": "a65aa010419e891186e688039f98afc34e99bd7b",
+      "depth": 2
+    },
+    {
+      "source": "7c2bcf6f32b05a04cd3444c030db743e5666af88",
+      "target": "8a25125427b1b438311281b60b452d04252fa764",
+      "depth": 2
+    },
+    {
+      "source": "7c2bcf6f32b05a04cd3444c030db743e5666af88",
+      "target": "658de92fb67651d566ec069141ed890a0e58dfec",
+      "depth": 2
+    },
+    {
+      "source": "7c2bcf6f32b05a04cd3444c030db743e5666af88",
+      "target": "f35de4f9b1a7c4d3fa96a0d2ab1bf8937671f6b6",
+      "depth": 2
+    },
+    {
+      "source": "7c2bcf6f32b05a04cd3444c030db743e5666af88",
+      "target": "1e17cc9d319f5dc886bf1382acaf3318de9b2e7f",
+      "depth": 2
+    },
+    {
+      "source": "9c9d7247f8c51ec5a02b0d911d1d7b9e8160495d",
+      "target": "b3d8dffb73bc93de239998548386c84177caa2ad",
+      "depth": 2
+    },
+    {
+      "source": "9c9d7247f8c51ec5a02b0d911d1d7b9e8160495d",
+      "target": "d5ed07113ddcd038062525a5a54550c012ac9a74",
+      "depth": 2
+    },
+    {
+      "source": "9c9d7247f8c51ec5a02b0d911d1d7b9e8160495d",
+      "target": "995c5f5e62614fcb4d2796ad2faab969da51713e",
+      "depth": 2
+    },
+    {
+      "source": "9c9d7247f8c51ec5a02b0d911d1d7b9e8160495d",
+      "target": "67ba5dc9c87e94f31bd6a10ebc1ecb015bdb8f95",
+      "depth": 2
+    },
+    {
+      "source": "9c9d7247f8c51ec5a02b0d911d1d7b9e8160495d",
+      "target": "127f464c2dc8d85b7612a6924495f79e5458710f",
+      "depth": 2
+    },
+    {
+      "source": "59d5a686c82c9c73ee5f6ef42b8be0c245dc84b1",
+      "target": "5dd2e5b21d7d72696920069225e0a252fee402e3",
+      "depth": 2
+    },
+    {
+      "source": "59d5a686c82c9c73ee5f6ef42b8be0c245dc84b1",
+      "target": "6fc6803df5f9ae505cae5b2f178ade4062c768d0",
+      "depth": 2
+    },
+    {
+      "source": "59d5a686c82c9c73ee5f6ef42b8be0c245dc84b1",
+      "target": "e2554c8ee7a3678feb9a8317ff8cf03e84e3ed36",
+      "depth": 2
+    },
+    {
+      "source": "59d5a686c82c9c73ee5f6ef42b8be0c245dc84b1",
+      "target": "14f5f818628a33c6aab3ccfad300c077fcbe6a25",
+      "depth": 2
+    },
+    {
+      "source": "59d5a686c82c9c73ee5f6ef42b8be0c245dc84b1",
+      "target": "c81c20109c809cfc47565a9477c04ee005d424bf",
+      "depth": 2
+    },
+    {
+      "source": "7fc464470b441c691d10e7331b14a525bc79b8bb",
+      "target": "5e10a999925907c8018a10a338a3734e111c6c70",
+      "depth": 2
+    },
+    {
+      "source": "7fc464470b441c691d10e7331b14a525bc79b8bb",
+      "target": "a46db7a6eb94f30e4e8a8d256b043ea42fba61c4",
+      "depth": 2
+    },
+    {
+      "source": "7fc464470b441c691d10e7331b14a525bc79b8bb",
+      "target": "26e209f7f6c6ced7376e7b0dab4d7f1c2ba8d702",
+      "depth": 2
+    },
+    {
+      "source": "7fc464470b441c691d10e7331b14a525bc79b8bb",
+      "target": "23ffaa0fe06eae05817f527a47ac3291077f9e58",
+      "depth": 2
+    },
+    {
+      "source": "7fc464470b441c691d10e7331b14a525bc79b8bb",
+      "target": "4f03888450fde9e8234f616badaae499740e57a4",
+      "depth": 2
+    },
+    {
+      "source": "b0c065cd43aa7280e766b5dcbcc7e26abce59330",
+      "target": "416a242f24246f8ee2c00f4d3d1561443dc65b59",
+      "depth": 2
+    },
+    {
+      "source": "b0c065cd43aa7280e766b5dcbcc7e26abce59330",
+      "target": "2daa90492b5509b33567eaf49360926f0e79f286",
+      "depth": 2
+    },
+    {
+      "source": "b0c065cd43aa7280e766b5dcbcc7e26abce59330",
+      "target": "588b518bf7fe8112a2abc63a2cc188c1c883a16b",
+      "depth": 2
+    },
+    {
+      "source": "b0c065cd43aa7280e766b5dcbcc7e26abce59330",
+      "target": "401192b00b650adfa5ac49de59b720e1c81f1410",
+      "depth": 2
+    },
+    {
+      "source": "b0c065cd43aa7280e766b5dcbcc7e26abce59330",
+      "target": "c8c494ee5488fe20e0aa01bddf3fc4632086d654",
+      "depth": 2
+    }
+  ],
+  "metadata": {
+    "created_at": "2025-12-22T21:51:24.684925",
+    "total_papers": 133,
+    "total_edges": 190
+  }
+}

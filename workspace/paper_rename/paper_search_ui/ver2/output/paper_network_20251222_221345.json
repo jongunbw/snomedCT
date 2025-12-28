@@ -1,0 +1,166 @@
+{
+  "papers": {
+    "8654c84f172e436081a973f1b500e4ac449a0bc0": {
+      "paper_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "title": "BRAVE-NET: Fully Automated Arterial Brain Vessel Segmentation in Patients With Cerebrovascular Disease",
+      "authors": "A. Hilbert, V. Madai, E. M. Akay, et al.",
+      "year": 2020,
+      "journal": "Frontiers in Artificial Intelligence",
+      "citations": 91,
+      "doi": "10.3389/frai.2020.552258",
+      "pmid": "33733207",
+      "abstract": "Introduction: Arterial brain vessel assessment is crucial for the diagnostic process in patients with cerebrovascular disease. Non-invasive neuroimaging techniques, such as time-of-flight (TOF) magnetic resonance angiography (MRA) imaging are applied in the clinical routine to depict arteries. They are, however, only visually assessed. Fully automated vessel segmentation integrated into the clinical routine could facilitate the time-critical diagnosis of vessel abnormalities and might facilitate",
+      "depth": 0,
+      "parent_id": null,
+      "relevance_score": 0.6173571428571429,
+      "url": "https://www.semanticscholar.org/paper/8654c84f172e436081a973f1b500e4ac449a0bc0"
+    },
+    "678d7db924485754f726c1049dd0c49961f26b32": {
+      "paper_id": "678d7db924485754f726c1049dd0c49961f26b32",
+      "title": "DeepVesselNet: Vessel Segmentation, Centerline Prediction, and Bifurcation Detection in 3-D Angiographic Volumes",
+      "authors": "Giles Tetteh, Velizar Efremov, N. Forkert, et al.",
+      "year": 2018,
+      "journal": "Frontiers in Neuroscience",
+      "citations": 241,
+      "doi": "10.3389/fnins.2020.592352",
+      "pmid": "33363452",
+      "abstract": "We present DeepVesselNet, an architecture tailored to the challenges faced when extracting vessel trees and networks and corresponding features in 3-D angiographic volumes using deep learning. We discuss the problems of low execution speed and high memory requirements associated with full 3-D networks, high-class imbalance arising from the low percentage (<3%) of vessel voxels, and unavailability of accurately annotated 3-D training data—and offer solutions as the building blocks of DeepVesselNe",
+      "depth": 0,
+      "parent_id": null,
+      "relevance_score": 0.5057857142857143,
+      "url": "https://www.semanticscholar.org/paper/678d7db924485754f726c1049dd0c49961f26b32"
+    },
+    "907d6d24ddf4a74491f611be6fb57fd102c6d9b0": {
+      "paper_id": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "title": "A U-Net Deep Learning Framework for High Performance Vessel Segmentation in Patients With Cerebrovascular Disease",
+      "authors": "Michelle Livne, J. Rieger, O. Aydin, et al.",
+      "year": 2019,
+      "journal": "Frontiers in Neuroscience",
+      "citations": 231,
+      "doi": "10.3389/fnins.2019.00097",
+      "pmid": "30872986",
+      "abstract": "Brain vessel status is a promising biomarker for better prevention and treatment in cerebrovascular disease. However, classic rule-based vessel segmentation algorithms need to be hand-crafted and are insufficiently validated. A specialized deep learning method—the U-net—is a promising alternative. Using labeled data from 66 patients with cerebrovascular disease, the U-net framework was optimized and evaluated with three metrics: Dice coefficient, 95% Hausdorff distance (95HD) and average Hausdor",
+      "depth": 0,
+      "parent_id": null,
+      "relevance_score": 0.5223571428571429,
+      "url": "https://www.semanticscholar.org/paper/907d6d24ddf4a74491f611be6fb57fd102c6d9b0"
+    },
+    "636caf10552e22e855ddd1855a55a6036267891c": {
+      "paper_id": "636caf10552e22e855ddd1855a55a6036267891c",
+      "title": "Multi-resolution CNN for brain vessel segmentation from cerebrovascular images of intracranial aneurysm: a comparison of U-Net and DeepMedic",
+      "authors": "T. Patel, N. Paliwal, Prakhar Jaiswal, et al.",
+      "year": 2020,
+      "journal": "N/A",
+      "citations": 28,
+      "doi": "10.1117/12.2549761",
+      "pmid": "",
+      "abstract": "Background: Vascular segmentation of cerebral vascular imaging is tedious and manual, hindering translation of imagebased computational tools for neurovascular disease (such as intracranial aneurysm) management. Current cerebrovascular segmentation techniques use classic model-based algorithms, but such algorithms are incapable of distinguishing vasculature from artifacts. Deep Learning, specifically the widely accepted U-Net architecture, could be an effective alternative to conventional approa",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.4913571428571429,
+      "url": "https://www.semanticscholar.org/paper/636caf10552e22e855ddd1855a55a6036267891c"
+    },
+    "27c761258329eddb90b64d52679ff190cb4527b5": {
+      "paper_id": "27c761258329eddb90b64d52679ff190cb4527b5",
+      "title": "Recurrent Residual Convolutional Neural Network based on U-Net (R2U-Net) for Medical Image Segmentation",
+      "authors": "Md. Zahangir Alom, Mahmudul Hasan, C. Yakopcic, et al.",
+      "year": 2018,
+      "journal": "ArXiv",
+      "citations": 1149,
+      "doi": "",
+      "pmid": "",
+      "abstract": "Deep learning (DL) based semantic segmentation methods have been providing state-of-the-art performance in the last few years. More specifically, these techniques have been successfully applied to medical image classification, segmentation, and detection tasks. One deep learning technique, U-Net, has become one of the most popular for these applications. In this paper, we propose a Recurrent Convolutional Neural Network (RCNN) based on U-Net as well as a Recurrent Residual Convolutional Neural N",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.49078571428571427,
+      "url": "https://www.semanticscholar.org/paper/27c761258329eddb90b64d52679ff190cb4527b5"
+    },
+    "6e5865bb00875421c5cdfdc36f0ff7c5dc35995c": {
+      "paper_id": "6e5865bb00875421c5cdfdc36f0ff7c5dc35995c",
+      "title": "Use of 2D U-Net Convolutional Neural Networks for Automated Cartilage and Meniscus Segmentation of Knee MR Imaging Data to Determine Relaxometry and Morphometry.",
+      "authors": "Berk Norman, V. Pedoia, S. Majumdar",
+      "year": 2018,
+      "journal": "Radiology",
+      "citations": 349,
+      "doi": "10.1148/radiol.2018172322",
+      "pmid": "29584598",
+      "abstract": "Purpose To analyze how automatic segmentation translates in accuracy and precision to morphology and relaxometry compared with manual segmentation and increases the speed and accuracy of the work flow that uses quantitative magnetic resonance (MR) imaging to study knee degenerative diseases such as osteoarthritis (OA). Materials and Methods This retrospective study involved the analysis of 638 MR imaging volumes from two data cohorts acquired at 3.0 T: (a) spoiled gradient-recalled acquisition i",
+      "depth": 1,
+      "parent_id": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "relevance_score": 0.48542857142857143,
+      "url": "https://www.semanticscholar.org/paper/6e5865bb00875421c5cdfdc36f0ff7c5dc35995c"
+    },
+    "b57e6468740d9320f3f14c6079168b8e21366416": {
+      "paper_id": "b57e6468740d9320f3f14c6079168b8e21366416",
+      "title": "The History Began from AlexNet: A Comprehensive Survey on Deep Learning Approaches",
+      "authors": "Md. Zahangir Alom, T. Taha, C. Yakopcic, et al.",
+      "year": 2018,
+      "journal": "ArXiv",
+      "citations": 964,
+      "doi": "",
+      "pmid": "",
+      "abstract": "Deep learning has demonstrated tremendous success in variety of application domains in the past few years. This new field of machine learning has been growing rapidly and applied in most of the application domains with some new modalities of applications, which helps to open new opportunity. There are different methods have been proposed on different category of learning approaches, which includes supervised, semi-supervised and un-supervised learning. The experimental results show state-of-the-",
+      "depth": 2,
+      "parent_id": "27c761258329eddb90b64d52679ff190cb4527b5",
+      "relevance_score": 0.43721428571428567,
+      "url": "https://www.semanticscholar.org/paper/b57e6468740d9320f3f14c6079168b8e21366416"
+    }
+  },
+  "edges": [
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "636caf10552e22e855ddd1855a55a6036267891c",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "636caf10552e22e855ddd1855a55a6036267891c",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "636caf10552e22e855ddd1855a55a6036267891c",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "27c761258329eddb90b64d52679ff190cb4527b5",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "27c761258329eddb90b64d52679ff190cb4527b5",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "27c761258329eddb90b64d52679ff190cb4527b5",
+      "depth": 1
+    },
+    {
+      "source": "8654c84f172e436081a973f1b500e4ac449a0bc0",
+      "target": "6e5865bb00875421c5cdfdc36f0ff7c5dc35995c",
+      "depth": 1
+    },
+    {
+      "source": "678d7db924485754f726c1049dd0c49961f26b32",
+      "target": "6e5865bb00875421c5cdfdc36f0ff7c5dc35995c",
+      "depth": 1
+    },
+    {
+      "source": "907d6d24ddf4a74491f611be6fb57fd102c6d9b0",
+      "target": "6e5865bb00875421c5cdfdc36f0ff7c5dc35995c",
+      "depth": 1
+    },
+    {
+      "source": "27c761258329eddb90b64d52679ff190cb4527b5",
+      "target": "b57e6468740d9320f3f14c6079168b8e21366416",
+      "depth": 2
+    }
+  ],
+  "metadata": {
+    "created_at": "2025-12-22T22:13:45.681205",
+    "total_papers": 7,
+    "total_edges": 10
+  }
+}

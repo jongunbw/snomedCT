@@ -1,0 +1,208 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        
+            <script src="lib/bindings/utils.js"></script>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/dist/vis-network.min.css" integrity="sha512-WgxfT5LWjfszlPHXRmBWHkV2eceiWTOBvrKCNbdgDYTHrT2AeLCGbF4sZlZw3UMN3WtL0tGUoIAKsu8mllg/XA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/vis-network.min.js" integrity="sha512-LnvoEWDFrqGHlHmDD2101OrLcbsfkrzoSpvtSQtxK3RMnRV0eOkhhBN2dXHKRrUU8p2DGRTk35n4O8nWSVe1mQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+            
+        
+<center>
+<h1></h1>
+</center>
+
+<!-- <link rel="stylesheet" href="../node_modules/vis/dist/vis.min.css" type="text/css" />
+<script type="text/javascript" src="../node_modules/vis/dist/vis.js"> </script>-->
+        <link
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6"
+          crossorigin="anonymous"
+        />
+        <script
+          src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
+          crossorigin="anonymous"
+        ></script>
+
+
+        <center>
+          <h1></h1>
+        </center>
+        <style type="text/css">
+
+             #mynetwork {
+                 width: 100%;
+                 height: 900px;
+                 background-color: #ffffff;
+                 border: 1px solid lightgray;
+                 position: relative;
+                 float: left;
+             }
+
+             
+
+             
+
+             
+             /* position absolute is important and the container has to be relative or absolute as well. */
+          div.popup {
+                 position:absolute;
+                 top:0px;
+                 left:0px;
+                 display:none;
+                 background-color:#f5f4ed;
+                 -moz-border-radius: 3px;
+                 -webkit-border-radius: 3px;
+                 border-radius: 3px;
+                 border: 1px solid #808074;
+                 box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+          }
+
+          /* hide the original tooltip */
+          .vis-tooltip {
+            display:none;
+          }
+             
+        </style>
+    </head>
+
+
+    <body>
+        <div class="card" style="width: 100%">
+            
+            
+            <div id="mynetwork" class="card-body"></div>
+        </div>
+
+        
+        
+
+        <script type="text/javascript">
+
+              // initialize global variables.
+              var edges;
+              var nodes;
+              var allNodes;
+              var allEdges;
+              var nodeColors;
+              var originalNodes;
+              var network;
+              var container;
+              var options, data;
+              var filter = {
+                  item : '',
+                  property : '',
+                  value : []
+              };
+
+              
+
+              
+
+              // This method is responsible for drawing the graph, returns the drawn network
+              function drawGraph() {
+                  var container = document.getElementById('mynetwork');
+
+                  
+
+                  // parsing and collecting nodes and edges from the python
+                  nodes = new vis.DataSet([{"color": "#FF6B6B", "font": {"color": "#000000"}, "id": "706e4200144eddc965760fd1aa612b88ec0d986d", "label": "[2019] Guidelines for the Early Management of P...", "shape": "dot", "size": 30.560000000000002, "title": "\n            \u003cb\u003eGuidelines for the Early Management of Patients With Acute Ischemic Stroke: 2019 Update to the 2018 Guidelines for the Early Management of Acute Ischemic Stroke.\u003c/b\u003e\u003cbr\u003e\n            Authors: John J Warner, Robert A Harrington, R. L. Sacco, et al.\u003cbr\u003e\n            Year: 2019\u003cbr\u003e\n            Citations: 5487\u003cbr\u003e\n            Relevance: 0.352\u003cbr\u003e\n            Depth: 0\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/706e4200144eddc965760fd1aa612b88ec0d986d\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#FF6B6B", "font": {"color": "#000000"}, "id": "aec744be627af70905015831fe51585df077904f", "label": "[2020] Heart Disease and Stroke Statistics\u20142020...", "shape": "dot", "size": 30.8, "title": "\n            \u003cb\u003eHeart Disease and Stroke Statistics\u20142020 Update: A Report From the American Heart Association\u003c/b\u003e\u003cbr\u003e\n            Authors: S. Virani, \u00c1. Alonso, E. Benjamin, et al.\u003cbr\u003e\n            Year: 2020\u003cbr\u003e\n            Citations: 5909\u003cbr\u003e\n            Relevance: 0.360\u003cbr\u003e\n            Depth: 0\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/aec744be627af70905015831fe51585df077904f\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#FF6B6B", "font": {"color": "#000000"}, "id": "fc132493b1454da722ca7c16645cb893ac381369", "label": "[2018] 2018 Guidelines for the Early Management...", "shape": "dot", "size": 30.32, "title": "\n            \u003cb\u003e2018 Guidelines for the Early Management of Patients With Acute Ischemic Stroke: A Guideline for Healthcare Professionals From the American Heart Association/American Stroke Association\u003c/b\u003e\u003cbr\u003e\n            Authors: W. Powers, A. Rabinstein, Teri Ackerson, et al.\u003cbr\u003e\n            Year: 2018\u003cbr\u003e\n            Citations: 4199\u003cbr\u003e\n            Relevance: 0.344\u003cbr\u003e\n            Depth: 0\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/fc132493b1454da722ca7c16645cb893ac381369\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#FF6B6B", "font": {"color": "#000000"}, "id": "13b25afc49e1e8a86e2c12be7af54d96c9521efb", "label": "[2022] Heart Disease and Stroke Statistics\u20142022...", "shape": "dot", "size": 31.28, "title": "\n            \u003cb\u003eHeart Disease and Stroke Statistics\u20142022 Update: A Report From the American Heart Association\u003c/b\u003e\u003cbr\u003e\n            Authors: C. Tsao, A. Aday, Zaid I Almarzooq, et al.\u003cbr\u003e\n            Year: 2022\u003cbr\u003e\n            Citations: 3626\u003cbr\u003e\n            Relevance: 0.376\u003cbr\u003e\n            Depth: 0\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/13b25afc49e1e8a86e2c12be7af54d96c9521efb\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#4ECDC4", "font": {"color": "#000000"}, "id": "67b00b60d50474328edd585b4e2769226a9eb981", "label": "[2020] Behavioral Risk Factor Surveillance Syst...", "shape": "dot", "size": 30.8, "title": "\n            \u003cb\u003eBehavioral Risk Factor Surveillance System (BRFSS)\u003c/b\u003e\u003cbr\u003e\n            Authors: Lenzetta Rolle-Lake, E. Robbins\u003cbr\u003e\n            Year: 2020\u003cbr\u003e\n            Citations: 437\u003cbr\u003e\n            Relevance: 0.360\u003cbr\u003e\n            Depth: 1\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/67b00b60d50474328edd585b4e2769226a9eb981\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#4ECDC4", "font": {"color": "#000000"}, "id": "266795b0f0821b965f7651efd1e63a243a8ed86c", "label": "[2019] 2019 ACC/AHA Guideline on the Primary Pr...", "shape": "dot", "size": 30.560000000000002, "title": "\n            \u003cb\u003e2019 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease: Executive Summary.\u003c/b\u003e\u003cbr\u003e\n            Authors: Donna K. Arnett, R. Blumenthal, Michelle A. Albert, et al.\u003cbr\u003e\n            Year: 2019\u003cbr\u003e\n            Citations: 684\u003cbr\u003e\n            Relevance: 0.352\u003cbr\u003e\n            Depth: 1\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/266795b0f0821b965f7651efd1e63a243a8ed86c\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#4ECDC4", "font": {"color": "#000000"}, "id": "839ac573e4f1dcb547b4d19ea505fed5a4292c3c", "label": "[2019] 2019 ACC/AHA Guideline on the Primary Pr...", "shape": "dot", "size": 30.560000000000002, "title": "\n            \u003cb\u003e2019 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease.\u003c/b\u003e\u003cbr\u003e\n            Authors: Donna K. Arnett, R. Blumenthal, Michelle A. Albert, et al.\u003cbr\u003e\n            Year: 2019\u003cbr\u003e\n            Citations: 822\u003cbr\u003e\n            Relevance: 0.352\u003cbr\u003e\n            Depth: 1\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/839ac573e4f1dcb547b4d19ea505fed5a4292c3c\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#4ECDC4", "font": {"color": "#000000"}, "id": "cc3a25f4d537f4a1c5210754113ca39e5a1d846e", "label": "[2019] Estimation of the global prevalence and ...", "shape": "dot", "size": 30.560000000000002, "title": "\n            \u003cb\u003eEstimation of the global prevalence and burden of obstructive sleep apnoea: a literature-based analysis.\u003c/b\u003e\u003cbr\u003e\n            Authors: A. Benjafield, N. Ayas, P. Eastwood, et al.\u003cbr\u003e\n            Year: 2019\u003cbr\u003e\n            Citations: 2660\u003cbr\u003e\n            Relevance: 0.352\u003cbr\u003e\n            Depth: 1\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/cc3a25f4d537f4a1c5210754113ca39e5a1d846e\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#4ECDC4", "font": {"color": "#000000"}, "id": "f1a45c16fc1e3e36884646d1b50239fcedacdb7d", "label": "[2019] Health effects of dietary risks in 195 c...", "shape": "dot", "size": 30.560000000000002, "title": "\n            \u003cb\u003eHealth effects of dietary risks in 195 countries, 1990\u20132017: a systematic analysis for the Global Burden of Disease Study 2017\u003c/b\u003e\u003cbr\u003e\n            Authors: Ashkan Patrick John Kairsten A. Leslie Giannina Joseph S  Afshin Sur Fay Cornaby Ferrara Salama Mullany Abat, A. Afshin, P. Sur, et al.\u003cbr\u003e\n            Year: 2019\u003cbr\u003e\n            Citations: 3738\u003cbr\u003e\n            Relevance: 0.352\u003cbr\u003e\n            Depth: 1\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/f1a45c16fc1e3e36884646d1b50239fcedacdb7d\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#4ECDC4", "font": {"color": "#000000"}, "id": "5c9ae5c2e03fc7e5f483703f5fa55c17de14e248", "label": "[2019] Monogenic causes of chronic kidney disea...", "shape": "dot", "size": 30.560000000000002, "title": "\n            \u003cb\u003eMonogenic causes of chronic kidney disease in adults.\u003c/b\u003e\u003cbr\u003e\n            Authors: Dervla M. Connaughton, C. Kennedy, S. Shril, et al.\u003cbr\u003e\n            Year: 2019\u003cbr\u003e\n            Citations: 208\u003cbr\u003e\n            Relevance: 0.352\u003cbr\u003e\n            Depth: 1\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/5c9ae5c2e03fc7e5f483703f5fa55c17de14e248\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#4ECDC4", "font": {"color": "#000000"}, "id": "3d89ddc4ae8ee360a3005ab3fb254600be0cbc59", "label": "[2019] Causal associations of blood lipids with...", "shape": "dot", "size": 30.560000000000002, "title": "\n            \u003cb\u003eCausal associations of blood lipids with risk of ischemic stroke and intracerebral hemorrhage in Chinese adults\u003c/b\u003e\u003cbr\u003e\n            Authors: L. Sun, R. Clarke, D. Bennett, et al.\u003cbr\u003e\n            Year: 2019\u003cbr\u003e\n            Citations: 252\u003cbr\u003e\n            Relevance: 0.352\u003cbr\u003e\n            Depth: 1\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/3d89ddc4ae8ee360a3005ab3fb254600be0cbc59\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#4ECDC4", "font": {"color": "#000000"}, "id": "19c35ad1883f49ed4b611b619c73b53466a9589b", "label": "[2019] Genome-wide association study identifies...", "shape": "dot", "size": 30.560000000000002, "title": "\n            \u003cb\u003eGenome-wide association study identifies genetic loci for self-reported habitual sleep duration supported by accelerometer-derived estimates\u003c/b\u003e\u003cbr\u003e\n            Authors: H. Dashti, Samuel E Jones, Andrew R. Wood, et al.\u003cbr\u003e\n            Year: 2019\u003cbr\u003e\n            Citations: 455\u003cbr\u003e\n            Relevance: 0.352\u003cbr\u003e\n            Depth: 1\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/19c35ad1883f49ed4b611b619c73b53466a9589b\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#4ECDC4", "font": {"color": "#000000"}, "id": "caa239832c066595d095d7a4d1fff09d4ca69b5a", "label": "[2019] Twenty-Year Trends in Outcomes for Older...", "shape": "dot", "size": 30.560000000000002, "title": "\n            \u003cb\u003eTwenty-Year Trends in Outcomes for Older Adults With Acute Myocardial Infarction in the United States\u003c/b\u003e\u003cbr\u003e\n            Authors: H. Krumholz, S. Normand, Yun Wang\u003cbr\u003e\n            Year: 2019\u003cbr\u003e\n            Citations: 134\u003cbr\u003e\n            Relevance: 0.352\u003cbr\u003e\n            Depth: 1\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/caa239832c066595d095d7a4d1fff09d4ca69b5a\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#4ECDC4", "font": {"color": "#000000"}, "id": "4bdbbbe44ca42585de5b756c248890268005156c", "label": "[2019] Artificially Sweetened Beverages and Str...", "shape": "dot", "size": 30.560000000000002, "title": "\n            \u003cb\u003eArtificially Sweetened Beverages and Stroke, Coronary Heart Disease, and All-Cause Mortality in the Women\u2019s Health Initiative\u003c/b\u003e\u003cbr\u003e\n            Authors: Y. Mossavar-Rahmani, Victor Kamensky, J. Manson, et al.\u003cbr\u003e\n            Year: 2019\u003cbr\u003e\n            Citations: 104\u003cbr\u003e\n            Relevance: 0.352\u003cbr\u003e\n            Depth: 1\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/4bdbbbe44ca42585de5b756c248890268005156c\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#4ECDC4", "font": {"color": "#000000"}, "id": "7096e76971f47720eb77c0bc76881030733e4ce9", "label": "[2019] Whole-Genome Sequencing to Characterize ...", "shape": "dot", "size": 30.560000000000002, "title": "\n            \u003cb\u003eWhole-Genome Sequencing to Characterize Monogenic and Polygenic Contributions in Patients Hospitalized With Early-Onset Myocardial Infarction\u003c/b\u003e\u003cbr\u003e\n            Authors: A. Khera, M. Chaffin, S. Zekavat, et al.\u003cbr\u003e\n            Year: 2019\u003cbr\u003e\n            Citations: 225\u003cbr\u003e\n            Relevance: 0.352\u003cbr\u003e\n            Depth: 1\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/7096e76971f47720eb77c0bc76881030733e4ce9\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#4ECDC4", "font": {"color": "#000000"}, "id": "4424baaf01be1d0f9482c3c9140cff206d36bc13", "label": "[2019] Association of Light Physical Activity M...", "shape": "dot", "size": 30.560000000000002, "title": "\n            \u003cb\u003eAssociation of Light Physical Activity Measured by Accelerometry and Incidence of Coronary Heart Disease and Cardiovascular Disease in Older Women\u003c/b\u003e\u003cbr\u003e\n            Authors: A. LaCroix, John Bellettiere, Eileen Rillamas\u2010Sun, et al.\u003cbr\u003e\n            Year: 2019\u003cbr\u003e\n            Citations: 126\u003cbr\u003e\n            Relevance: 0.352\u003cbr\u003e\n            Depth: 1\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/4424baaf01be1d0f9482c3c9140cff206d36bc13\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#95E1D3", "font": {"color": "#000000"}, "id": "8826b114812333f7b154b6d8a1886a66ed09da31", "label": "[2019] Food in the Anthropocene: the EAT\u2013Lancet...", "shape": "dot", "size": 30.560000000000002, "title": "\n            \u003cb\u003eFood in the Anthropocene: the EAT\u2013Lancet Commission on healthy diets from sustainable food systems\u003c/b\u003e\u003cbr\u003e\n            Authors: W. Willett, Johan Rockstr\u00f6m, Johan Rockstr\u00f6m, et al.\u003cbr\u003e\n            Year: 2019\u003cbr\u003e\n            Citations: 7314\u003cbr\u003e\n            Relevance: 0.352\u003cbr\u003e\n            Depth: 2\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/8826b114812333f7b154b6d8a1886a66ed09da31\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#95E1D3", "font": {"color": "#000000"}, "id": "89f271cbb2544b34685bd8830e73da485ea6106e", "label": "[2017] Global, regional, and national comparati...", "shape": "dot", "size": 30.08, "title": "\n            \u003cb\u003eGlobal, regional, and national comparative risk assessment of 84 behavioural, environmental and occupational, and metabolic risks or clusters of risks, 1990\u20132016: a systematic analysis for the Global Burden of Disease Study 2016\u003c/b\u003e\u003cbr\u003e\n            Authors: E. Gakidou, A. Afshin, A. Abajobir, et al.\u003cbr\u003e\n            Year: 2017\u003cbr\u003e\n            Citations: 1819\u003cbr\u003e\n            Relevance: 0.336\u003cbr\u003e\n            Depth: 2\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/89f271cbb2544b34685bd8830e73da485ea6106e\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#95E1D3", "font": {"color": "#000000"}, "id": "669e743f89ba85e21ac5bf425e09e4719a0fc79d", "label": "[2017] Global, regional, and national age-sex s...", "shape": "dot", "size": 30.08, "title": "\n            \u003cb\u003eGlobal, regional, and national age-sex specific mortality for 264 causes of death, 1980\u20132016: a systematic analysis for the Global Burden of Disease Study 2016\u003c/b\u003e\u003cbr\u003e\n            Authors: Amanuel Alemu Cristiana Kaja M Foad Semaw Ferede Victor Ol Abajobir Abbafati Abbas Abd-Allah Abera Aboyans Ad, A. Abajobir, C. Abbafati, et al.\u003cbr\u003e\n            Year: 2017\u003cbr\u003e\n            Citations: 4167\u003cbr\u003e\n            Relevance: 0.336\u003cbr\u003e\n            Depth: 2\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/669e743f89ba85e21ac5bf425e09e4719a0fc79d\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#95E1D3", "font": {"color": "#000000"}, "id": "a3a30110f3b16271808682e349661f64703a539a", "label": "[2015] Relation between door-to-balloon times a...", "shape": "dot", "size": 29.6, "title": "\n            \u003cb\u003eRelation between door-to-balloon times and mortality after primary percutaneous coronary intervention over time: a retrospective study\u003c/b\u003e\u003cbr\u003e\n            Authors: B. Nallamothu, S. Normand, Yongfei Wang, et al.\u003cbr\u003e\n            Year: 2015\u003cbr\u003e\n            Citations: 308\u003cbr\u003e\n            Relevance: 0.320\u003cbr\u003e\n            Depth: 2\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/a3a30110f3b16271808682e349661f64703a539a\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#95E1D3", "font": {"color": "#000000"}, "id": "da285a058ffb9f1372ac396edbf1e029457efc4b", "label": "[2014] Trends in Hospitalizations and Outcomes ...", "shape": "dot", "size": 29.36, "title": "\n            \u003cb\u003eTrends in Hospitalizations and Outcomes for Acute Cardiovascular Disease and Stroke, 1999\u20132011\u003c/b\u003e\u003cbr\u003e\n            Authors: H. Krumholz, S. Normand, Yun Wang\u003cbr\u003e\n            Year: 2014\u003cbr\u003e\n            Citations: 222\u003cbr\u003e\n            Relevance: 0.312\u003cbr\u003e\n            Depth: 2\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/da285a058ffb9f1372ac396edbf1e029457efc4b\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#95E1D3", "font": {"color": "#000000"}, "id": "dcd664903c512af017800185f4cacca1b06a18d1", "label": "[2014] The epidemic of the 20(th) century: coro...", "shape": "dot", "size": 29.36, "title": "\n            \u003cb\u003eThe epidemic of the 20(th) century: coronary heart disease.\u003c/b\u003e\u003cbr\u003e\n            Authors: J. Dalen, J. Alpert, R. Goldberg, et al.\u003cbr\u003e\n            Year: 2014\u003cbr\u003e\n            Citations: 295\u003cbr\u003e\n            Relevance: 0.312\u003cbr\u003e\n            Depth: 2\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/dcd664903c512af017800185f4cacca1b06a18d1\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#95E1D3", "font": {"color": "#000000"}, "id": "64a6f9c328bc554feb01f02c2b3531884325d796", "label": "[2018] Accelerometer-Measured Physical Activity...", "shape": "dot", "size": 30.32, "title": "\n            \u003cb\u003eAccelerometer-Measured Physical Activity and Sedentary Behavior in Relation to All-Cause Mortality: The Women\u0027s Health Study.\u003c/b\u003e\u003cbr\u003e\n            Authors: I. Lee, E. Shiroma, K. Evenson, et al.\u003cbr\u003e\n            Year: 2018\u003cbr\u003e\n            Citations: 125\u003cbr\u003e\n            Relevance: 0.344\u003cbr\u003e\n            Depth: 2\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/64a6f9c328bc554feb01f02c2b3531884325d796\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#95E1D3", "font": {"color": "#000000"}, "id": "8a8355e757fd94f46af38057ed4e77e83d969aaa", "label": "[2017] The effect of physical activity on morta...", "shape": "dot", "size": 30.08, "title": "\n            \u003cb\u003eThe effect of physical activity on mortality and cardiovascular disease in 130\u2008000 people from 17 high-income, middle-income, and low-income countries: the PURE study\u003c/b\u003e\u003cbr\u003e\n            Authors: S. Lear, Weihong Hu, S. Rangarajan, et al.\u003cbr\u003e\n            Year: 2017\u003cbr\u003e\n            Citations: 1006\u003cbr\u003e\n            Relevance: 0.336\u003cbr\u003e\n            Depth: 2\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/8a8355e757fd94f46af38057ed4e77e83d969aaa\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}, {"color": "#95E1D3", "font": {"color": "#000000"}, "id": "dd632d96c8bd1ef0f00621d5e1d78a53d7d697fd", "label": "[2017] Heart Disease and Stroke Statistics\u20142017...", "shape": "dot", "size": 30.08, "title": "\n            \u003cb\u003eHeart Disease and Stroke Statistics\u20142017 Update: A Report From the American Heart Association\u003c/b\u003e\u003cbr\u003e\n            Authors: E. Benjamin, M. Blaha, Stephanie E. Chiuve, et al.\u003cbr\u003e\n            Year: 2017\u003cbr\u003e\n            Citations: 7715\u003cbr\u003e\n            Relevance: 0.336\u003cbr\u003e\n            Depth: 2\u003cbr\u003e\n            \u003ca href=\u0027https://www.semanticscholar.org/paper/dd632d96c8bd1ef0f00621d5e1d78a53d7d697fd\u0027 target=\u0027_blank\u0027\u003eView on Semantic Scholar\u003c/a\u003e\n            "}]);
+                  edges = new vis.DataSet([{"arrows": "to", "color": "#888888", "from": "706e4200144eddc965760fd1aa612b88ec0d986d", "to": "67b00b60d50474328edd585b4e2769226a9eb981", "width": 1}, {"arrows": "to", "color": "#888888", "from": "706e4200144eddc965760fd1aa612b88ec0d986d", "to": "266795b0f0821b965f7651efd1e63a243a8ed86c", "width": 1}, {"arrows": "to", "color": "#888888", "from": "706e4200144eddc965760fd1aa612b88ec0d986d", "to": "839ac573e4f1dcb547b4d19ea505fed5a4292c3c", "width": 1}, {"arrows": "to", "color": "#888888", "from": "706e4200144eddc965760fd1aa612b88ec0d986d", "to": "cc3a25f4d537f4a1c5210754113ca39e5a1d846e", "width": 1}, {"arrows": "to", "color": "#888888", "from": "706e4200144eddc965760fd1aa612b88ec0d986d", "to": "f1a45c16fc1e3e36884646d1b50239fcedacdb7d", "width": 1}, {"arrows": "to", "color": "#888888", "from": "706e4200144eddc965760fd1aa612b88ec0d986d", "to": "5c9ae5c2e03fc7e5f483703f5fa55c17de14e248", "width": 1}, {"arrows": "to", "color": "#888888", "from": "706e4200144eddc965760fd1aa612b88ec0d986d", "to": "3d89ddc4ae8ee360a3005ab3fb254600be0cbc59", "width": 1}, {"arrows": "to", "color": "#888888", "from": "706e4200144eddc965760fd1aa612b88ec0d986d", "to": "19c35ad1883f49ed4b611b619c73b53466a9589b", "width": 1}, {"arrows": "to", "color": "#888888", "from": "706e4200144eddc965760fd1aa612b88ec0d986d", "to": "caa239832c066595d095d7a4d1fff09d4ca69b5a", "width": 1}, {"arrows": "to", "color": "#888888", "from": "706e4200144eddc965760fd1aa612b88ec0d986d", "to": "4bdbbbe44ca42585de5b756c248890268005156c", "width": 1}, {"arrows": "to", "color": "#888888", "from": "706e4200144eddc965760fd1aa612b88ec0d986d", "to": "7096e76971f47720eb77c0bc76881030733e4ce9", "width": 1}, {"arrows": "to", "color": "#888888", "from": "706e4200144eddc965760fd1aa612b88ec0d986d", "to": "4424baaf01be1d0f9482c3c9140cff206d36bc13", "width": 1}, {"arrows": "to", "color": "#888888", "from": "aec744be627af70905015831fe51585df077904f", "to": "67b00b60d50474328edd585b4e2769226a9eb981", "width": 1}, {"arrows": "to", "color": "#888888", "from": "aec744be627af70905015831fe51585df077904f", "to": "266795b0f0821b965f7651efd1e63a243a8ed86c", "width": 1}, {"arrows": "to", "color": "#888888", "from": "aec744be627af70905015831fe51585df077904f", "to": "839ac573e4f1dcb547b4d19ea505fed5a4292c3c", "width": 1}, {"arrows": "to", "color": "#888888", "from": "aec744be627af70905015831fe51585df077904f", "to": "cc3a25f4d537f4a1c5210754113ca39e5a1d846e", "width": 1}, {"arrows": "to", "color": "#888888", "from": "aec744be627af70905015831fe51585df077904f", "to": "f1a45c16fc1e3e36884646d1b50239fcedacdb7d", "width": 1}, {"arrows": "to", "color": "#888888", "from": "aec744be627af70905015831fe51585df077904f", "to": "5c9ae5c2e03fc7e5f483703f5fa55c17de14e248", "width": 1}, {"arrows": "to", "color": "#888888", "from": "aec744be627af70905015831fe51585df077904f", "to": "3d89ddc4ae8ee360a3005ab3fb254600be0cbc59", "width": 1}, {"arrows": "to", "color": "#888888", "from": "aec744be627af70905015831fe51585df077904f", "to": "19c35ad1883f49ed4b611b619c73b53466a9589b", "width": 1}, {"arrows": "to", "color": "#888888", "from": "aec744be627af70905015831fe51585df077904f", "to": "caa239832c066595d095d7a4d1fff09d4ca69b5a", "width": 1}, {"arrows": "to", "color": "#888888", "from": "aec744be627af70905015831fe51585df077904f", "to": "4bdbbbe44ca42585de5b756c248890268005156c", "width": 1}, {"arrows": "to", "color": "#888888", "from": "aec744be627af70905015831fe51585df077904f", "to": "7096e76971f47720eb77c0bc76881030733e4ce9", "width": 1}, {"arrows": "to", "color": "#888888", "from": "aec744be627af70905015831fe51585df077904f", "to": "4424baaf01be1d0f9482c3c9140cff206d36bc13", "width": 1}, {"arrows": "to", "color": "#888888", "from": "fc132493b1454da722ca7c16645cb893ac381369", "to": "67b00b60d50474328edd585b4e2769226a9eb981", "width": 1}, {"arrows": "to", "color": "#888888", "from": "fc132493b1454da722ca7c16645cb893ac381369", "to": "266795b0f0821b965f7651efd1e63a243a8ed86c", "width": 1}, {"arrows": "to", "color": "#888888", "from": "fc132493b1454da722ca7c16645cb893ac381369", "to": "839ac573e4f1dcb547b4d19ea505fed5a4292c3c", "width": 1}, {"arrows": "to", "color": "#888888", "from": "fc132493b1454da722ca7c16645cb893ac381369", "to": "cc3a25f4d537f4a1c5210754113ca39e5a1d846e", "width": 1}, {"arrows": "to", "color": "#888888", "from": "fc132493b1454da722ca7c16645cb893ac381369", "to": "f1a45c16fc1e3e36884646d1b50239fcedacdb7d", "width": 1}, {"arrows": "to", "color": "#888888", "from": "fc132493b1454da722ca7c16645cb893ac381369", "to": "5c9ae5c2e03fc7e5f483703f5fa55c17de14e248", "width": 1}, {"arrows": "to", "color": "#888888", "from": "fc132493b1454da722ca7c16645cb893ac381369", "to": "3d89ddc4ae8ee360a3005ab3fb254600be0cbc59", "width": 1}, {"arrows": "to", "color": "#888888", "from": "fc132493b1454da722ca7c16645cb893ac381369", "to": "19c35ad1883f49ed4b611b619c73b53466a9589b", "width": 1}, {"arrows": "to", "color": "#888888", "from": "fc132493b1454da722ca7c16645cb893ac381369", "to": "caa239832c066595d095d7a4d1fff09d4ca69b5a", "width": 1}, {"arrows": "to", "color": "#888888", "from": "fc132493b1454da722ca7c16645cb893ac381369", "to": "4bdbbbe44ca42585de5b756c248890268005156c", "width": 1}, {"arrows": "to", "color": "#888888", "from": "fc132493b1454da722ca7c16645cb893ac381369", "to": "7096e76971f47720eb77c0bc76881030733e4ce9", "width": 1}, {"arrows": "to", "color": "#888888", "from": "fc132493b1454da722ca7c16645cb893ac381369", "to": "4424baaf01be1d0f9482c3c9140cff206d36bc13", "width": 1}, {"arrows": "to", "color": "#888888", "from": "13b25afc49e1e8a86e2c12be7af54d96c9521efb", "to": "67b00b60d50474328edd585b4e2769226a9eb981", "width": 1}, {"arrows": "to", "color": "#888888", "from": "13b25afc49e1e8a86e2c12be7af54d96c9521efb", "to": "266795b0f0821b965f7651efd1e63a243a8ed86c", "width": 1}, {"arrows": "to", "color": "#888888", "from": "13b25afc49e1e8a86e2c12be7af54d96c9521efb", "to": "839ac573e4f1dcb547b4d19ea505fed5a4292c3c", "width": 1}, {"arrows": "to", "color": "#888888", "from": "13b25afc49e1e8a86e2c12be7af54d96c9521efb", "to": "cc3a25f4d537f4a1c5210754113ca39e5a1d846e", "width": 1}, {"arrows": "to", "color": "#888888", "from": "13b25afc49e1e8a86e2c12be7af54d96c9521efb", "to": "f1a45c16fc1e3e36884646d1b50239fcedacdb7d", "width": 1}, {"arrows": "to", "color": "#888888", "from": "13b25afc49e1e8a86e2c12be7af54d96c9521efb", "to": "5c9ae5c2e03fc7e5f483703f5fa55c17de14e248", "width": 1}, {"arrows": "to", "color": "#888888", "from": "13b25afc49e1e8a86e2c12be7af54d96c9521efb", "to": "3d89ddc4ae8ee360a3005ab3fb254600be0cbc59", "width": 1}, {"arrows": "to", "color": "#888888", "from": "13b25afc49e1e8a86e2c12be7af54d96c9521efb", "to": "19c35ad1883f49ed4b611b619c73b53466a9589b", "width": 1}, {"arrows": "to", "color": "#888888", "from": "13b25afc49e1e8a86e2c12be7af54d96c9521efb", "to": "caa239832c066595d095d7a4d1fff09d4ca69b5a", "width": 1}, {"arrows": "to", "color": "#888888", "from": "13b25afc49e1e8a86e2c12be7af54d96c9521efb", "to": "4bdbbbe44ca42585de5b756c248890268005156c", "width": 1}, {"arrows": "to", "color": "#888888", "from": "13b25afc49e1e8a86e2c12be7af54d96c9521efb", "to": "7096e76971f47720eb77c0bc76881030733e4ce9", "width": 1}, {"arrows": "to", "color": "#888888", "from": "13b25afc49e1e8a86e2c12be7af54d96c9521efb", "to": "4424baaf01be1d0f9482c3c9140cff206d36bc13", "width": 1}, {"arrows": "to", "color": "#888888", "from": "f1a45c16fc1e3e36884646d1b50239fcedacdb7d", "to": "8826b114812333f7b154b6d8a1886a66ed09da31", "width": 1}, {"arrows": "to", "color": "#888888", "from": "f1a45c16fc1e3e36884646d1b50239fcedacdb7d", "to": "89f271cbb2544b34685bd8830e73da485ea6106e", "width": 1}, {"arrows": "to", "color": "#888888", "from": "f1a45c16fc1e3e36884646d1b50239fcedacdb7d", "to": "669e743f89ba85e21ac5bf425e09e4719a0fc79d", "width": 1}, {"arrows": "to", "color": "#888888", "from": "caa239832c066595d095d7a4d1fff09d4ca69b5a", "to": "a3a30110f3b16271808682e349661f64703a539a", "width": 1}, {"arrows": "to", "color": "#888888", "from": "caa239832c066595d095d7a4d1fff09d4ca69b5a", "to": "da285a058ffb9f1372ac396edbf1e029457efc4b", "width": 1}, {"arrows": "to", "color": "#888888", "from": "caa239832c066595d095d7a4d1fff09d4ca69b5a", "to": "dcd664903c512af017800185f4cacca1b06a18d1", "width": 1}, {"arrows": "to", "color": "#888888", "from": "4424baaf01be1d0f9482c3c9140cff206d36bc13", "to": "64a6f9c328bc554feb01f02c2b3531884325d796", "width": 1}, {"arrows": "to", "color": "#888888", "from": "4424baaf01be1d0f9482c3c9140cff206d36bc13", "to": "8a8355e757fd94f46af38057ed4e77e83d969aaa", "width": 1}, {"arrows": "to", "color": "#888888", "from": "4424baaf01be1d0f9482c3c9140cff206d36bc13", "to": "dd632d96c8bd1ef0f00621d5e1d78a53d7d697fd", "width": 1}]);
+
+                  nodeColors = {};
+                  allNodes = nodes.get({ returnType: "Object" });
+                  for (nodeId in allNodes) {
+                    nodeColors[nodeId] = allNodes[nodeId].color;
+                  }
+                  allEdges = edges.get({ returnType: "Object" });
+                  // adding nodes and edges to the graph
+                  data = {nodes: nodes, edges: edges};
+
+                  var options = {"physics": {"enabled": true, "hierarchicalRepulsion": {"centralGravity": 0.3, "springLength": 200, "springConstant": 0.01, "nodeDistance": 150, "damping": 0.09}, "solver": "hierarchicalRepulsion"}, "layout": {"hierarchical": {"enabled": true, "levelSeparation": 200, "nodeSpacing": 150, "treeSpacing": 200, "direction": "UD", "sortMethod": "directed"}}, "edges": {"arrows": {"to": {"enabled": true, "scaleFactor": 0.5}}, "smooth": {"type": "cubicBezier", "forceDirection": "vertical"}}};
+
+                  
+
+
+                  
+
+                  network = new vis.Network(container, data, options);
+
+                  
+
+                  
+
+                  
+                  // make a custom popup
+                      var popup = document.createElement("div");
+                      popup.className = 'popup';
+                      popupTimeout = null;
+                      popup.addEventListener('mouseover', function () {
+                          console.log(popup)
+                          if (popupTimeout !== null) {
+                              clearTimeout(popupTimeout);
+                              popupTimeout = null;
+                          }
+                      });
+                      popup.addEventListener('mouseout', function () {
+                          if (popupTimeout === null) {
+                              hidePopup();
+                          }
+                      });
+                      container.appendChild(popup);
+
+
+                      // use the popup event to show
+                      network.on("showPopup", function (params) {
+                          showPopup(params);
+                      });
+
+                      // use the hide event to hide it
+                      network.on("hidePopup", function (params) {
+                          hidePopup();
+                      });
+
+                      // hiding the popup through css
+                      function hidePopup() {
+                          popupTimeout = setTimeout(function () { popup.style.display = 'none'; }, 500);
+                      }
+
+                      // showing the popup
+                      function showPopup(nodeId) {
+                          // get the data from the vis.DataSet
+                          var nodeData = nodes.get([nodeId]);
+                          popup.innerHTML = nodeData[0].title;
+
+                          // get the position of the node
+                          var posCanvas = network.getPositions([nodeId])[nodeId];
+
+                          // get the bounding box of the node
+                          var boundingBox = network.getBoundingBox(nodeId);
+
+                          //position tooltip:
+                          posCanvas.x = posCanvas.x + 0.5 * (boundingBox.right - boundingBox.left);
+
+                          // convert coordinates to the DOM space
+                          var posDOM = network.canvasToDOM(posCanvas);
+
+                          // Give it an offset
+                          posDOM.x += 10;
+                          posDOM.y -= 20;
+
+                          // show and place the tooltip.
+                          popup.style.display = 'block';
+                          popup.style.top = posDOM.y + 'px';
+                          popup.style.left = posDOM.x + 'px';
+                      }
+                  
+
+
+                  
+
+                  return network;
+
+              }
+              drawGraph();
+        </script>
+    </body>
+</html>
